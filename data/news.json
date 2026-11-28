@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-11-27T21:27:01.069115+00:00",
+  "updated_at": "2026-11-28T20:17:31.472747+00:00",
   "articles": [
+    {
+      "title": "Radiation Therapy for Adult Head and Neck Sarcomas: A Systematic Review With Emerging Perspectives on Particle Therapy",
+      "summary": "This review summarizes the current landscape of managing adult head and neck sarcomas, noting that clinical evidence for particle therapy remains preliminary. It highlights the need for prospective, biologically informed studies to better define the role of proton and carbon ion therapy in these cases.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105235/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43105235",
+      "content_type": "paper"
+    },
+    {
+      "title": "Deuteron beam radiotherapy: A Monte Carlo study relative to protons and helium ions",
+      "summary": "This study uses Monte Carlo simulations to compare the physical characteristics of deuteron beams against protons and helium ions. Findings suggest deuterons may offer a favorable balance between dose conformity and biological effectiveness, warranting further investigation for clinical radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104696/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43104696",
+      "content_type": "paper"
+    },
+    {
+      "title": "Salvage proton radiotherapy for functioning and non-functioning recurrent pituitary adenoma",
+      "summary": "A retrospective study indicates that salvage proton radiotherapy is a feasible treatment option for recurrent pituitary adenomas. The results demonstrated favorable tumor control with predominantly low-grade toxicity in the observed patient cohort.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104458/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43104458",
+      "content_type": "paper"
+    },
     {
       "title": "Monte Carlo simulations as the cornerstone of next-generation patient-specific quality assurance in particle therapy",
       "summary": "This report details European Particle Therapy Network guidelines for phantom-less patient-specific quality assurance. It emphasizes the necessity of Monte Carlo-based independent dose calculations and log-file analysis to manage the steep dose gradients inherent in intensity-modulated particle therapy.",
@@ -29,6 +59,36 @@
       "published_date": "2026-11-27",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099799/",
       "id": "pubmed.ncbi.nlm.nih.gov/43099799",
+      "content_type": "paper"
+    },
+    {
+      "title": "Image-guided setup, residual positional deviations, and intrafraction motion in pediatric extracranial proton therapy",
+      "summary": "This prospective study confirms that CBCT-based image guidance improves setup accuracy for pediatric extracranial proton therapy. The data provides geometric uncertainty measurements that can help refine robustness assessments in treatment planning.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103670/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43103670",
+      "content_type": "paper"
+    },
+    {
+      "title": "Decoding the Spatial Drivers of Radioimmunotherapy-Induced Lung Injury: An Explainable AI Framework Identifies Low-Dose Topography",
+      "summary": "Researchers utilized an explainable AI framework to identify low-dose radiation topography as a key driver of lung injury in patients receiving combined radioimmunotherapy. This approach provides a new method for interpreting spatial risk factors alongside traditional dosimetric constraints like V20.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103713/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43103713",
+      "content_type": "paper"
+    },
+    {
+      "title": "A jaw-partitioned VMAT strategy for enhancing spatial dose modulation in 3D-GRID and 3D-lattice radiotherapy",
+      "summary": "This in silico study evaluates a new jaw-partitioned VMAT strategy designed to enhance spatial dose modulation for bulky tumors. While dosimetric gains were achieved, the authors note that the approach increases monitor units and delivery time, which may impact clinical workflows.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099537/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43099537",
       "content_type": "paper"
     },
     {
@@ -62,68 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "From Imaging Guidance to Dosimetric and Staging Superiority: Impact of 68Ga-PSMA PET/CT and mpMRI on Target Delineation, Organs at Risk Sparing, and Biochemical Response in Prostate Cancer Radiotherapy-A Single-Center Experience",
-      "summary": "This single-center study evaluates the impact of advanced imaging, specifically 68Ga-PSMA PET/CT and mpMRI, on target volume definition for prostate cancer radiation therapy. The authors demonstrate how integrated imaging improves personalization of treatment volumes and organs-at-risk sparing compared to conventional staging.",
-      "category": "AI & Imaging",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43090737/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43090737",
-      "content_type": "paper"
-    },
-    {
-      "title": "Dose-painted VMAT for postoperative residual skull-base chordoma with 73.1 Gy residual-core escalation: A technical note",
-      "summary": "This study details the planning workflow and dosimetric profile of using VMAT to deliver high-dose escalation for residual skull-base chordoma. The report highlights the challenges of sparing the brainstem and optic apparatus while achieving therapeutic doses in complex anatomical regions.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098788/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43098788",
-      "content_type": "paper"
-    },
-    {
-      "title": "Long-term oncological outcomes, late side effects, and cosmesis of partial-breast versus whole-breast irradiation for early-stage breast cancer",
-      "summary": "A systematic review and meta-analysis of randomized controlled trials concludes that partial-breast irradiation is not a monolithic approach. It emphasizes that long-term oncological and cosmetic outcomes are highly dependent on specific techniques and fractionation schedules.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097223/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43097223",
-      "content_type": "paper"
-    },
-    {
-      "title": "Long-Term Outcomes After Pencil Beam Scanning Carbon Ion Radiotherapy for Unresectable Retroperitoneal Sarcomas",
-      "summary": "This study demonstrates the safety and clinical efficacy of pencil beam scanning carbon ion radiotherapy for unresectable retroperitoneal sarcomas. Findings suggest that higher linear energy transfer distribution within the gross tumor volume is associated with improved local control.",
-      "category": "Research",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43082434/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43082434",
-      "content_type": "paper"
-    },
-    {
-      "title": "Clinical Outcomes of Proton and Conventional Radiation For Stage IIA and IIB Seminoma",
-      "summary": "This study reviews clinical outcomes for Stage IIA/IIB seminoma patients treated with radiation therapy. The authors note that modern techniques, including proton therapy, warrant further investigation to maintain high clinical efficacy while reducing long-term toxicities.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080049/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43080049",
-      "content_type": "paper"
-    },
-    {
-      "title": "Transforming Stereotactic Radiosurgery with Artificial Intelligence: Toward Intelligent Planning and Streamlined Workflows",
-      "summary": "This article explores the integration of artificial intelligence in stereotactic radiosurgery to enhance treatment planning efficiency. It addresses the clinical challenge of managing increasing patient volumes and complex multi-lesion cases.",
-      "category": "AI & Imaging",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43082459/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43082459",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services has released the final rules for the 2027 Physician Fee Schedule and Hospital Outpatient Prospective Payment System, which take effect January 1, 2027. The rules include significant payment increases for proton therapy services in the hospital outpatient setting due to the redistribution of 340B drug payment savings.",
+      "summary": "The Centers for Medicare and Medicaid Services has released the final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. These rules, effective January 1, 2027, include adjustments to hospital outpatient payments that are expected to increase reimbursement for common proton therapy service codes.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
