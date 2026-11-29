@@ -60,6 +60,16 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099537/",
       "id": "pubmed.ncbi.nlm.nih.gov/43099537",
       "content_type": "paper"
+    },
+    {
+      "title": "Dosimetric feasibility of hippocampal-avoidance whole-brain radiotherapy on a 1.5 T MR-linac",
+      "summary": "Researchers assessed the dosimetric viability of performing hippocampal-avoidance whole-brain radiotherapy (HA-WBRT) on an MR-linac system. The study concludes that clinical plan requirements can be met and validated through phantom-based quality assurance.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104692/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43104692",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
