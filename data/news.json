@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:17:31.472747+00:00",
+  "updated_at": "2026-11-29T07:40:56.621143+00:00",
   "articles": [
     {
       "title": "Radiation Therapy for Adult Head and Neck Sarcomas: A Systematic Review With Emerging Perspectives on Particle Therapy",
@@ -13,8 +13,8 @@
     },
     {
       "title": "Deuteron beam radiotherapy: A Monte Carlo study relative to protons and helium ions",
-      "summary": "This study uses Monte Carlo simulations to compare the physical characteristics of deuteron beams against protons and helium ions. Findings suggest deuterons may offer a favorable balance between dose conformity and biological effectiveness, warranting further investigation for clinical radiotherapy.",
-      "category": "Medical Physics",
+      "summary": "This study evaluates the dosimetric properties of deuteron beams in comparison to protons and helium ions. The findings indicate that deuterons offer a favorable balance between dose conformity and biological effectiveness, suggesting potential as a future radiotherapy modality.",
+      "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-11-28",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104696/",
@@ -22,13 +22,23 @@
       "content_type": "paper"
     },
     {
-      "title": "Salvage proton radiotherapy for functioning and non-functioning recurrent pituitary adenoma",
-      "summary": "A retrospective study indicates that salvage proton radiotherapy is a feasible treatment option for recurrent pituitary adenomas. The results demonstrated favorable tumor control with predominantly low-grade toxicity in the observed patient cohort.",
+      "title": "Salvage proton radiotherapy for functioning and non-functioning recurrent pituitary adenoma. long-term results of a retrospective, single-center, observational cohort study",
+      "summary": "This retrospective study examines the outcomes of salvage proton therapy for recurrent pituitary adenomas. Results demonstrate that proton therapy is a feasible treatment option, providing effective tumor control with generally low toxicity profiles.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-11-28",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104458/",
       "id": "pubmed.ncbi.nlm.nih.gov/43104458",
+      "content_type": "paper"
+    },
+    {
+      "title": "Dosimetric feasibility of hippocampal-avoidance whole-brain radiotherapy on a 1.5 T MR-linac",
+      "summary": "Researchers assessed the dosimetric viability of performing hippocampal-avoidance whole-brain radiotherapy (HA-WBRT) on an MR-linac system. The study concludes that clinical plan requirements can be met and validated through phantom-based quality assurance.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104692/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43104692",
       "content_type": "paper"
     },
     {
@@ -62,8 +72,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Image-guided setup, residual positional deviations, and intrafraction motion in pediatric extracranial proton therapy",
-      "summary": "This prospective study confirms that CBCT-based image guidance improves setup accuracy for pediatric extracranial proton therapy. The data provides geometric uncertainty measurements that can help refine robustness assessments in treatment planning.",
+      "title": "Image-guided setup, residual positional deviations, and intrafraction motion in pediatric extracranial proton therapy: A prospective study",
+      "summary": "This study analyzes the impact of CBCT-based image guidance on setup accuracy in pediatric extracranial proton therapy. The findings offer empirical data on geometric uncertainties, which can assist in refining robustness assessments for treatment planning.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-11-27",
@@ -73,7 +83,7 @@
     },
     {
       "title": "Decoding the Spatial Drivers of Radioimmunotherapy-Induced Lung Injury: An Explainable AI Framework Identifies Low-Dose Topography",
-      "summary": "Researchers utilized an explainable AI framework to identify low-dose radiation topography as a key driver of lung injury in patients receiving combined radioimmunotherapy. This approach provides a new method for interpreting spatial risk factors alongside traditional dosimetric constraints like V20.",
+      "summary": "Researchers utilized an explainable AI framework to identify spatial drivers of lung injury in patients receiving combined radioimmunotherapy. The study highlights how low-dose radiation topography contributes to pneumonitis risk, offering a foundation for optimizing treatment strategies.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-11-27",
@@ -112,18 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Advances in Radiotherapy for Glioblastoma and IDH-Mutant High-Grade Astrocytoma: A Biological and Mechanistic Perspective",
-      "summary": "This narrative review evaluates the current state of radiotherapy for high-grade gliomas, synthesizing biological and mechanistic data. It examines the reference standard of 60 Gy partial-brain regimens in the context of emerging molecular and clinical evidence.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43088227/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43088227",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services has released the final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. These rules, effective January 1, 2027, include adjustments to hospital outpatient payments that are expected to increase reimbursement for common proton therapy service codes.",
+      "summary": "The Centers for Medicare and Medicaid Services finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which take effect January 1, 2027. The changes include significant adjustments to hospital outpatient payment rates for proton therapy, leading to a projected increase in reimbursement for common treatment codes.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
