@@ -70,6 +70,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104692/",
       "id": "pubmed.ncbi.nlm.nih.gov/43104692",
       "content_type": "paper"
+    },
+    {
+      "title": "Practical Method for Pretreatment Verification of Dose-Averaged LET in Brain Proton Therapy",
+      "summary": "Researchers developed a practical method to validate treatment planning system-calculated dose-averaged linear energy transfer in critical organs at risk. This approach supports safer proton therapy planning by improving the accuracy of toxicity mitigation strategies in CNS treatments.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110403/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43110403",
+      "content_type": "paper"
+    },
+    {
+      "title": "Prospective clinical trial of upright image-guided proton therapy for thoracic re-irradiation: interim results",
+      "summary": "Interim results from a prospective study indicate that upright image-guided intensity-modulated proton therapy for thoracic re-irradiation is feasible and safe. The study found this approach is dosimetrically superior to photon-based volumetric modulated arc therapy with preserved quality of life.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110142/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43110142",
+      "content_type": "paper"
+    },
+    {
+      "title": "Model-based risk-minimizing proton treatment planning for low-grade glioma patients: clinical implementation and early experience in a randomized prospective trial",
+      "summary": "This study demonstrates the clinical implementation of LET-aware treatment planning for low-grade glioma. The model successfully reduced the predicted risk of cerebral lesion while maintaining target coverage.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110141/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43110141",
+      "content_type": "paper"
+    },
+    {
+      "title": "DNA Double-Strand Break Modelling in Proton Relative Biological Effectiveness Estimation: A Scoping Review",
+      "summary": "A scoping review evaluates current DNA double-strand break modeling for estimating proton relative biological effectiveness. It highlights the need for greater standardization and integration of biologically validated response models to improve clinical application.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109946/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43109946",
+      "content_type": "paper"
+    },
+    {
+      "title": "Geometric comparison of 2 commercially available end-to-end test quality assurance phantoms for cranial stereotactic radiotherapy",
+      "summary": "This study compares two commercially available quality assurance phantoms to determine their impact on submillimeter geometric verification in cranial stereotactic radiotherapy. The findings help characterize phantom-dependent uncertainties in the treatment workflow.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109861/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43109861",
+      "content_type": "paper"
+    },
+    {
+      "title": "Isodose-Prescribed Proton Pencil Beam Scanning Stereotactic Body Radiotherapy for Central Lung Tumors: Comparison With Volumetric Modulated Arc Therapy",
+      "summary": "The study compares pencil beam scanning proton therapy with volumetric modulated arc therapy for central lung tumors. Results suggest that proton-based stereotactic body radiotherapy offers superior target coverage and reduced dose to organs at risk.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107340/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43107340",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
