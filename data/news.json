@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-01T02:32:09.997342+00:00",
+  "updated_at": "2026-12-02T02:59:39.145396+00:00",
   "articles": [
+    {
+      "title": "Review Article | Craniospinal Irradiation (CSI) Techniques: A Systematic Review of Comparative Dosimetric Outcomes, Organ-at-Risk Sparing, and Treatment Efficiency",
+      "summary": "This systematic review compares modern photon techniques with proton therapy for craniospinal irradiation. Findings indicate that proton therapy provides a significant advantage in reducing low-dose and integral-dose exposure, emphasizing the importance of institutional resources and clinical goals in technique selection.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114838/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43114838",
+      "content_type": "paper"
+    },
+    {
+      "title": "Sex-specific differences and predictors of severe radiation-induced lymphopenia in glioblastoma",
+      "summary": "This study identifies sex and baseline lymphocyte counts as predictors for radiation-induced lymphopenia in glioblastoma patients. Exploratory data suggest that female patients without baseline lymphopenia may see specific benefits from proton radiotherapy, warranting further prospective investigation.",
+      "category": "Research",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115876/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43115876",
+      "content_type": "paper"
+    },
+    {
+      "title": "A Monte-Carlo based framework for mean transit time analysis in voxelized domains",
+      "summary": "Researchers developed a path-tracing Monte-Carlo framework to analyze hemodynamic transit times in voxelized vascular networks. This method aims to improve the precision of hemodynamics-driven dosimetry in clinical radiation settings.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118151/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43118151",
+      "content_type": "paper"
+    },
+    {
+      "title": "Computed tomography-based artificial intelligence and radiomics for chemotherapy- and radiotherapy-related cardiotoxicity: A mini-review",
+      "summary": "This review explores the growing role of AI and radiomics in identifying cardiovascular toxicity related to cancer therapies. It highlights the potential for using standard radiotherapy planning CT scans to derive actionable cardiovascular information.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115666/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43115666",
+      "content_type": "paper"
+    },
+    {
+      "title": "Definitive chemoradiotherapy after induction chemoimmunotherapy for unresectable stage III non-small cell lung cancer initially ineligible for concurrent chemoradiotherapy: a real-world study",
+      "summary": "This real-world study investigates outcomes for high-burden NSCLC patients treated with induction chemoimmunotherapy followed by definitive chemoradiotherapy. An AI-derived imaging classifier was utilized to assess tumor burden, demonstrating potential for objective patient selection in complex clinical scenarios.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115445/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43115445",
+      "content_type": "paper"
+    },
     {
       "title": "Practical Method for Pretreatment Verification of Dose-Averaged LET in Brain Proton Therapy",
       "summary": "Researchers developed a practical method to validate treatment planning system-calculated dose-averaged linear energy transfer in critical organs at risk. This approach supports safer proton therapy planning by improving the accuracy of toxicity mitigation strategies in CNS treatments.",
@@ -52,6 +102,16 @@
       "content_type": "paper"
     },
     {
+      "title": "Multidisciplinary Approach to the Management of Technically Resectable/Medically Operable Stage III Non-Small Cell Lung Cancer - Part 2 Adjuvant Management: Executive Summary",
+      "summary": "The ARS Thoracic AUC panel provides updated multidisciplinary consensus guidelines for the adjuvant management of locally advanced non-small cell lung cancer. This executive summary serves as a clinical reference for managing treatment pathways in this patient population.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110404/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43110404",
+      "content_type": "paper"
+    },
+    {
       "title": "Isodose-Prescribed Proton Pencil Beam Scanning Stereotactic Body Radiotherapy for Central Lung Tumors: Comparison With Volumetric Modulated Arc Therapy",
       "summary": "The study compares pencil beam scanning proton therapy with volumetric modulated arc therapy for central lung tumors. Results suggest that proton-based stereotactic body radiotherapy offers superior target coverage and reduced dose to organs at risk.",
       "category": "Proton Therapy",
@@ -62,68 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Radiation Therapy for Adult Head and Neck Sarcomas: A Systematic Review With Emerging Perspectives on Particle Therapy",
-      "summary": "This review summarizes the current landscape of managing adult head and neck sarcomas, noting that clinical evidence for particle therapy remains preliminary. It highlights the need for prospective, biologically informed studies to better define the role of proton and carbon ion therapy in these cases.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43105235/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43105235",
-      "content_type": "paper"
-    },
-    {
-      "title": "Deuteron beam radiotherapy: A Monte Carlo study relative to protons and helium ions",
-      "summary": "This study evaluates the dosimetric properties of deuteron beams in comparison to protons and helium ions. The findings indicate that deuterons offer a favorable balance between dose conformity and biological effectiveness, suggesting potential as a future radiotherapy modality.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104696/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43104696",
-      "content_type": "paper"
-    },
-    {
-      "title": "Salvage proton radiotherapy for functioning and non-functioning recurrent pituitary adenoma. long-term results of a retrospective, single-center, observational cohort study",
-      "summary": "This retrospective study examines the outcomes of salvage proton therapy for recurrent pituitary adenomas. Results demonstrate that proton therapy is a feasible treatment option, providing effective tumor control with generally low toxicity profiles.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104458/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43104458",
-      "content_type": "paper"
-    },
-    {
-      "title": "Dosimetric feasibility of hippocampal-avoidance whole-brain radiotherapy on a 1.5 T MR-linac",
-      "summary": "Researchers assessed the dosimetric viability of performing hippocampal-avoidance whole-brain radiotherapy (HA-WBRT) on an MR-linac system. The study concludes that clinical plan requirements can be met and validated through phantom-based quality assurance.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104692/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43104692",
-      "content_type": "paper"
-    },
-    {
-      "title": "Monte Carlo simulations as the cornerstone of next-generation patient-specific quality assurance in particle therapy",
-      "summary": "This report details European Particle Therapy Network guidelines for phantom-less patient-specific quality assurance. It emphasizes the necessity of Monte Carlo-based independent dose calculations and log-file analysis to manage the steep dose gradients inherent in intensity-modulated particle therapy.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100638/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43100638",
-      "content_type": "paper"
-    },
-    {
-      "title": "Simultaneous integrated boost carbon ion radiotherapy for locally advanced pancreatic cancer: Dosimetric feasibility and interfractional dose stability",
-      "summary": "A study evaluating high-dose carbon ion radiotherapy for locally advanced pancreatic cancer demonstrates that delivering 75 Gy(RBE) in 15 fractions is dosimetrically feasible. Results show the technique maintains organ-at-risk constraints without significant interfractional dose deterioration.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099794/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43099794",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, set to take effect January 1, 2027. The final rules include a notable increase in payment for hospital-based proton therapy services, though stakeholders remain concerned about the stability of long-term reimbursement rates for freestanding centers.",
+      "summary": "The Centers for Medicare and Medicaid Services finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which include significant changes for proton therapy reimbursement. The final rule shifts funding through the 340B drug payment redistribution, resulting in increased payment rates for many hospital-based proton therapy services.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
