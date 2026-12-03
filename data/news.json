@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-02T02:59:39.145396+00:00",
+  "updated_at": "2026-12-03T07:47:00.552652+00:00",
   "articles": [
+    {
+      "title": "Associations of radiotherapy quality assurance and dosimetric parameters with clinical outcomes in glioblastoma: the ARGOS post hoc analysis of the EORTC-1709-BTG/CCTG CE.8 (MIRAGE) trial",
+      "summary": "This post hoc analysis of the MIRAGE trial investigated the impact of radiotherapy quality assurance and dosimetric parameters on clinical outcomes in glioblastoma patients. The study suggests that continuous dosimetric parameters related to non-target brain tissue exposure provide complementary prognostic information to categorical quality assurance classifications.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126383/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43126383",
+      "content_type": "paper"
+    },
+    {
+      "title": "Fully digital customized intraoral stent for head and neck cancer radiotherapy: dosimetric and clinical outcomes of a randomized phase II trial",
+      "summary": "This randomized trial evaluated the use of a fully digital customized intraoral stent workflow in head and neck cancer radiotherapy. Findings indicate the workflow is feasible and reduces radiation exposure to healthy oral tissues, although it did not show a reduction in radiation-induced oral mucositis, highlighting the multifactorial nature of the toxicity.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126060/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43126060",
+      "content_type": "paper"
+    },
+    {
+      "title": "Construction and evaluation of an automatic scoring and grading visualization system for inter-slice contour irregularity in target volumes",
+      "summary": "Researchers developed an automated tool to identify and grade inter-slice contour irregularities in radiation therapy planning. The system successfully flags inconsistencies, allowing for targeted physician review and improved contouring reliability.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121463/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43121463",
+      "content_type": "paper"
+    },
     {
       "title": "Review Article | Craniospinal Irradiation (CSI) Techniques: A Systematic Review of Comparative Dosimetric Outcomes, Organ-at-Risk Sparing, and Treatment Efficiency",
       "summary": "This systematic review compares modern photon techniques with proton therapy for craniospinal irradiation. Findings indicate that proton therapy provides a significant advantage in reducing low-dose and integral-dose exposure, emphasizing the importance of institutional resources and clinical goals in technique selection.",
@@ -52,6 +82,26 @@
       "content_type": "paper"
     },
     {
+      "title": "Towards consensus on practical probabilistic evaluation metrics for clinical decision making in radiotherapy",
+      "summary": "This study explores the potential for probabilistic evaluation metrics to improve clinical decision-making in radiation therapy. Radiation oncologists expressed support for these metrics, though further validation in both proton and photon therapy is required for clinical adoption.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119084/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43119084",
+      "content_type": "paper"
+    },
+    {
+      "title": "Systematic parameter optimization of quantum molecular dynamics models using multi-ion fragmentation data: implications for hadron therapy",
+      "summary": "This study presents a systematic calibration of quantum molecular dynamics (QMD) models to improve the simulation of nuclear fragmentation for hadron therapy applications. The optimized framework aims to enhance predictive accuracy in treatment planning for ion-based radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118609/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43118609",
+      "content_type": "paper"
+    },
+    {
       "title": "Practical Method for Pretreatment Verification of Dose-Averaged LET in Brain Proton Therapy",
       "summary": "Researchers developed a practical method to validate treatment planning system-calculated dose-averaged linear energy transfer in critical organs at risk. This approach supports safer proton therapy planning by improving the accuracy of toxicity mitigation strategies in CNS treatments.",
       "category": "Proton Therapy",
@@ -72,58 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Model-based risk-minimizing proton treatment planning for low-grade glioma patients: clinical implementation and early experience in a randomized prospective trial",
-      "summary": "This study demonstrates the clinical implementation of LET-aware treatment planning for low-grade glioma. The model successfully reduced the predicted risk of cerebral lesion while maintaining target coverage.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110141/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43110141",
-      "content_type": "paper"
-    },
-    {
-      "title": "DNA Double-Strand Break Modelling in Proton Relative Biological Effectiveness Estimation: A Scoping Review",
-      "summary": "A scoping review evaluates current DNA double-strand break modeling for estimating proton relative biological effectiveness. It highlights the need for greater standardization and integration of biologically validated response models to improve clinical application.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43109946/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43109946",
-      "content_type": "paper"
-    },
-    {
-      "title": "Geometric comparison of 2 commercially available end-to-end test quality assurance phantoms for cranial stereotactic radiotherapy",
-      "summary": "This study compares two commercially available quality assurance phantoms to determine their impact on submillimeter geometric verification in cranial stereotactic radiotherapy. The findings help characterize phantom-dependent uncertainties in the treatment workflow.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43109861/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43109861",
-      "content_type": "paper"
-    },
-    {
-      "title": "Multidisciplinary Approach to the Management of Technically Resectable/Medically Operable Stage III Non-Small Cell Lung Cancer - Part 2 Adjuvant Management: Executive Summary",
-      "summary": "The ARS Thoracic AUC panel provides updated multidisciplinary consensus guidelines for the adjuvant management of locally advanced non-small cell lung cancer. This executive summary serves as a clinical reference for managing treatment pathways in this patient population.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110404/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43110404",
-      "content_type": "paper"
-    },
-    {
-      "title": "Isodose-Prescribed Proton Pencil Beam Scanning Stereotactic Body Radiotherapy for Central Lung Tumors: Comparison With Volumetric Modulated Arc Therapy",
-      "summary": "The study compares pencil beam scanning proton therapy with volumetric modulated arc therapy for central lung tumors. Results suggest that proton-based stereotactic body radiotherapy offers superior target coverage and reduced dose to organs at risk.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107340/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43107340",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which include significant changes for proton therapy reimbursement. The final rule shifts funding through the 340B drug payment redistribution, resulting in increased payment rates for many hospital-based proton therapy services.",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) released final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. The ruling includes a significant increase in hospital outpatient payments for proton therapy services resulting from budget-neutral redistribution related to the 340B drug program.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
@@ -133,9 +133,9 @@
     },
     {
       "title": "BayCare Proton Center Treats First Patient on Mevion S250 FIT™ with Leo Cancer Care's Marie® Solution",
-      "summary": "BayCare Proton Center has initiated clinical operations using the Mevion S250 FIT proton therapy system integrated with Leo Cancer Care's upright patient positioning technology.",
+      "summary": "The BayCare Proton Center has successfully initiated patient treatments using the Mevion S250 FIT proton therapy system combined with the Marie solution from Leo Cancer Care. This deployment highlights recent advancements in compact proton therapy delivery and patient positioning technology.",
       "category": "Proton Therapy",
-      "source": "PR Newswire",
+      "source": "Proton Center Developments",
       "published_date": "2026-11-05",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZTZwNVpRYkZvMDlOWFpWN0tVQWZQMUtjRk9vYlpiVE9lVUNJc1RDY0tWbno3SHFSNndFSm1aa2dPdkdRcjNZdGdhTFFjcmhLblZCQ053TXZsaUFQcVc3WU1JeFZ3Z0JBN19neExjRGdYeTBFY2dDYjA2WmFzTV8xcFB4cmk5WHpOSkFGSmluWUhqYUM2cC1BU09lVTFGem5OOWtCck9KOEhvMnhJNWFvU1JPQzRMcURiM2c4MEtWZDJoT0hSZXQ0eXBwUGhFUEZvaDY1WElpVUZRcEZLZS0zaFVKQWRhQ2R1Z2c?oc=5",
       "id": "news.google.com/rss/articles/CBMi6gFBVV95cUxOZTZwNVpRYkZvMDlOWFpWN0tVQWZQMUtjRk9vYlpiVE9lVUNJc1RDY0tWbno3SHFSNndFSm1aa2dPdkdRcjNZdGdhTFFjcmhLblZCQ053TXZsaUFQcVc3WU1JeFZ3Z0JBN19neEx",
@@ -153,7 +153,7 @@
     },
     {
       "title": "ASTRO updates guideline on shorter-course radiation therapy for localized prostate cancer",
-      "summary": "The American Society for Radiation Oncology (ASTRO) has released updated clinical guidelines regarding the use of shorter-course radiation therapy for patients with localized prostate cancer. These guidelines reflect the latest evidence on treatment efficacy and standard-of-care practices.",
+      "summary": "ASTRO has released updated clinical guidelines regarding the use of hypofractionated radiation therapy for patients with localized prostate cancer. The update reflects evolving standards of care aimed at improving treatment efficiency and patient convenience.",
       "category": "Radiation Oncology",
       "source": "ASTRO News",
       "published_date": "2026-10-27",
@@ -163,9 +163,9 @@
     },
     {
       "title": "IBA treats first patient in clinical trial of FLASH proton therapy for head and neck cancer",
-      "summary": "IBA has successfully treated the first patient in a clinical trial investigating the use of FLASH proton therapy for head and neck cancer, marking a milestone in high-dose-rate research.",
+      "summary": "IBA has reached a clinical milestone by treating the first patient in a trial investigating FLASH proton therapy for head and neck cancer. This study explores the potential for ultra-high dose-rate delivery to impact clinical outcomes in radiation oncology.",
       "category": "Proton Therapy",
-      "source": "DOTmed",
+      "source": "Proton Center Developments",
       "published_date": "2026-10-26",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZbDRsU202UFFzZTdRaWdPamdoa1hqVjJtZXRKOHE3ODlKVkZMY1Uxa1duaGZjSmQzMFhRS1RFc3dwelVWOUlHal9vWmJhSy1s?oc=5",
       "id": "news.google.com/rss/articles/CBMiUEFVX3lxTFBZbDRsU202UFFzZTdRaWdPamdoa1hqVjJtZXRKOHE3ODlKVkZMY1Uxa1duaGZjSmQzMFhRS1RFc3dwelVWOUlHal9vWmJhSy1s?oc=5",
