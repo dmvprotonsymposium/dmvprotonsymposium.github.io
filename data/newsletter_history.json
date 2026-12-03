@@ -190,6 +190,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110404/",
       "id": "pubmed.ncbi.nlm.nih.gov/43110404",
       "content_type": "paper"
+    },
+    {
+      "title": "Associations of radiotherapy quality assurance and dosimetric parameters with clinical outcomes in glioblastoma: the ARGOS post hoc analysis of the EORTC-1709-BTG/CCTG CE.8 (MIRAGE) trial",
+      "summary": "This post hoc analysis of the MIRAGE trial investigated the impact of radiotherapy quality assurance and dosimetric parameters on clinical outcomes in glioblastoma patients. The study suggests that continuous dosimetric parameters related to non-target brain tissue exposure provide complementary prognostic information to categorical quality assurance classifications.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126383/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43126383",
+      "content_type": "paper"
+    },
+    {
+      "title": "Fully digital customized intraoral stent for head and neck cancer radiotherapy: dosimetric and clinical outcomes of a randomized phase II trial",
+      "summary": "This randomized trial evaluated the use of a fully digital customized intraoral stent workflow in head and neck cancer radiotherapy. Findings indicate the workflow is feasible and reduces radiation exposure to healthy oral tissues, although it did not show a reduction in radiation-induced oral mucositis, highlighting the multifactorial nature of the toxicity.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126060/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43126060",
+      "content_type": "paper"
+    },
+    {
+      "title": "Construction and evaluation of an automatic scoring and grading visualization system for inter-slice contour irregularity in target volumes",
+      "summary": "Researchers developed an automated tool to identify and grade inter-slice contour irregularities in radiation therapy planning. The system successfully flags inconsistencies, allowing for targeted physician review and improved contouring reliability.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121463/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43121463",
+      "content_type": "paper"
+    },
+    {
+      "title": "Towards consensus on practical probabilistic evaluation metrics for clinical decision making in radiotherapy",
+      "summary": "This study explores the potential for probabilistic evaluation metrics to improve clinical decision-making in radiation therapy. Radiation oncologists expressed support for these metrics, though further validation in both proton and photon therapy is required for clinical adoption.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119084/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43119084",
+      "content_type": "paper"
+    },
+    {
+      "title": "Systematic parameter optimization of quantum molecular dynamics models using multi-ion fragmentation data: implications for hadron therapy",
+      "summary": "This study presents a systematic calibration of quantum molecular dynamics (QMD) models to improve the simulation of nuclear fragmentation for hadron therapy applications. The optimized framework aims to enhance predictive accuracy in treatment planning for ion-based radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118609/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43118609",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
