@@ -240,6 +240,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118609/",
       "id": "pubmed.ncbi.nlm.nih.gov/43118609",
       "content_type": "paper"
+    },
+    {
+      "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
+      "summary": "This prospective study evaluates an S-1-based concurrent proton therapy strategy for locally advanced pancreatic cancer. Results indicate the treatment is tolerable, though the study highlights the need for careful management of gastrointestinal events.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43131080",
+      "content_type": "paper"
+    },
+    {
+      "title": "Sociodemographic Factors Associated with Definitive Chemoradiation using Proton Beam Therapy for Oropharyngeal Squamous Cell Carcinoma",
+      "summary": "This research examines sociodemographic disparities in the utilization of proton beam therapy for oropharyngeal squamous cell carcinoma. The authors report that private insurance status is a significant factor in access to this modality.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130041/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43130041",
+      "content_type": "paper"
+    },
+    {
+      "title": "MgO:Eu,Li as a time-resolved, Cherenkov-suppressed scintillator for fiber-optic dosimetry in clinical LINAC beams",
+      "summary": "Researchers evaluated MgO:Eu,Li phosphors as potential radioluminescent materials for fiber-optic dosimetry. The study demonstrates stable and repeatable responses, suggesting potential for real-time dose measurement improvements in clinical linear accelerator beams.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131773/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43131773",
+      "content_type": "paper"
+    },
+    {
+      "title": "Positioning uncertainty margins for robust optimization in kidney stereotactic body proton therapy",
+      "summary": "This study establishes optimal positioning uncertainty margins for stereotactic body proton therapy of the kidney. The findings suggest that intrafraction repositioning can significantly improve the agreement between planned and delivered dose distributions.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127602/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43127602",
+      "content_type": "paper"
+    },
+    {
+      "title": "Distinct radiobiological responses to accelerator-based BNCT in SAS oral squamous cell carcinoma and MCF-7 breast cancer cells",
+      "summary": "This study investigates the radiobiological effects of accelerator-based boron neutron capture therapy using proton beam-generated neutrons. The results highlight differing cellular responses between oral squamous cell carcinoma and breast cancer models.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125790/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43125790",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
