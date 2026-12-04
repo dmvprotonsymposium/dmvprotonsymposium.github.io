@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-03T07:47:00.552652+00:00",
+  "updated_at": "2026-12-04T08:02:17.098858+00:00",
   "articles": [
+    {
+      "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
+      "summary": "This prospective study evaluates an S-1-based concurrent proton therapy strategy for locally advanced pancreatic cancer. Results indicate the treatment is tolerable, though the study highlights the need for careful management of gastrointestinal events.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43131080",
+      "content_type": "paper"
+    },
+    {
+      "title": "Sociodemographic Factors Associated with Definitive Chemoradiation using Proton Beam Therapy for Oropharyngeal Squamous Cell Carcinoma",
+      "summary": "This research examines sociodemographic disparities in the utilization of proton beam therapy for oropharyngeal squamous cell carcinoma. The authors report that private insurance status is a significant factor in access to this modality.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130041/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43130041",
+      "content_type": "paper"
+    },
+    {
+      "title": "MgO:Eu,Li as a time-resolved, Cherenkov-suppressed scintillator for fiber-optic dosimetry in clinical LINAC beams",
+      "summary": "Researchers evaluated MgO:Eu,Li phosphors as potential radioluminescent materials for fiber-optic dosimetry. The study demonstrates stable and repeatable responses, suggesting potential for real-time dose measurement improvements in clinical linear accelerator beams.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131773/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43131773",
+      "content_type": "paper"
+    },
     {
       "title": "Associations of radiotherapy quality assurance and dosimetric parameters with clinical outcomes in glioblastoma: the ARGOS post hoc analysis of the EORTC-1709-BTG/CCTG CE.8 (MIRAGE) trial",
       "summary": "This post hoc analysis of the MIRAGE trial investigated the impact of radiotherapy quality assurance and dosimetric parameters on clinical outcomes in glioblastoma patients. The study suggests that continuous dosimetric parameters related to non-target brain tissue exposure provide complementary prognostic information to categorical quality assurance classifications.",
@@ -29,6 +59,26 @@
       "published_date": "2026-12-02",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121463/",
       "id": "pubmed.ncbi.nlm.nih.gov/43121463",
+      "content_type": "paper"
+    },
+    {
+      "title": "Positioning uncertainty margins for robust optimization in kidney stereotactic body proton therapy",
+      "summary": "This study establishes optimal positioning uncertainty margins for stereotactic body proton therapy of the kidney. The findings suggest that intrafraction repositioning can significantly improve the agreement between planned and delivered dose distributions.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127602/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43127602",
+      "content_type": "paper"
+    },
+    {
+      "title": "Distinct radiobiological responses to accelerator-based BNCT in SAS oral squamous cell carcinoma and MCF-7 breast cancer cells",
+      "summary": "This study investigates the radiobiological effects of accelerator-based boron neutron capture therapy using proton beam-generated neutrons. The results highlight differing cellular responses between oral squamous cell carcinoma and breast cancer models.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125790/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43125790",
       "content_type": "paper"
     },
     {
@@ -72,58 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Definitive chemoradiotherapy after induction chemoimmunotherapy for unresectable stage III non-small cell lung cancer initially ineligible for concurrent chemoradiotherapy: a real-world study",
-      "summary": "This real-world study investigates outcomes for high-burden NSCLC patients treated with induction chemoimmunotherapy followed by definitive chemoradiotherapy. An AI-derived imaging classifier was utilized to assess tumor burden, demonstrating potential for objective patient selection in complex clinical scenarios.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115445/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43115445",
-      "content_type": "paper"
-    },
-    {
-      "title": "Towards consensus on practical probabilistic evaluation metrics for clinical decision making in radiotherapy",
-      "summary": "This study explores the potential for probabilistic evaluation metrics to improve clinical decision-making in radiation therapy. Radiation oncologists expressed support for these metrics, though further validation in both proton and photon therapy is required for clinical adoption.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119084/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43119084",
-      "content_type": "paper"
-    },
-    {
-      "title": "Systematic parameter optimization of quantum molecular dynamics models using multi-ion fragmentation data: implications for hadron therapy",
-      "summary": "This study presents a systematic calibration of quantum molecular dynamics (QMD) models to improve the simulation of nuclear fragmentation for hadron therapy applications. The optimized framework aims to enhance predictive accuracy in treatment planning for ion-based radiotherapy.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118609/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43118609",
-      "content_type": "paper"
-    },
-    {
-      "title": "Practical Method for Pretreatment Verification of Dose-Averaged LET in Brain Proton Therapy",
-      "summary": "Researchers developed a practical method to validate treatment planning system-calculated dose-averaged linear energy transfer in critical organs at risk. This approach supports safer proton therapy planning by improving the accuracy of toxicity mitigation strategies in CNS treatments.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110403/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43110403",
-      "content_type": "paper"
-    },
-    {
-      "title": "Prospective clinical trial of upright image-guided proton therapy for thoracic re-irradiation: interim results",
-      "summary": "Interim results from a prospective study indicate that upright image-guided intensity-modulated proton therapy for thoracic re-irradiation is feasible and safe. The study found this approach is dosimetrically superior to photon-based volumetric modulated arc therapy with preserved quality of life.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110142/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43110142",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) released final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. The ruling includes a significant increase in hospital outpatient payments for proton therapy services resulting from budget-neutral redistribution related to the 340B drug program.",
+      "summary": "CMS has finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which include significant payment adjustments for proton therapy services. The final rule updates reimbursement structures, with specific implications for both hospital-based and freestanding proton therapy centers effective January 1, 2027.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
