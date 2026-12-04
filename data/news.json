@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-04T08:02:17.098858+00:00",
+  "updated_at": "2026-12-04T20:58:55.440240+00:00",
   "articles": [
+    {
+      "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies",
+      "summary": "This study demonstrates that upright image-guided proton therapy using a gantry-less system is feasible for pediatric patients. Findings indicate accurate patient positioning, prescription-compliant dosimetry, and favorable early clinical outcomes for complex tumor locations.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135204/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43135204",
+      "content_type": "paper"
+    },
+    {
+      "title": "Impact of multileaf collimator cleaning on commissioning of an enhanced leaf model",
+      "summary": "Research shows that consistent multileaf collimator cleaning improves the reproducibility of commissioning measurements and enhances clinical dosimetric agreement. The study provides quantitative evidence supporting maintenance protocols to optimize the performance of modulated radiation therapy fields.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137597/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43137597",
+      "content_type": "paper"
+    },
+    {
+      "title": "Image quality benchmark test of a novel all-in-one integrated CT-Linac system",
+      "summary": "This study evaluates a novel integrated CT-Linac system, finding favorable image quality under standard clinical protocols. The research offers a reproducible framework for benchmarking IGRT and adaptive radiotherapy workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133515/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43133515",
+      "content_type": "paper"
+    },
+    {
+      "title": "Clinical applications of artificial intelligence in oncology treatment planning",
+      "summary": "This systematic review analyzes the integration of machine learning and deep learning models in radiotherapy treatment planning. It evaluates the current state of validated AI tools for improving clinical efficiency and decision-making in oncology.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135487/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43135487",
+      "content_type": "paper"
+    },
+    {
+      "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
+      "summary": "Morristown Medical Center has officially unveiled its new proton therapy system, marking a significant advancement in local cancer treatment capabilities. The facility is equipped to provide advanced radiation oncology services for patients in the region.",
+      "category": "Proton Therapy",
+      "source": "Proton Center Developments",
+      "published_date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU2TXJjY0hfeG1KbHZlVkljOTlXUUtidjJmT2tWdzhiSHVUYTNBS3BTemxVbFhWQjhNdmstdXFRWQ?oc=5",
+      "id": "news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU",
+      "content_type": "news"
+    },
     {
       "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
       "summary": "This prospective study evaluates an S-1-based concurrent proton therapy strategy for locally advanced pancreatic cancer. Results indicate the treatment is tolerable, though the study highlights the need for careful management of gastrointestinal events.",
@@ -23,12 +73,22 @@
     },
     {
       "title": "MgO:Eu,Li as a time-resolved, Cherenkov-suppressed scintillator for fiber-optic dosimetry in clinical LINAC beams",
-      "summary": "Researchers evaluated MgO:Eu,Li phosphors as potential radioluminescent materials for fiber-optic dosimetry. The study demonstrates stable and repeatable responses, suggesting potential for real-time dose measurement improvements in clinical linear accelerator beams.",
+      "summary": "This technical study evaluates MgO:Eu,Li phosphors as materials for real-time fiber-optic dosimetry in clinical radiotherapy. The findings demonstrate a stable, repeatable signal with suppressed Cherenkov radiation, offering a potential advancement for precise in-vivo dosimetry.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-03",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131773/",
       "id": "pubmed.ncbi.nlm.nih.gov/43131773",
+      "content_type": "paper"
+    },
+    {
+      "title": "Site-Specific Heterogeneity of Genomic Radiosensitivity Across Primary Tumours and Regional and Distant Metastases in Breast Cancer",
+      "summary": "This research examines differences in genomic radiosensitivity between primary breast tumors and metastatic sites. The results suggest that single-specimen assessments may not fully account for site-associated variations, supporting the need for multicompartment profiling to guide personalized radiation therapy.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131863/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43131863",
       "content_type": "paper"
     },
     {
@@ -69,56 +129,6 @@
       "published_date": "2026-12-02",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43127602/",
       "id": "pubmed.ncbi.nlm.nih.gov/43127602",
-      "content_type": "paper"
-    },
-    {
-      "title": "Distinct radiobiological responses to accelerator-based BNCT in SAS oral squamous cell carcinoma and MCF-7 breast cancer cells",
-      "summary": "This study investigates the radiobiological effects of accelerator-based boron neutron capture therapy using proton beam-generated neutrons. The results highlight differing cellular responses between oral squamous cell carcinoma and breast cancer models.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125790/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43125790",
-      "content_type": "paper"
-    },
-    {
-      "title": "Review Article | Craniospinal Irradiation (CSI) Techniques: A Systematic Review of Comparative Dosimetric Outcomes, Organ-at-Risk Sparing, and Treatment Efficiency",
-      "summary": "This systematic review compares modern photon techniques with proton therapy for craniospinal irradiation. Findings indicate that proton therapy provides a significant advantage in reducing low-dose and integral-dose exposure, emphasizing the importance of institutional resources and clinical goals in technique selection.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43114838/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43114838",
-      "content_type": "paper"
-    },
-    {
-      "title": "Sex-specific differences and predictors of severe radiation-induced lymphopenia in glioblastoma",
-      "summary": "This study identifies sex and baseline lymphocyte counts as predictors for radiation-induced lymphopenia in glioblastoma patients. Exploratory data suggest that female patients without baseline lymphopenia may see specific benefits from proton radiotherapy, warranting further prospective investigation.",
-      "category": "Research",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115876/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43115876",
-      "content_type": "paper"
-    },
-    {
-      "title": "A Monte-Carlo based framework for mean transit time analysis in voxelized domains",
-      "summary": "Researchers developed a path-tracing Monte-Carlo framework to analyze hemodynamic transit times in voxelized vascular networks. This method aims to improve the precision of hemodynamics-driven dosimetry in clinical radiation settings.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118151/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43118151",
-      "content_type": "paper"
-    },
-    {
-      "title": "Computed tomography-based artificial intelligence and radiomics for chemotherapy- and radiotherapy-related cardiotoxicity: A mini-review",
-      "summary": "This review explores the growing role of AI and radiomics in identifying cardiovascular toxicity related to cancer therapies. It highlights the potential for using standard radiotherapy planning CT scans to derive actionable cardiovascular information.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115666/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43115666",
       "content_type": "paper"
     },
     {
@@ -169,16 +179,6 @@
       "published_date": "2026-10-26",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZbDRsU202UFFzZTdRaWdPamdoa1hqVjJtZXRKOHE3ODlKVkZMY1Uxa1duaGZjSmQzMFhRS1RFc3dwelVWOUlHal9vWmJhSy1s?oc=5",
       "id": "news.google.com/rss/articles/CBMiUEFVX3lxTFBZbDRsU202UFFzZTdRaWdPamdoa1hqVjJtZXRKOHE3ODlKVkZMY1Uxa1duaGZjSmQzMFhRS1RFc3dwelVWOUlHal9vWmJhSy1s?oc=5",
-      "content_type": "news"
-    },
-    {
-      "title": "Hampton University Proton Cancer Institute opens new wellness space",
-      "summary": "The Hampton University Proton Cancer Institute has inaugurated a new wellness facility dedicated to supporting patients and their caregivers. This regional development enhances the supportive care infrastructure at this key proton therapy center in the DMV area.",
-      "category": "Regional",
-      "source": "WTKR",
-      "published_date": "2026-10-21",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPempNS09teVB2OFV1WkNnNTNpV25oWXdFLTV5YXk1S3p3NEF4ek1iRUZWeXRYdVlkSHRjUlZ4TW1VVlFkX2x2U0RpcjA3bTJ3ZmQwWThmZlpGOGN0V0hDcmtpSERRN2VOZjgwdVJrajVNRXRvcWZpdEVuS0ZCa0RjNGx3MGFCaXJpazhnbWZPdGF3WUpmUUdDS1pOQjNodVFKek1qX08yVFdSVjJaSE1tUTliWDU1YzhMZUE1ejBuYkF1NGdFcXRXNDBkMFFvYk1mWWgxZW1lSFJldXhULWdB?oc=5",
-      "id": "news.google.com/rss/articles/CBMi3wFBVV95cUxPempNS09teVB2OFV1WkNnNTNpV25oWXdFLTV5YXk1S3p3NEF4ek1iRUZWeXRYdVlkSHRjUlZ4TW1VVlFkX2x2U0RpcjA3bTJ3ZmQwWThmZlpGOGN0V0hDcmtpSERRN2VOZjgwdVJ",
       "content_type": "news"
     }
   ]
