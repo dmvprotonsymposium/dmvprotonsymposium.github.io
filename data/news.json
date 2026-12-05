@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:00:04.286570+00:00",
+  "updated_at": "2026-12-05T20:40:45.809658+00:00",
   "articles": [
     {
       "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies",
@@ -13,7 +13,7 @@
     },
     {
       "title": "Impact of multileaf collimator cleaning on commissioning of an enhanced leaf model",
-      "summary": "Research shows that consistent multileaf collimator cleaning improves the reproducibility of commissioning measurements and enhances clinical dosimetric agreement. The study provides quantitative evidence supporting maintenance protocols to optimize the performance of modulated radiation therapy fields.",
+      "summary": "This research quantifies the benefits of regular multileaf collimator cleaning on the commissioning of enhanced leaf models for radiotherapy. Findings show that consistent cleaning improves dosimetric agreement and reproducibility, particularly in highly modulated fields, providing practical guidance for quality assurance programs.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-04",
@@ -23,8 +23,8 @@
     },
     {
       "title": "Image quality benchmark test of a novel all-in-one integrated CT-Linac system",
-      "summary": "This study evaluates a novel integrated CT-Linac system, finding favorable image quality under standard clinical protocols. The research offers a reproducible framework for benchmarking IGRT and adaptive radiotherapy workflows.",
-      "category": "AI & Imaging",
+      "summary": "This article presents a benchmarking framework for assessing image quality in integrated CT-Linac systems. The study provides a methodology for protocol optimization and performance verification, supporting more accurate image-guided and adaptive radiotherapy workflows.",
+      "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-04",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43133515/",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Clinical applications of artificial intelligence in oncology treatment planning",
-      "summary": "This systematic review evaluates the current clinical landscape of AI in radiation oncology treatment planning. The study synthesizes results from validated deep learning and machine learning models to provide an overview of their effectiveness and integration into modern clinical workflows.",
+      "summary": "This systematic review explores the current clinical applications of artificial intelligence in oncology treatment planning. It evaluates the effectiveness of various deep learning and machine learning models in transforming diagnostic and planning strategies within the radiation oncology field.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-04",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Automated Radiotherapy Planning for Hepatocellular Carcinoma via 1D CNN-Based Dose Prediction and Fluence Reconstruction-Based Conversion to Deliverable Treatment Plans",
-      "summary": "Researchers demonstrated an automated planning framework for hepatocellular carcinoma using deep learning-based dose prediction. The integration of fluence reconstruction enables the rapid generation of clinically deliverable plans, potentially improving workflow efficiency in radiation oncology.",
+      "summary": "This study demonstrates that a deep learning-based dose prediction model integrated with treatment planning system reconstruction can automate the generation of deliverable radiotherapy plans for hepatocellular carcinoma. The approach significantly reduced the time required for plan approval, highlighting the potential for AI to streamline clinical workflows.",
       "category": "AI & Imaging",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-04",
@@ -63,7 +63,7 @@
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled its new proton therapy system, marking a significant advancement in local cancer treatment capabilities. The facility is equipped to provide advanced radiation oncology services for patients in the region.",
+      "summary": "Morristown Medical Center has officially launched a new multi-million-dollar proton therapy system, expanding radiation oncology treatment capabilities in the region. This addition marks a significant investment in advanced cancer treatment infrastructure.",
       "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-12-04",
@@ -93,7 +93,7 @@
     },
     {
       "title": "MgO:Eu,Li as a time-resolved, Cherenkov-suppressed scintillator for fiber-optic dosimetry in clinical LINAC beams",
-      "summary": "This study evaluates the performance of MgO:Eu,Li phosphors as potential radioluminescent materials for fiber-optic dosimetry in radiation oncology. The material demonstrates stable response characteristics, offering a potential advancement for high-precision real-time dosimetry in clinical environments.",
+      "summary": "This research evaluates MgO:Eu,Li phosphors as a material for real-time fiber-optic dosimetry in clinical radiotherapy beams. The material demonstrated stable and repeatable responses, offering a potential solution for overcoming stem-effect challenges in high-precision dose measurements.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-03",
@@ -103,7 +103,7 @@
     },
     {
       "title": "Site-Specific Heterogeneity of Genomic Radiosensitivity Across Primary Tumours and Regional and Distant Metastases in Breast Cancer",
-      "summary": "This research examines differences in genomic radiosensitivity between primary breast tumors and metastatic sites. The results suggest that single-specimen assessments may not fully account for site-associated variations, supporting the need for multicompartment profiling to guide personalized radiation therapy.",
+      "summary": "This study investigates genomic radiosensitivity across different tumor sites in breast cancer patients. Results indicate significant intercompartment differences, suggesting that single-specimen assessments may not capture the full variance in radiosensitivity and supporting the need for multicompartment profiling to guide biological treatment strategies.",
       "category": "Research",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-03",
@@ -133,7 +133,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 physician fee schedule and hospital outpatient rules, which include significant increases in reimbursement rates for common proton therapy codes due to budget-neutral redistribution. These changes, effective January 1, 2027, will impact both hospital-based and freestanding centers.",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) released the final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. The updates include a projected 15% increase for common proton treatment codes due to 340B payment redistribution policies.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
