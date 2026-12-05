@@ -60,6 +60,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131863/",
       "id": "pubmed.ncbi.nlm.nih.gov/43131863",
       "content_type": "paper"
+    },
+    {
+      "title": "Incidental nonmalignant uptake on 18F-FAPI-74 PET/CT in patients undergoing proton beam therapy planning: distribution, diagnostic pitfalls, and SUVmax overlap",
+      "summary": "This study evaluates the utility and limitations of 18F-FAPI-74 PET/CT in proton therapy planning. Researchers note that while SUVmax values are useful for lesion characterization, overlap between malignant and nonmalignant uptake requires careful clinical correlation to ensure accurate target volume definition.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137694/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43137694",
+      "content_type": "paper"
+    },
+    {
+      "title": "Automated Radiotherapy Planning for Hepatocellular Carcinoma via 1D CNN-Based Dose Prediction and Fluence Reconstruction-Based Conversion to Deliverable Treatment Plans",
+      "summary": "Researchers demonstrated an automated planning framework for hepatocellular carcinoma using deep learning-based dose prediction. The integration of fluence reconstruction enables the rapid generation of clinically deliverable plans, potentially improving workflow efficiency in radiation oncology.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138540/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43138540",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
