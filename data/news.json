@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:58:55.440240+00:00",
+  "updated_at": "2026-12-05T08:00:04.286570+00:00",
   "articles": [
     {
       "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies",
@@ -33,12 +33,32 @@
     },
     {
       "title": "Clinical applications of artificial intelligence in oncology treatment planning",
-      "summary": "This systematic review analyzes the integration of machine learning and deep learning models in radiotherapy treatment planning. It evaluates the current state of validated AI tools for improving clinical efficiency and decision-making in oncology.",
+      "summary": "This systematic review evaluates the current clinical landscape of AI in radiation oncology treatment planning. The study synthesizes results from validated deep learning and machine learning models to provide an overview of their effectiveness and integration into modern clinical workflows.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-04",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135487/",
       "id": "pubmed.ncbi.nlm.nih.gov/43135487",
+      "content_type": "paper"
+    },
+    {
+      "title": "Incidental nonmalignant uptake on 18F-FAPI-74 PET/CT in patients undergoing proton beam therapy planning: distribution, diagnostic pitfalls, and SUVmax overlap",
+      "summary": "This study evaluates the utility and limitations of 18F-FAPI-74 PET/CT in proton therapy planning. Researchers note that while SUVmax values are useful for lesion characterization, overlap between malignant and nonmalignant uptake requires careful clinical correlation to ensure accurate target volume definition.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137694/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43137694",
+      "content_type": "paper"
+    },
+    {
+      "title": "Automated Radiotherapy Planning for Hepatocellular Carcinoma via 1D CNN-Based Dose Prediction and Fluence Reconstruction-Based Conversion to Deliverable Treatment Plans",
+      "summary": "Researchers demonstrated an automated planning framework for hepatocellular carcinoma using deep learning-based dose prediction. The integration of fluence reconstruction enables the rapid generation of clinically deliverable plans, potentially improving workflow efficiency in radiation oncology.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138540/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43138540",
       "content_type": "paper"
     },
     {
@@ -53,7 +73,7 @@
     },
     {
       "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
-      "summary": "This prospective study evaluates an S-1-based concurrent proton therapy strategy for locally advanced pancreatic cancer. Results indicate the treatment is tolerable, though the study highlights the need for careful management of gastrointestinal events.",
+      "summary": "This prospective trial investigated the tolerability and clinical outcomes of combining S-1-based chemotherapy with moderately hypofractionated proton therapy for locally advanced pancreatic cancer. Results indicate the regimen is feasible, though clinicians are advised to monitor for gastrointestinal events.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-03",
@@ -63,7 +83,7 @@
     },
     {
       "title": "Sociodemographic Factors Associated with Definitive Chemoradiation using Proton Beam Therapy for Oropharyngeal Squamous Cell Carcinoma",
-      "summary": "This research examines sociodemographic disparities in the utilization of proton beam therapy for oropharyngeal squamous cell carcinoma. The authors report that private insurance status is a significant factor in access to this modality.",
+      "summary": "This analysis identifies associations between patient sociodemographic factors and the use of proton beam therapy for oropharyngeal squamous cell carcinoma. Findings highlight disparities in access related to insurance coverage and demographic factors, which may inform future patient access strategies.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-03",
@@ -73,7 +93,7 @@
     },
     {
       "title": "MgO:Eu,Li as a time-resolved, Cherenkov-suppressed scintillator for fiber-optic dosimetry in clinical LINAC beams",
-      "summary": "This technical study evaluates MgO:Eu,Li phosphors as materials for real-time fiber-optic dosimetry in clinical radiotherapy. The findings demonstrate a stable, repeatable signal with suppressed Cherenkov radiation, offering a potential advancement for precise in-vivo dosimetry.",
+      "summary": "This study evaluates the performance of MgO:Eu,Li phosphors as potential radioluminescent materials for fiber-optic dosimetry in radiation oncology. The material demonstrates stable response characteristics, offering a potential advancement for high-precision real-time dosimetry in clinical environments.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-03",
@@ -112,28 +132,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Construction and evaluation of an automatic scoring and grading visualization system for inter-slice contour irregularity in target volumes",
-      "summary": "Researchers developed an automated tool to identify and grade inter-slice contour irregularities in radiation therapy planning. The system successfully flags inconsistencies, allowing for targeted physician review and improved contouring reliability.",
-      "category": "AI & Imaging",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121463/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43121463",
-      "content_type": "paper"
-    },
-    {
-      "title": "Positioning uncertainty margins for robust optimization in kidney stereotactic body proton therapy",
-      "summary": "This study establishes optimal positioning uncertainty margins for stereotactic body proton therapy of the kidney. The findings suggest that intrafraction repositioning can significantly improve the agreement between planned and delivered dose distributions.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127602/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43127602",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "CMS has finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which include significant payment adjustments for proton therapy services. The final rule updates reimbursement structures, with specific implications for both hospital-based and freestanding proton therapy centers effective January 1, 2027.",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 physician fee schedule and hospital outpatient rules, which include significant increases in reimbursement rates for common proton therapy codes due to budget-neutral redistribution. These changes, effective January 1, 2027, will impact both hospital-based and freestanding centers.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
