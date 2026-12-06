@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-05T20:40:45.809658+00:00",
+  "updated_at": "2026-12-06T07:47:39.082510+00:00",
   "articles": [
+    {
+      "title": "Adjuvant Radiotherapy after Resection for Hepatocellular Carcinoma with Microvascular Invasion: Evidence, Target Delineation, and Patient Selection",
+      "summary": "This article discusses the clinical challenges and potential benefits of postoperative radiotherapy for hepatocellular carcinoma patients with microvascular invasion. It evaluates current evidence regarding target delineation and the selection of high-risk patients who may benefit from this intervention.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140944/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43140944",
+      "content_type": "paper"
+    },
     {
       "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies",
       "summary": "This study demonstrates that upright image-guided proton therapy using a gantry-less system is feasible for pediatric patients. Findings indicate accurate patient positioning, prescription-compliant dosimetry, and favorable early clinical outcomes for complex tumor locations.",
@@ -33,7 +43,7 @@
     },
     {
       "title": "Clinical applications of artificial intelligence in oncology treatment planning",
-      "summary": "This systematic review explores the current clinical applications of artificial intelligence in oncology treatment planning. It evaluates the effectiveness of various deep learning and machine learning models in transforming diagnostic and planning strategies within the radiation oncology field.",
+      "summary": "A systematic review of current AI applications in oncology treatment planning, evaluating the effectiveness of deep learning and machine learning models. The research focuses on how these automated systems are transforming diagnostic and treatment planning workflows.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-04",
@@ -62,10 +72,20 @@
       "content_type": "paper"
     },
     {
+      "title": "Hepatocellular Carcinoma Guidelines: Convergence, Divergence and Clinical Implications",
+      "summary": "This study compares recommendations for hepatocellular carcinoma treatment from major organizations, including AFEF, EASL, and ESMO. It highlights the importance of understanding the methodological differences and clinical applicability of these guidelines in real-world practice.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135942/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43135942",
+      "content_type": "paper"
+    },
+    {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially launched a new multi-million-dollar proton therapy system, expanding radiation oncology treatment capabilities in the region. This addition marks a significant investment in advanced cancer treatment infrastructure.",
+      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant addition to regional cancer treatment capabilities. The center is now positioned to offer advanced proton beam therapy to patients in the area.",
       "category": "Proton Therapy",
-      "source": "Proton Center Developments",
+      "source": "NJ.com",
       "published_date": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU2TXJjY0hfeG1KbHZlVkljOTlXUUtidjJmT2tWdzhiSHVUYTNBS3BTemxVbFhWQjhNdmstdXFRWQ?oc=5",
       "id": "news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU",
@@ -112,28 +132,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Associations of radiotherapy quality assurance and dosimetric parameters with clinical outcomes in glioblastoma: the ARGOS post hoc analysis of the EORTC-1709-BTG/CCTG CE.8 (MIRAGE) trial",
-      "summary": "This post hoc analysis of the MIRAGE trial investigated the impact of radiotherapy quality assurance and dosimetric parameters on clinical outcomes in glioblastoma patients. The study suggests that continuous dosimetric parameters related to non-target brain tissue exposure provide complementary prognostic information to categorical quality assurance classifications.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126383/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43126383",
-      "content_type": "paper"
-    },
-    {
-      "title": "Fully digital customized intraoral stent for head and neck cancer radiotherapy: dosimetric and clinical outcomes of a randomized phase II trial",
-      "summary": "This randomized trial evaluated the use of a fully digital customized intraoral stent workflow in head and neck cancer radiotherapy. Findings indicate the workflow is feasible and reduces radiation exposure to healthy oral tissues, although it did not show a reduction in radiation-induced oral mucositis, highlighting the multifactorial nature of the toxicity.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126060/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43126060",
-      "content_type": "paper"
-    },
-    {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) released the final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. The updates include a projected 15% increase for common proton treatment codes due to 340B payment redistribution policies.",
+      "summary": "The Centers for Medicare and Medicaid Services has released the final rules for the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. The updates include significant changes to reimbursement rates for proton therapy services that providers should review for impacts on clinical operations starting January 1, 2027.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
