@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:47:39.082510+00:00",
+  "updated_at": "2026-12-06T20:42:02.132266+00:00",
   "articles": [
     {
       "title": "Adjuvant Radiotherapy after Resection for Hepatocellular Carcinoma with Microvascular Invasion: Evidence, Target Delineation, and Patient Selection",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Impact of multileaf collimator cleaning on commissioning of an enhanced leaf model",
-      "summary": "This research quantifies the benefits of regular multileaf collimator cleaning on the commissioning of enhanced leaf models for radiotherapy. Findings show that consistent cleaning improves dosimetric agreement and reproducibility, particularly in highly modulated fields, providing practical guidance for quality assurance programs.",
+      "summary": "A study on MLC maintenance shows that routine leaf cleaning improves the reproducibility of commissioning measurements and enhances clinical dosimetric agreement. These findings provide quantitative support for standardized maintenance protocols to ensure precision in radiation delivery, particularly in highly modulated fields.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-04",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Image quality benchmark test of a novel all-in-one integrated CT-Linac system",
-      "summary": "This article presents a benchmarking framework for assessing image quality in integrated CT-Linac systems. The study provides a methodology for protocol optimization and performance verification, supporting more accurate image-guided and adaptive radiotherapy workflows.",
+      "summary": "This article presents a benchmarking framework for an integrated CT-Linac system to validate image quality under clinical protocols. The study provides a practical reference for quality assurance and optimization in adaptive radiotherapy workflows.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-04",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Clinical applications of artificial intelligence in oncology treatment planning",
-      "summary": "A systematic review of current AI applications in oncology treatment planning, evaluating the effectiveness of deep learning and machine learning models. The research focuses on how these automated systems are transforming diagnostic and treatment planning workflows.",
+      "summary": "This systematic review analyzes the integration of AI into oncology treatment planning, focusing on deep learning and machine learning models. The research evaluates the clinical effectiveness of these tools in optimizing diagnostic and planning workflows.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-04",
@@ -63,7 +63,7 @@
     },
     {
       "title": "Automated Radiotherapy Planning for Hepatocellular Carcinoma via 1D CNN-Based Dose Prediction and Fluence Reconstruction-Based Conversion to Deliverable Treatment Plans",
-      "summary": "This study demonstrates that a deep learning-based dose prediction model integrated with treatment planning system reconstruction can automate the generation of deliverable radiotherapy plans for hepatocellular carcinoma. The approach significantly reduced the time required for plan approval, highlighting the potential for AI to streamline clinical workflows.",
+      "summary": "This research demonstrates that integrating CPU-based deep learning dose prediction with treatment planning system (TPS)-based fluence reconstruction enables automated, clinically deliverable treatment plans. The approach significantly reduced the time required for treatment plan approval in hepatocellular carcinoma radiotherapy.",
       "category": "AI & Imaging",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-04",
@@ -93,7 +93,7 @@
     },
     {
       "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
-      "summary": "This prospective trial investigated the tolerability and clinical outcomes of combining S-1-based chemotherapy with moderately hypofractionated proton therapy for locally advanced pancreatic cancer. Results indicate the regimen is feasible, though clinicians are advised to monitor for gastrointestinal events.",
+      "summary": "This phase II trial evaluates the tolerability and clinical outcomes of an S-1-based concurrent proton therapy strategy for locally advanced pancreatic cancer. The results provide prospective data useful for informing individualized chemoradiation strategies.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-03",
@@ -103,7 +103,7 @@
     },
     {
       "title": "Sociodemographic Factors Associated with Definitive Chemoradiation using Proton Beam Therapy for Oropharyngeal Squamous Cell Carcinoma",
-      "summary": "This analysis identifies associations between patient sociodemographic factors and the use of proton beam therapy for oropharyngeal squamous cell carcinoma. Findings highlight disparities in access related to insurance coverage and demographic factors, which may inform future patient access strategies.",
+      "summary": "A study investigating the use of proton beam therapy (PBT) for oropharyngeal squamous cell carcinoma highlights disparities in access. Findings indicate that PBT utilization is associated with private insurance status, while higher mortality correlates with African American race and HPV-negative disease.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-03",
@@ -133,7 +133,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services has released the final rules for the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. The updates include significant changes to reimbursement rates for proton therapy services that providers should review for impacts on clinical operations starting January 1, 2027.",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 physician fee schedule and hospital outpatient rules, resulting in projected payment increases for hospital-based proton therapy services. The final rule redistributes payments due to 340B drug program changes, significantly impacting reimbursement for freestanding versus hospital-based providers.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
