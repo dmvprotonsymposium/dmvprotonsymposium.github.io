@@ -100,6 +100,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135942/",
       "id": "pubmed.ncbi.nlm.nih.gov/43135942",
       "content_type": "paper"
+    },
+    {
+      "title": "Physician-guided development, validation, and deployment of AI-generated target volumes in anal and rectal cancer",
+      "summary": "This study demonstrates that AI-generated target segmentation is clinically acceptable for anal and rectal cancer, producing plans comparable to manual contouring. The results support the deployment of these tools in clinical practice under physician oversight, while noting areas for model refinement.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152669/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43152669",
+      "content_type": "paper"
+    },
+    {
+      "title": "Advances in radiation pneumonitis prediction: from clinical-dosimetric models to radiomics, dosiomics, and deep learning",
+      "summary": "This review evaluates the transition from conventional clinical-dosimetric models to advanced machine learning and radiomic approaches for predicting radiation pneumonitis. It highlights the potential for these methods to overcome limitations in assessing spatial dose distribution and individual radiation sensitivity.",
+      "category": "Research",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151655/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43151655",
+      "content_type": "paper"
+    },
+    {
+      "title": "Analysis of CBCT image quality QA using PyLinac: an open-source Python library for LINAC QA",
+      "summary": "Researchers evaluated the use of the open-source PyLinac library to automate and standardize cone-beam CT (CBCT) quality assurance procedures. The study demonstrates the potential for such software to streamline image-guided radiotherapy workflows and improve consistency in departmental QA.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147410/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43147410",
+      "content_type": "paper"
+    },
+    {
+      "title": "Electronic portal imaging device-based in vivo dosimetry for lung cancer radiotherapy: developing institution-specific tolerance limits through statistical process control analysis",
+      "summary": "This study confirms the feasibility of using statistical process control methods to establish institutional tolerance limits for in vivo dosimetry in lung cancer radiotherapy. The proposed methodology provides a framework for centers to improve the accuracy and reliability of their clinical dosimetry monitoring.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146064/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43146064",
+      "content_type": "paper"
+    },
+    {
+      "title": "GSTTAutoseg: Leveraging Open-Source Tools to Develop and Deploy Bespoke In-House Autocontouring Solutions for Radiotherapy",
+      "summary": "The authors detail the development and clinical deployment of an in-house autocontouring solution for head and neck cancer, which has now been used for over 2,000 patients. This study emphasizes the value of local AI pipelines that enable iterative model improvement and integration across various treatment sites.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149389/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43149389",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
