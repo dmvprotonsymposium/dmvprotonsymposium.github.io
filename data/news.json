@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-07T08:31:54.382621+00:00",
+  "updated_at": "2026-12-08T18:44:43.259813+00:00",
   "articles": [
+    {
+      "title": "Physician-guided development, validation, and deployment of AI-generated target volumes in anal and rectal cancer",
+      "summary": "This study demonstrates that AI-generated target segmentation is clinically acceptable for anal and rectal cancer, producing plans comparable to manual contouring. The results support the deployment of these tools in clinical practice under physician oversight, while noting areas for model refinement.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152669/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43152669",
+      "content_type": "paper"
+    },
+    {
+      "title": "Advances in radiation pneumonitis prediction: from clinical-dosimetric models to radiomics, dosiomics, and deep learning",
+      "summary": "This review evaluates the transition from conventional clinical-dosimetric models to advanced machine learning and radiomic approaches for predicting radiation pneumonitis. It highlights the potential for these methods to overcome limitations in assessing spatial dose distribution and individual radiation sensitivity.",
+      "category": "Research",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151655/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43151655",
+      "content_type": "paper"
+    },
+    {
+      "title": "Analysis of CBCT image quality QA using PyLinac: an open-source Python library for LINAC QA",
+      "summary": "Researchers evaluated the use of the open-source PyLinac library to automate and standardize cone-beam CT (CBCT) quality assurance procedures. The study demonstrates the potential for such software to streamline image-guided radiotherapy workflows and improve consistency in departmental QA.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147410/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43147410",
+      "content_type": "paper"
+    },
+    {
+      "title": "Electronic portal imaging device-based in vivo dosimetry for lung cancer radiotherapy: developing institution-specific tolerance limits through statistical process control analysis",
+      "summary": "This study confirms the feasibility of using statistical process control methods to establish institutional tolerance limits for in vivo dosimetry in lung cancer radiotherapy. The proposed methodology provides a framework for centers to improve the accuracy and reliability of their clinical dosimetry monitoring.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146064/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43146064",
+      "content_type": "paper"
+    },
+    {
+      "title": "GSTTAutoseg: Leveraging Open-Source Tools to Develop and Deploy Bespoke In-House Autocontouring Solutions for Radiotherapy",
+      "summary": "The authors detail the development and clinical deployment of an in-house autocontouring solution for head and neck cancer, which has now been used for over 2,000 patients. This study emphasizes the value of local AI pipelines that enable iterative model improvement and integration across various treatment sites.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149389/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43149389",
+      "content_type": "paper"
+    },
     {
       "title": "Adjuvant Radiotherapy after Resection for Hepatocellular Carcinoma with Microvascular Invasion: Evidence, Target Delineation, and Patient Selection",
       "summary": "This article discusses the clinical challenges and potential benefits of postoperative radiotherapy for hepatocellular carcinoma patients with microvascular invasion. It evaluates current evidence regarding target delineation and the selection of high-risk patients who may benefit from this intervention.",
@@ -72,16 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Hepatocellular Carcinoma Guidelines: Convergence, Divergence and Clinical Implications",
-      "summary": "This study compares recommendations for hepatocellular carcinoma treatment from major organizations, including AFEF, EASL, and ESMO. It highlights the importance of understanding the methodological differences and clinical applicability of these guidelines in real-world practice.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135942/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43135942",
-      "content_type": "paper"
-    },
-    {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
       "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant addition to regional cancer treatment capabilities. The center is now positioned to offer advanced proton beam therapy to patients in the area.",
       "category": "Proton Therapy",
@@ -90,46 +130,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU2TXJjY0hfeG1KbHZlVkljOTlXUUtidjJmT2tWdzhiSHVUYTNBS3BTemxVbFhWQjhNdmstdXFRWQ?oc=5",
       "id": "news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU",
       "content_type": "news"
-    },
-    {
-      "title": "S-1-concurrent moderately hypofractionated proton therapy for locally advanced pancreatic cancer: a single-institution prospective phase II clinical trial",
-      "summary": "This phase II trial evaluates the tolerability and clinical outcomes of an S-1-based concurrent proton therapy strategy for locally advanced pancreatic cancer. The results provide prospective data useful for informing individualized chemoradiation strategies.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131080/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43131080",
-      "content_type": "paper"
-    },
-    {
-      "title": "Sociodemographic Factors Associated with Definitive Chemoradiation using Proton Beam Therapy for Oropharyngeal Squamous Cell Carcinoma",
-      "summary": "A study investigating the use of proton beam therapy (PBT) for oropharyngeal squamous cell carcinoma highlights disparities in access. Findings indicate that PBT utilization is associated with private insurance status, while higher mortality correlates with African American race and HPV-negative disease.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130041/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43130041",
-      "content_type": "paper"
-    },
-    {
-      "title": "MgO:Eu,Li as a time-resolved, Cherenkov-suppressed scintillator for fiber-optic dosimetry in clinical LINAC beams",
-      "summary": "This research evaluates MgO:Eu,Li phosphors as a material for real-time fiber-optic dosimetry in clinical radiotherapy beams. The material demonstrated stable and repeatable responses, offering a potential solution for overcoming stem-effect challenges in high-precision dose measurements.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131773/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43131773",
-      "content_type": "paper"
-    },
-    {
-      "title": "Site-Specific Heterogeneity of Genomic Radiosensitivity Across Primary Tumours and Regional and Distant Metastases in Breast Cancer",
-      "summary": "This study investigates genomic radiosensitivity across different tumor sites in breast cancer patients. Results indicate significant intercompartment differences, suggesting that single-specimen assessments may not capture the full variance in radiosensitivity and supporting the need for multicompartment profiling to guide biological treatment strategies.",
-      "category": "Research",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131863/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43131863",
-      "content_type": "paper"
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
