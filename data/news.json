@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-08T18:44:43.259813+00:00",
+  "updated_at": "2026-12-10T03:19:29.953645+00:00",
   "articles": [
+    {
+      "title": "A novel proton arc therapy planning strategy: Adaptive angle frequency proton arc therapy",
+      "summary": "This study proposes a linear programming algorithm to optimize gantry angle distribution in proton arc therapy. The method achieves dosimetric quality comparable to uniform spacing while improving mechanical stability and treatment efficiency.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156095/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156095",
+      "content_type": "paper"
+    },
+    {
+      "title": "Dynamic-CSI: Integrating continuous couch motion and dynamic proton therapy for efficient craniospinal irradiation",
+      "summary": "This research demonstrates that integrating continuous couch-motion with cranial proton arc therapy enhances delivery efficiency and critical organ sparing. The approach offers potential for reducing late sensory toxicity in pediatric patients undergoing craniospinal irradiation.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156092/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156092",
+      "content_type": "paper"
+    },
+    {
+      "title": "Defining an evaluation framework for radiotherapy trials which use artificial intelligence- lessons from the ARCHERY trial",
+      "summary": "This article discusses the need for robust, prospective evaluation frameworks for AI-assisted contouring and planning tools in radiotherapy. It draws lessons from the ARCHERY trial to address challenges in clinical deployment and quality assessment of AI solutions.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156522/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156522",
+      "content_type": "paper"
+    },
+    {
+      "title": "Internal three-dimensional tumor prediction from body surface using a deep learning correlation model for lung cancer radiotherapy",
+      "summary": "Researchers developed a deep learning framework to predict three-dimensional tumor motion based on external surface monitoring. This approach supports potential integration with surface-guided radiation therapy for real-time motion management.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156149/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156149",
+      "content_type": "paper"
+    },
     {
       "title": "Physician-guided development, validation, and deployment of AI-generated target volumes in anal and rectal cancer",
       "summary": "This study demonstrates that AI-generated target segmentation is clinically acceptable for anal and rectal cancer, producing plans comparable to manual contouring. The results support the deployment of these tools in clinical practice under physician oversight, while noting areas for model refinement.",
@@ -19,6 +59,26 @@
       "published_date": "2026-12-08",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43151655/",
       "id": "pubmed.ncbi.nlm.nih.gov/43151655",
+      "content_type": "paper"
+    },
+    {
+      "title": "A granular follow-up of meningioma patients from Copenhagen treated with proton beam therapy",
+      "summary": "This study reports on long-term outcomes and toxicity profiles for meningioma patients treated with proton beam therapy. The findings emphasize the importance of granular toxicity data and shared decision-making in clinical practice.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153826/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43153826",
+      "content_type": "paper"
+    },
+    {
+      "title": "From anatomical to biological adaptation: the evolving role of spectral and photon-counting CT in precision radiotherapy",
+      "summary": "This review explores the transition of radiotherapy from anatomical to biological adaptation through the use of spectral and photon-counting CT. It discusses the physical mechanisms and clinical dosimetric advantages of these imaging technologies in precision oncology.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153064/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43153064",
       "content_type": "paper"
     },
     {
@@ -62,66 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies",
-      "summary": "This study demonstrates the feasibility of upright image-guided proton therapy (IGPT) using a gantry-less system in pediatric patients. Findings indicate accurate patient positioning and prescription-compliant dosimetry for complex clinical indications.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135204/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43135204",
-      "content_type": "paper"
-    },
-    {
-      "title": "Impact of multileaf collimator cleaning on commissioning of an enhanced leaf model",
-      "summary": "This study analyzes how routine cleaning of multileaf collimators (MLC) influences the reproducibility of enhanced leaf model commissioning measurements. Findings suggest that consistent maintenance improves dosimetric agreement, particularly for highly modulated clinical fields.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137597/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43137597",
-      "content_type": "paper"
-    },
-    {
-      "title": "Image quality benchmark test of a novel all-in-one integrated CT-Linac system",
-      "summary": "A benchmarking framework was developed to evaluate the image quality of an integrated CT-Linac system. The study highlights the system's potential for supporting image-guided radiotherapy and adaptive radiotherapy workflows.",
-      "category": "AI & Imaging",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133515/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43133515",
-      "content_type": "paper"
-    },
-    {
-      "title": "Clinical applications of artificial intelligence in oncology treatment planning",
-      "summary": "This systematic review examines current clinical applications of artificial intelligence in oncology treatment planning. It evaluates the integration of deep learning and machine learning models to improve efficiency and accuracy in the radiation treatment workflow.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135487/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43135487",
-      "content_type": "paper"
-    },
-    {
-      "title": "Incidental nonmalignant uptake on 18F-FAPI-74 PET/CT in patients undergoing proton beam therapy planning: distribution, diagnostic pitfalls, and SUVmax overlap",
-      "summary": "This study addresses the challenge of interpreting 18F-FAPI-74 PET/CT images during proton beam therapy planning. It notes that while SUVmax is useful, clinical findings remain essential due to overlap between malignant and nonmalignant uptake.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137694/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43137694",
-      "content_type": "paper"
-    },
-    {
-      "title": "Automated Radiotherapy Planning for Hepatocellular Carcinoma via 1D CNN-Based Dose Prediction and Fluence Reconstruction-Based Conversion to Deliverable Treatment Plans",
-      "summary": "Researchers integrated deep learning dose prediction with treatment planning system (TPS) fluence reconstruction to automate the generation of deliverable radiotherapy plans. The approach significantly reduced the time required for treatment plan approval in hepatocellular carcinoma cases.",
-      "category": "AI & Imaging",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138540/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43138540",
-      "content_type": "paper"
-    },
-    {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
       "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant addition to regional cancer treatment capabilities. The center is now positioned to offer advanced proton beam therapy to patients in the area.",
       "category": "Proton Therapy",
@@ -133,7 +133,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) released the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System final rules. These regulations, effective January 1, 2027, include significant payment adjustments for proton therapy services that vary between hospital-based and freestanding centers.",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules. These updates, effective January 1, 2027, include adjustments to proton therapy reimbursement rates driven by 340B payment policy changes and established national payment rates for specific codes.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
