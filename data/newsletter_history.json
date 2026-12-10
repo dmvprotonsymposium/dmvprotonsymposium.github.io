@@ -150,6 +150,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43149389/",
       "id": "pubmed.ncbi.nlm.nih.gov/43149389",
       "content_type": "paper"
+    },
+    {
+      "title": "A novel proton arc therapy planning strategy: Adaptive angle frequency proton arc therapy",
+      "summary": "This study proposes a linear programming algorithm to optimize gantry angle distribution in proton arc therapy. The method achieves dosimetric quality comparable to uniform spacing while improving mechanical stability and treatment efficiency.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156095/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156095",
+      "content_type": "paper"
+    },
+    {
+      "title": "Dynamic-CSI: Integrating continuous couch motion and dynamic proton therapy for efficient craniospinal irradiation",
+      "summary": "This research demonstrates that integrating continuous couch-motion with cranial proton arc therapy enhances delivery efficiency and critical organ sparing. The approach offers potential for reducing late sensory toxicity in pediatric patients undergoing craniospinal irradiation.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156092/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156092",
+      "content_type": "paper"
+    },
+    {
+      "title": "Defining an evaluation framework for radiotherapy trials which use artificial intelligence- lessons from the ARCHERY trial",
+      "summary": "This article discusses the need for robust, prospective evaluation frameworks for AI-assisted contouring and planning tools in radiotherapy. It draws lessons from the ARCHERY trial to address challenges in clinical deployment and quality assessment of AI solutions.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156522/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156522",
+      "content_type": "paper"
+    },
+    {
+      "title": "Internal three-dimensional tumor prediction from body surface using a deep learning correlation model for lung cancer radiotherapy",
+      "summary": "Researchers developed a deep learning framework to predict three-dimensional tumor motion based on external surface monitoring. This approach supports potential integration with surface-guided radiation therapy for real-time motion management.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156149/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43156149",
+      "content_type": "paper"
+    },
+    {
+      "title": "A granular follow-up of meningioma patients from Copenhagen treated with proton beam therapy",
+      "summary": "This study reports on long-term outcomes and toxicity profiles for meningioma patients treated with proton beam therapy. The findings emphasize the importance of granular toxicity data and shared decision-making in clinical practice.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153826/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43153826",
+      "content_type": "paper"
+    },
+    {
+      "title": "From anatomical to biological adaptation: the evolving role of spectral and photon-counting CT in precision radiotherapy",
+      "summary": "This review explores the transition of radiotherapy from anatomical to biological adaptation through the use of spectral and photon-counting CT. It discusses the physical mechanisms and clinical dosimetric advantages of these imaging technologies in precision oncology.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153064/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43153064",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
