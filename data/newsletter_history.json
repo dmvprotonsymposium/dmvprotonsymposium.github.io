@@ -210,6 +210,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43153064/",
       "id": "pubmed.ncbi.nlm.nih.gov/43153064",
       "content_type": "paper"
+    },
+    {
+      "title": "Pseudoprogression after proton therapy in IDH-mutated glioma patients, a clinical perspective",
+      "summary": "This study characterizes pseudoprogression following proton therapy in IDH-mutated glioma patients, identifying age over 50 and high Fazekas scores as key risk factors. The findings provide longitudinal lesion metrics to help clinicians distinguish these events from true tumor recurrence.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163721/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43163721",
+      "content_type": "paper"
+    },
+    {
+      "title": "Impact of Dose, Time, and Increasing Gaps in Dose Delivery on the FLASH Effect in Mouse Skin",
+      "summary": "Researchers investigated the impact of dose rate, size, and delivery time on the FLASH normal tissue-sparing effect in mouse skin models. The results suggest that the FLASH effect may be most effectively leveraged in the context of stereotactic body radiotherapy and radiosurgery rather than low-dose fractionation schedules.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164213/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43164213",
+      "content_type": "paper"
+    },
+    {
+      "title": "Phantom-based end-to-end testing for online adaptive radiotherapy with anatomical variability and film dosimetry",
+      "summary": "This study introduces a physical modular phantom-based solution designed for end-to-end quality assurance in CBCT-based online adaptive radiotherapy. The method addresses the limitations of static phantoms by better replicating clinical workflow complexity and anatomical variability.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163528/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43163528",
+      "content_type": "paper"
+    },
+    {
+      "title": "From lesions to patients: multi-lesion imaging AI for response and survival prediction in immune checkpoint inhibitor therapy",
+      "summary": "This review examines the use of multi-lesion imaging AI to bridge the gap between individual tumor lesion response and overall patient outcomes in immune checkpoint inhibitor therapy. It provides a framework for selecting and aggregating interlesional data to enhance predictive modeling in radiation oncology contexts.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163225/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43163225",
+      "content_type": "paper"
+    },
+    {
+      "title": "Development of dynamic tumor tracking accuracy verification system for a gimbaled linac system",
+      "summary": "Researchers developed and validated a new accuracy verification system for real-time tumor tracking on a gimbaled linear accelerator. The system demonstrates high spatiotemporal measurement capabilities, providing a robust new tool for quality assurance in tracking radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160084/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43160084",
+      "content_type": "paper"
+    },
+    {
+      "title": "Head and Neck Paragangliomas: An Educational Review of Current Radiotherapy Approaches",
+      "summary": "This narrative review discusses contemporary radiotherapy strategies for head and neck paragangliomas, balancing tumor control with long-term quality of life and neurological preservation. It emphasizes the need for individualized, multidisciplinary treatment planning for these rare, vascular neuroendocrine tumors.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159280/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43159280",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
