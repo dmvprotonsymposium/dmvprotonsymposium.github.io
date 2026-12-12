@@ -270,6 +270,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43159280/",
       "id": "pubmed.ncbi.nlm.nih.gov/43159280",
       "content_type": "paper"
+    },
+    {
+      "title": "Safe and Effective Outcomes for Proton Therapy in the Reirradiation Setting for Recurrent Pediatric Ependymoma",
+      "summary": "This study demonstrates that proton therapy is a safe and effective salvage strategy for recurrent pediatric ependymoma. Results indicate that proton reirradiation provides durable tumor control in the reirradiation setting.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168934/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43168934",
+      "content_type": "paper"
+    },
+    {
+      "title": "Digital Pathology Artificial Intelligence for Precision Oncology",
+      "summary": "This review explores the integration of AI-enhanced digital pathology into precision oncology, focusing on its utility for diagnosis and risk stratification. The authors highlight the specific implications for radiation oncologists regarding target definition and treatment selection.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172081/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43172081",
+      "content_type": "paper"
+    },
+    {
+      "title": "Strengths-weaknesses-opportunities-threats analysis of online adaptive particle therapy: Roadmap to broadscale clinical implementation",
+      "summary": "This SWOT analysis provides a strategic roadmap for the clinical implementation of online adaptive particle therapy. The study identifies key risks and benefits, offering a framework to guide future adoption in clinical practice.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166299/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43166299",
+      "content_type": "paper"
+    },
+    {
+      "title": "Comparison of fetal dose during radiotherapy of a brain tumor and a breast tumor with protons, helium ions and carbon ions",
+      "summary": "Researchers compared out-of-field fetal doses across various ion beam modalities for brain and breast tumor radiotherapy. The findings confirm that total dose equivalent remained well below safety thresholds, though variations were observed between helium, carbon, and proton beams.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166835/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43166835",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
