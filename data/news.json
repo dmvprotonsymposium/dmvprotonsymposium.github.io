@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T23:04:35.563543+00:00",
+  "updated_at": "2026-12-12T09:44:47.577749+00:00",
   "articles": [
+    {
+      "title": "Safe and Effective Outcomes for Proton Therapy in the Reirradiation Setting for Recurrent Pediatric Ependymoma",
+      "summary": "This study demonstrates that proton therapy is a safe and effective salvage strategy for recurrent pediatric ependymoma. Results indicate that proton reirradiation provides durable tumor control in the reirradiation setting.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168934/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43168934",
+      "content_type": "paper"
+    },
+    {
+      "title": "Digital Pathology Artificial Intelligence for Precision Oncology",
+      "summary": "This review explores the integration of AI-enhanced digital pathology into precision oncology, focusing on its utility for diagnosis and risk stratification. The authors highlight the specific implications for radiation oncologists regarding target definition and treatment selection.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172081/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43172081",
+      "content_type": "paper"
+    },
     {
       "title": "Pseudoprogression after proton therapy in IDH-mutated glioma patients, a clinical perspective",
       "summary": "This study characterizes pseudoprogression following proton therapy in IDH-mutated glioma patients, identifying age over 50 and high Fazekas scores as key risk factors. The findings provide longitudinal lesion metrics to help clinicians distinguish these events from true tumor recurrence.",
@@ -39,6 +59,26 @@
       "published_date": "2026-12-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43163225/",
       "id": "pubmed.ncbi.nlm.nih.gov/43163225",
+      "content_type": "paper"
+    },
+    {
+      "title": "Strengths-weaknesses-opportunities-threats analysis of online adaptive particle therapy: Roadmap to broadscale clinical implementation",
+      "summary": "This SWOT analysis provides a strategic roadmap for the clinical implementation of online adaptive particle therapy. The study identifies key risks and benefits, offering a framework to guide future adoption in clinical practice.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166299/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43166299",
+      "content_type": "paper"
+    },
+    {
+      "title": "Comparison of fetal dose during radiotherapy of a brain tumor and a breast tumor with protons, helium ions and carbon ions",
+      "summary": "Researchers compared out-of-field fetal doses across various ion beam modalities for brain and breast tumor radiotherapy. The findings confirm that total dose equivalent remained well below safety thresholds, though variations were observed between helium, carbon, and proton beams.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166835/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43166835",
       "content_type": "paper"
     },
     {
@@ -82,46 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Development of dynamic tumor tracking accuracy verification system for a gimbaled linac system",
-      "summary": "Researchers developed and validated a new accuracy verification system for real-time tumor tracking on a gimbaled linear accelerator. The system demonstrates high spatiotemporal measurement capabilities, providing a robust new tool for quality assurance in tracking radiotherapy.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160084/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43160084",
-      "content_type": "paper"
-    },
-    {
-      "title": "Head and Neck Paragangliomas: An Educational Review of Current Radiotherapy Approaches",
-      "summary": "This narrative review discusses contemporary radiotherapy strategies for head and neck paragangliomas, balancing tumor control with long-term quality of life and neurological preservation. It emphasizes the need for individualized, multidisciplinary treatment planning for these rare, vascular neuroendocrine tumors.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159280/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43159280",
-      "content_type": "paper"
-    },
-    {
-      "title": "Physician-guided development, validation, and deployment of AI-generated target volumes in anal and rectal cancer",
-      "summary": "This study demonstrates that AI-generated target segmentation is clinically acceptable for anal and rectal cancer, producing plans comparable to manual contouring. The results support the deployment of these tools in clinical practice under physician oversight, while noting areas for model refinement.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152669/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43152669",
-      "content_type": "paper"
-    },
-    {
-      "title": "Advances in radiation pneumonitis prediction: from clinical-dosimetric models to radiomics, dosiomics, and deep learning",
-      "summary": "This review evaluates the transition from conventional clinical-dosimetric models to advanced machine learning and radiomic approaches for predicting radiation pneumonitis. It highlights the potential for these methods to overcome limitations in assessing spatial dose distribution and individual radiation sensitivity.",
-      "category": "Research",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151655/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43151655",
-      "content_type": "paper"
-    },
-    {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
       "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant addition to regional cancer treatment capabilities. The center is now positioned to offer advanced proton beam therapy to patients in the area.",
       "category": "Proton Therapy",
@@ -133,7 +133,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) has released final rules for the 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. Changes to 340B drug payment policies are expected to result in a nearly 15% increase in reimbursement rates for common proton therapy billing codes.",
+      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System, which take effect January 1, 2027. These rules include a significant increase in reimbursement for common proton therapy codes due to budget neutrality adjustments related to 340B drug payment reductions.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
