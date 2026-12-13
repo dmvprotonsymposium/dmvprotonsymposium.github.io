@@ -310,6 +310,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166835/",
       "id": "pubmed.ncbi.nlm.nih.gov/43166835",
       "content_type": "paper"
+    },
+    {
+      "title": "Discrete Proton Arc Therapy Versus Static-Field Intensity-Modulated Proton Therapy and Photon VMAT for Five-Fraction Stereotactic Radiotherapy of Brain Lesions",
+      "summary": "This study compares the dosimetric performance of discrete proton arc therapy against static-field intensity-modulated proton therapy and photon-based volumetric modulated arc therapy for brain stereotactic radiotherapy. Researchers evaluated plan quality and delivery parameters to determine the clinical utility of proton arc techniques in five-fraction treatment regimens.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173917/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43173917",
+      "content_type": "paper"
+    },
+    {
+      "title": "Leveraging a Hybrid Coverage Workflow for Hypofractionated Computed Tomography-Guided Online Adaptive Radiotherapy in Muscle-Invasive Bladder Cancer",
+      "summary": "This article explores the implementation of a hybrid provider coverage workflow for online adaptive radiotherapy in muscle-invasive bladder cancer treatment. The authors demonstrate how daily plan adaptation improves target coverage and spares organs-at-risk while maintaining feasibility within a busy clinical setting.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173914/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43173914",
+      "content_type": "paper"
+    },
+    {
+      "title": "Impact of Pelvic Bone Marrow Dosimetry on Acute Hematologic Toxicity in Cervical Cancer During Pelvic Intensity-Modulated Radiation Therapy",
+      "summary": "This research investigates the relationship between pelvic bone marrow radiation exposure and the incidence of acute hematologic toxicity in patients receiving IMRT or VMAT for cervical cancer. The findings highlight key dosimetric factors that influence patient safety and treatment-related toxicities in gynecologic oncology.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175133/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43175133",
+      "content_type": "paper"
+    },
+    {
+      "title": "Radiation necrosis following intraoperative radiotherapy for glioblastoma: Association with 5-aminolevulinic acid use in INTRAGO II",
+      "summary": "This study examines the risk of radiation necrosis following intraoperative radiotherapy for glioblastoma, specifically analyzing the potential impact of 5-aminolevulinic acid use. The results indicate that while intraoperative radiotherapy is associated with increased necrosis risk, specific clinical markers may help identify patients at higher risk.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173048/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43173048",
+      "content_type": "paper"
+    },
+    {
+      "title": "Assessing the consistency of rectal volumes during prostate radiotherapy - are enemas necessary?",
+      "summary": "This clinical study assesses whether daily micro-enemas improve rectal volume consistency during prostate radiotherapy planning and delivery. The authors conclude that standardized bowel preparation can offer significant benefits in reducing variability in rectal volume compared to no preparation.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171942/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43171942",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
