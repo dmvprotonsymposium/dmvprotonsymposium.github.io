@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T09:44:47.577749+00:00",
+  "updated_at": "2026-12-13T04:39:25.094624+00:00",
   "articles": [
+    {
+      "title": "Discrete Proton Arc Therapy Versus Static-Field Intensity-Modulated Proton Therapy and Photon VMAT for Five-Fraction Stereotactic Radiotherapy of Brain Lesions",
+      "summary": "This study compares the dosimetric performance of discrete proton arc therapy against static-field intensity-modulated proton therapy and photon-based volumetric modulated arc therapy for brain stereotactic radiotherapy. Researchers evaluated plan quality and delivery parameters to determine the clinical utility of proton arc techniques in five-fraction treatment regimens.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173917/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43173917",
+      "content_type": "paper"
+    },
+    {
+      "title": "Leveraging a Hybrid Coverage Workflow for Hypofractionated Computed Tomography-Guided Online Adaptive Radiotherapy in Muscle-Invasive Bladder Cancer",
+      "summary": "This article explores the implementation of a hybrid provider coverage workflow for online adaptive radiotherapy in muscle-invasive bladder cancer treatment. The authors demonstrate how daily plan adaptation improves target coverage and spares organs-at-risk while maintaining feasibility within a busy clinical setting.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173914/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43173914",
+      "content_type": "paper"
+    },
+    {
+      "title": "Impact of Pelvic Bone Marrow Dosimetry on Acute Hematologic Toxicity in Cervical Cancer During Pelvic Intensity-Modulated Radiation Therapy",
+      "summary": "This research investigates the relationship between pelvic bone marrow radiation exposure and the incidence of acute hematologic toxicity in patients receiving IMRT or VMAT for cervical cancer. The findings highlight key dosimetric factors that influence patient safety and treatment-related toxicities in gynecologic oncology.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175133/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43175133",
+      "content_type": "paper"
+    },
     {
       "title": "Safe and Effective Outcomes for Proton Therapy in the Reirradiation Setting for Recurrent Pediatric Ependymoma",
       "summary": "This study demonstrates that proton therapy is a safe and effective salvage strategy for recurrent pediatric ependymoma. Results indicate that proton reirradiation provides durable tumor control in the reirradiation setting.",
@@ -19,6 +49,26 @@
       "published_date": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172081/",
       "id": "pubmed.ncbi.nlm.nih.gov/43172081",
+      "content_type": "paper"
+    },
+    {
+      "title": "Radiation necrosis following intraoperative radiotherapy for glioblastoma: Association with 5-aminolevulinic acid use in INTRAGO II",
+      "summary": "This study examines the risk of radiation necrosis following intraoperative radiotherapy for glioblastoma, specifically analyzing the potential impact of 5-aminolevulinic acid use. The results indicate that while intraoperative radiotherapy is associated with increased necrosis risk, specific clinical markers may help identify patients at higher risk.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173048/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43173048",
+      "content_type": "paper"
+    },
+    {
+      "title": "Assessing the consistency of rectal volumes during prostate radiotherapy - are enemas necessary?",
+      "summary": "This clinical study assesses whether daily micro-enemas improve rectal volume consistency during prostate radiotherapy planning and delivery. The authors conclude that standardized bowel preparation can offer significant benefits in reducing variability in rectal volume compared to no preparation.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171942/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43171942",
       "content_type": "paper"
     },
     {
@@ -69,56 +119,6 @@
       "published_date": "2026-12-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166299/",
       "id": "pubmed.ncbi.nlm.nih.gov/43166299",
-      "content_type": "paper"
-    },
-    {
-      "title": "Comparison of fetal dose during radiotherapy of a brain tumor and a breast tumor with protons, helium ions and carbon ions",
-      "summary": "Researchers compared out-of-field fetal doses across various ion beam modalities for brain and breast tumor radiotherapy. The findings confirm that total dose equivalent remained well below safety thresholds, though variations were observed between helium, carbon, and proton beams.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166835/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43166835",
-      "content_type": "paper"
-    },
-    {
-      "title": "A novel proton arc therapy planning strategy: Adaptive angle frequency proton arc therapy",
-      "summary": "This study proposes a linear programming algorithm to optimize gantry angle distribution in proton arc therapy. The method achieves dosimetric quality comparable to uniform spacing while improving mechanical stability and treatment efficiency.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156095/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43156095",
-      "content_type": "paper"
-    },
-    {
-      "title": "Dynamic-CSI: Integrating continuous couch motion and dynamic proton therapy for efficient craniospinal irradiation",
-      "summary": "This research demonstrates that integrating continuous couch-motion with cranial proton arc therapy enhances delivery efficiency and critical organ sparing. The approach offers potential for reducing late sensory toxicity in pediatric patients undergoing craniospinal irradiation.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156092/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43156092",
-      "content_type": "paper"
-    },
-    {
-      "title": "Defining an evaluation framework for radiotherapy trials which use artificial intelligence- lessons from the ARCHERY trial",
-      "summary": "This article discusses the need for robust, prospective evaluation frameworks for AI-assisted contouring and planning tools in radiotherapy. It draws lessons from the ARCHERY trial to address challenges in clinical deployment and quality assessment of AI solutions.",
-      "category": "AI & Imaging",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156522/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43156522",
-      "content_type": "paper"
-    },
-    {
-      "title": "Internal three-dimensional tumor prediction from body surface using a deep learning correlation model for lung cancer radiotherapy",
-      "summary": "Researchers developed a deep learning framework to predict three-dimensional tumor motion based on external surface monitoring. This approach supports potential integration with surface-guided radiation therapy for real-time motion management.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156149/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43156149",
       "content_type": "paper"
     },
     {
