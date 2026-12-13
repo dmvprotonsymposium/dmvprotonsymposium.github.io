@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-13T04:39:25.094624+00:00",
+  "updated_at": "2026-12-13T21:54:52.915285+00:00",
   "articles": [
+    {
+      "title": "Integration of moderate deep-inspiration breath-hold with hypofractionated whole-breast irradiation for early-stage breast cancer",
+      "summary": "This study demonstrates that moderate deep-inspiration breath-hold guided hypofractionated whole-breast irradiation provides significant cardiopulmonary dose reduction while maintaining target coverage. The authors conclude this approach is feasible and safe for implementation in resource-limited settings to improve access to modern radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180757/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43180757",
+      "content_type": "paper"
+    },
     {
       "title": "Discrete Proton Arc Therapy Versus Static-Field Intensity-Modulated Proton Therapy and Photon VMAT for Five-Fraction Stereotactic Radiotherapy of Brain Lesions",
       "summary": "This study compares the dosimetric performance of discrete proton arc therapy against static-field intensity-modulated proton therapy and photon-based volumetric modulated arc therapy for brain stereotactic radiotherapy. Researchers evaluated plan quality and delivery parameters to determine the clinical utility of proton arc techniques in five-fraction treatment regimens.",
@@ -29,6 +39,36 @@
       "published_date": "2026-12-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43175133/",
       "id": "pubmed.ncbi.nlm.nih.gov/43175133",
+      "content_type": "paper"
+    },
+    {
+      "title": "Risk factors for persistent pleural effusion after proton beam therapy for liver cancer",
+      "summary": "Researchers identified that higher diaphragmatic EQD2 mean dose is consistently associated with persistent pleural effusion following proton beam therapy for liver cancer. These findings offer exploratory dose-response data that require further external validation to improve treatment planning safety.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179481/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43179481",
+      "content_type": "paper"
+    },
+    {
+      "title": "Task-dependent predictability of gamma passing rates in stereotactic body radiation therapy using UCoMX plan-complexity features",
+      "summary": "This machine learning benchmark evaluates the predictability of gamma passing rates in SBRT using plan-complexity features. Results indicate that while universal prediction remains challenging, the UCoMX-derived representation provides meaningful discriminatory information for specific radiotherapy task formulations.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178059/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43178059",
+      "content_type": "paper"
+    },
+    {
+      "title": "Treatment plan quality scoring model based on LLM-supervised pairwise preferences for locally advanced non-small cell lung cancer",
+      "summary": "This study introduces a scoring model for radiation therapy plan preference prediction that utilizes large language model-generated preferences with minimal expert annotation. The model offers potential for optimizing automated planning and enhancing resident education in complex lung cancer cases.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178039/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43178039",
       "content_type": "paper"
     },
     {
@@ -79,46 +119,6 @@
       "published_date": "2026-12-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43163721/",
       "id": "pubmed.ncbi.nlm.nih.gov/43163721",
-      "content_type": "paper"
-    },
-    {
-      "title": "Impact of Dose, Time, and Increasing Gaps in Dose Delivery on the FLASH Effect in Mouse Skin",
-      "summary": "Researchers investigated the impact of dose rate, size, and delivery time on the FLASH normal tissue-sparing effect in mouse skin models. The results suggest that the FLASH effect may be most effectively leveraged in the context of stereotactic body radiotherapy and radiosurgery rather than low-dose fractionation schedules.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43164213/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43164213",
-      "content_type": "paper"
-    },
-    {
-      "title": "Phantom-based end-to-end testing for online adaptive radiotherapy with anatomical variability and film dosimetry",
-      "summary": "This study introduces a physical modular phantom-based solution designed for end-to-end quality assurance in CBCT-based online adaptive radiotherapy. The method addresses the limitations of static phantoms by better replicating clinical workflow complexity and anatomical variability.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163528/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43163528",
-      "content_type": "paper"
-    },
-    {
-      "title": "From lesions to patients: multi-lesion imaging AI for response and survival prediction in immune checkpoint inhibitor therapy",
-      "summary": "This review examines the use of multi-lesion imaging AI to bridge the gap between individual tumor lesion response and overall patient outcomes in immune checkpoint inhibitor therapy. It provides a framework for selecting and aggregating interlesional data to enhance predictive modeling in radiation oncology contexts.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163225/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43163225",
-      "content_type": "paper"
-    },
-    {
-      "title": "Strengths-weaknesses-opportunities-threats analysis of online adaptive particle therapy: Roadmap to broadscale clinical implementation",
-      "summary": "This SWOT analysis provides a strategic roadmap for the clinical implementation of online adaptive particle therapy. The study identifies key risks and benefits, offering a framework to guide future adoption in clinical practice.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166299/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43166299",
       "content_type": "paper"
     },
     {
