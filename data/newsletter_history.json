@@ -400,6 +400,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178039/",
       "id": "pubmed.ncbi.nlm.nih.gov/43178039",
       "content_type": "paper"
+    },
+    {
+      "title": "Photon and Proton Craniospinal Irradiation: A Dosimetric Comparison Focusing on Bone Marrow Exposure",
+      "summary": "This dosimetric study evaluates the impact of craniospinal irradiation techniques on bone marrow exposure. The results indicate that proton craniospinal irradiation (pCSI) offers superior sparing of bone marrow and organs at risk compared to photon-based methods.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182388/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43182388",
+      "content_type": "paper"
+    },
+    {
+      "title": "Mitigating multileaf collimator island blocking through vertex grouping and assessing geometric correlations of peak-to-valley dose ratio in lattice radiotherapy",
+      "summary": "This research investigates methods to improve peak-to-valley dose ratios in lattice radiotherapy using vertex grouping. The study demonstrates that this approach optimizes beam-on time and planning efficiency compared to conventional segmentation.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182544/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43182544",
+      "content_type": "paper"
+    },
+    {
+      "title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas",
+      "summary": "This systematic review and meta-analysis support the clinical utility of dose-escalated radiotherapy for managing WHO grade 2 and 3 meningiomas. The findings were utilized to inform updated clinical practice consensus guidelines from ISRS and ESTRO.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181361/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43181361",
+      "content_type": "paper"
+    },
+    {
+      "title": "Development and implementation of a novel physics educational resource for radiation oncology residents",
+      "summary": "Researchers developed a web-based physics curriculum for radiation oncology residents using LLM-supervised feedback to refine content quality. This study provides a model for integrating advanced language models into clinical physics education.",
+      "category": "Medical Physics",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180063/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43180063",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
