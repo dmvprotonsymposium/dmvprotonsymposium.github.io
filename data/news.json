@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:29:11.060128+00:00",
+  "updated_at": "2026-12-15T14:08:53.327531+00:00",
   "articles": [
     {
       "title": "Photon and Proton Craniospinal Irradiation: A Dosimetric Comparison Focusing on Bone Marrow Exposure",
@@ -19,6 +19,36 @@
       "published_date": "2026-12-14",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43182544/",
       "id": "pubmed.ncbi.nlm.nih.gov/43182544",
+      "content_type": "paper"
+    },
+    {
+      "title": "Dosimetric robustness and computational efficiency of a novel 4D-bsPTV approach for respiratory-gated pencil beam scanning proton therapy",
+      "summary": "This retrospective study evaluates a novel 4D-bsPTV approach for liver tumors treated with respiratory-gated pencil beam scanning proton therapy. It analyzes the dosimetric robustness against setup errors, range uncertainties, and internal motion compared to standard planning techniques.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186402/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43186402",
+      "content_type": "paper"
+    },
+    {
+      "title": "Ultra-fast energy degrader design for rapid beam delivery in proton therapy",
+      "summary": "Researchers proposed a new energy degrader system to reduce energy layer switching times in proton therapy. This design aims to enhance beam delivery speed for both new compact systems and potential upgrades to existing facilities.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186386/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43186386",
+      "content_type": "paper"
+    },
+    {
+      "title": "Luminescent detectors for spatially resolved dosimetry in radiotherapy and beyond",
+      "summary": "This review discusses the evolution of luminescent detectors for spatially resolved dose measurements in complex radiotherapy modalities. It highlights their increasing importance in ion-beam therapy and ultra-high dose-rate applications.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186384/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43186384",
       "content_type": "paper"
     },
     {
@@ -92,34 +122,14 @@
       "content_type": "paper"
     },
     {
-      "title": "Treatment plan quality scoring model based on LLM-supervised pairwise preferences for locally advanced non-small cell lung cancer",
-      "summary": "This study introduces a scoring model for radiation therapy plan preference prediction that utilizes large language model-generated preferences with minimal expert annotation. The model offers potential for optimizing automated planning and enhancing resident education in complex lung cancer cases.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
+      "title": "Contouring for GI, Head and Neck and Thoracic Cancer - ASTRO Academy",
+      "summary": "This educational resource from the ASTRO Academy provides clinical guidance on contouring practices for gastrointestinal, head and neck, and thoracic cancers. It serves as a professional development tool for radiation oncology clinicians looking to refine their treatment planning skills.",
+      "category": "Radiation Oncology",
+      "source": "ASTRO News",
       "published_date": "2026-12-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178039/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43178039",
-      "content_type": "paper"
-    },
-    {
-      "title": "Development and implementation of a novel physics educational resource for radiation oncology residents",
-      "summary": "Researchers developed a web-based physics curriculum for radiation oncology residents using LLM-supervised feedback to refine content quality. This study provides a model for integrating advanced language models into clinical physics education.",
-      "category": "Medical Physics",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180063/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43180063",
-      "content_type": "paper"
-    },
-    {
-      "title": "Safe and Effective Outcomes for Proton Therapy in the Reirradiation Setting for Recurrent Pediatric Ependymoma",
-      "summary": "This study demonstrates that proton therapy is a safe and effective salvage strategy for recurrent pediatric ependymoma. Results indicate that proton reirradiation provides durable tumor control in the reirradiation setting.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43168934/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43168934",
-      "content_type": "paper"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQUxqTDlVRzRnZ21DTE9ySUUxeGt2Qk0wUmJuV1FLUzZuYlZ1UkdWN1dlTlR1Wk5VeExySHp6WUhTMnJ2cG9Xc3AzWlB5WlZtNkRKTEM2UkIxcGdEQkRSUFljeEJjOGk4X0hPcjRPRndrbXpiVjNJUlYySVFMZ05ibEpOTG9VNUth?oc=5",
+      "id": "news.google.com/rss/articles/CBMiiAFBVV95cUxNQUxqTDlVRzRnZ21DTE9ySUUxeGt2Qk0wUmJuV1FLUzZuYlZ1UkdWN1dlTlR1Wk5VeExySHp6WUhTMnJ2cG9Xc3AzWlB5WlZtNkRKTEM2UkIxcGdEQkRSUFljeEJjOGk4X0hPcjR",
+      "content_type": "news"
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
@@ -169,16 +179,6 @@
       "published_date": "2026-10-27",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVllpc20wUkRhampGTlFsV00wY2RKUVJiRU5IME9PNE5xSDRFUncyd1hDaDJQelRQT0ZWLVoxdXVUUWkyblBQR19TM2RJRS1nOVBTTzZpVTVtMW9yS043SGVyQUdkT3RzRTU3UWxYemtCRkthclNXRzBiR0dWcWxkSEQycXJnVVIydEtwS1NUMFgzRHNjZmZqbUhka3c5UDFYOW1fWnV1em0yTm5QZVZZVkM5RWRkcEcxY21XbUF0bWNBOWIxcGkydkFUbUx3cXlLRU4yakl3MHlkZXdxa280Z05MM0k0ZHhZb0NxWlBKRUVMUkFwc3VwQUdkdmJXOVBxZG9ibg?oc=5",
       "id": "news.google.com/rss/articles/CBMihAJBVV95cUxOVllpc20wUkRhampGTlFsV00wY2RKUVJiRU5IME9PNE5xSDRFUncyd1hDaDJQelRQT0ZWLVoxdXVUUWkyblBQR19TM2RJRS1nOVBTTzZpVTVtMW9yS043SGVyQUdkT3RzRTU3UWx",
-      "content_type": "news"
-    },
-    {
-      "title": "IBA treats first patient in clinical trial of FLASH proton therapy for head and neck cancer",
-      "summary": "IBA has reached a clinical milestone by treating the first patient in a trial investigating FLASH proton therapy for head and neck cancer. This study explores the potential for ultra-high dose-rate delivery to impact clinical outcomes in radiation oncology.",
-      "category": "Proton Therapy",
-      "source": "Proton Center Developments",
-      "published_date": "2026-10-26",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZbDRsU202UFFzZTdRaWdPamdoa1hqVjJtZXRKOHE3ODlKVkZMY1Uxa1duaGZjSmQzMFhRS1RFc3dwelVWOUlHal9vWmJhSy1s?oc=5",
-      "id": "news.google.com/rss/articles/CBMiUEFVX3lxTFBZbDRsU202UFFzZTdRaWdPamdoa1hqVjJtZXRKOHE3ODlKVkZMY1Uxa1duaGZjSmQzMFhRS1RFc3dwelVWOUlHal9vWmJhSy1s?oc=5",
       "content_type": "news"
     }
   ]
