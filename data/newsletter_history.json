@@ -70,6 +70,66 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS3JvZ2MxZjVLRk04akg3Sm9SR2F6ZUUtc3dqUDl2N21ucWFNYnN1SzR2TlN0YVplV2Zva19CTkpPdEI3NDZaeWxrWDcwUjZIWHUzaV9vYUNBTU9iblBrbUk0NXJ5c1gxbW8wNXNoR3BPQm1XNXZtZzR2VkctOTV1VDYyY0hfbkVqSEZtSlE4X2puMGU2NUNWY3JQU25aYnE5Mm8zQ2IxSVJGcjh1Zko2RVNDcXJlT0xnNzNibU5wd29vQVpYb3U2M1FXNU1Tek1TSkNBUjJJSUt3TXp1Yk5jQ2xWRQ?oc=5",
       "id": "news.google.com/rss/articles/CBMi4wFBVV95cUxOS3JvZ2MxZjVLRk04akg3Sm9SR2F6ZUUtc3dqUDl2N21ucWFNYnN1SzR2TlN0YVplV2Zva19CTkpPdEI3NDZaeWxrWDcwUjZIWHUzaV9vYUNBTU9iblBrbUk0NXJ5c1gxbW8wNXN",
       "content_type": "news"
+    },
+    {
+      "title": "Posterior Thigh Flap Reconstruction of a Large Pelvic Fistula after Proton Beam Therapy for Recurrent Colorectal Cancer: A Case Report",
+      "summary": "This case report details the successful management of a large presacral fistula in a patient following proton beam therapy for recurrent colorectal cancer. The outcome highlights the complex nature of post-radiation pelvic complications and the utility of surgical reconstruction.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195288/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43195288",
+      "content_type": "paper"
+    },
+    {
+      "title": "A geometric evaluation of an artificial intelligence-based segmentation tool for brain metastases in stereotactic radiosurgery",
+      "summary": "This study assesses an AI-based auto-segmentation algorithm for brain metastases, finding reliable performance for lesions larger than 0.2 cc. The results suggest the tool can improve efficiency in stereotactic radiosurgery treatment planning when used with physician oversight.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194813/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43194813",
+      "content_type": "paper"
+    },
+    {
+      "title": "A propensity score-matched comparison of particle therapy and transarterial chemoembolization for hepatocellular carcinoma: a retrospective two-center study",
+      "summary": "This retrospective study compares clinical outcomes between particle therapy and transarterial chemoembolization for hepatocellular carcinoma. The findings indicate potential differences in progression-free survival, highlighting the need for prospective standardized validation.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193812/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43193812",
+      "content_type": "paper"
+    },
+    {
+      "title": "Convex-surface-loaded (reverse) episcleral plaque brachytherapy to treat conjunctival tumors with orbital extension",
+      "summary": "Researchers evaluated a hybrid technique for episcleral plaque brachytherapy to improve dose estimation for complex conjunctival tumors. The study concludes that this approach is a feasible and safe radiotherapy option for cases with orbital involvement.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193247/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43193247",
+      "content_type": "paper"
+    },
+    {
+      "title": "Clinically-grounded agentic AI for lung cancer care",
+      "summary": "This article proposes a conceptual framework for pathway-aware agentic artificial intelligence in lung cancer care. The model aims to improve clinical orchestration across fragmented specialties and data sources in oncology.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193554/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43193554",
+      "content_type": "paper"
+    },
+    {
+      "title": "NAPT Advocacy Report: 2026",
+      "summary": "The National Association for Proton Therapy provides a summary of its 2026 advocacy efforts, focusing on CMS policy changes and prior authorization reform. The report details the impact of the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System final rules on proton therapy reimbursement.",
+      "category": "Proton Therapy",
+      "source": "NAPT News",
+      "published_date": "2026-12-15",
+      "url": "https://proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
+      "id": "proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
+      "content_type": "news"
     }
   ],
   "sent_article_urls": [
