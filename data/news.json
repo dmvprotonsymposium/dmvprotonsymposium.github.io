@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-15T14:08:53.327531+00:00",
+  "updated_at": "2026-12-16T08:41:51.190408+00:00",
   "articles": [
+    {
+      "title": "Status and practice of proton therapy of pregnant patients in Europe",
+      "summary": "This study examines the current practices for using pencil beam scanning proton therapy in pregnant patients. Findings suggest that modern image-guided delivery can achieve acceptably low intrauterine doses for maternal target volumes localized between the head and mediastinum, though patient-specific dosimetric validation remains essential.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192217/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43192217",
+      "content_type": "paper"
+    },
+    {
+      "title": "AI-powered discovery of a novel CB2R agonist as potential therapy for radiation-induced pulmonary fibrosis",
+      "summary": "Researchers utilized artificial intelligence drug design to identify a novel cannabinoid CB2 receptor agonist as a potential intervention for radiation-induced pulmonary fibrosis. This discovery addresses a critical clinical need for targeted therapies to mitigate irreversible lung injury following thoracic radiotherapy.",
+      "category": "Research",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189401/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43189401",
+      "content_type": "paper"
+    },
+    {
+      "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
+      "summary": "ASTRO has formally requested that the Centers for Medicare & Medicaid Services (CMS) address payment disparities impacting freestanding radiation therapy centers. The society emphasizes that current reimbursement structures may threaten patient access to specialized radiation oncology services.",
+      "category": "Radiation Oncology",
+      "source": "ASTRO News",
+      "published_date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS3JvZ2MxZjVLRk04akg3Sm9SR2F6ZUUtc3dqUDl2N21ucWFNYnN1SzR2TlN0YVplV2Zva19CTkpPdEI3NDZaeWxrWDcwUjZIWHUzaV9vYUNBTU9iblBrbUk0NXJ5c1gxbW8wNXNoR3BPQm1XNXZtZzR2VkctOTV1VDYyY0hfbkVqSEZtSlE4X2puMGU2NUNWY3JQU25aYnE5Mm8zQ2IxSVJGcjh1Zko2RVNDcXJlT0xnNzNibU5wd29vQVpYb3U2M1FXNU1Tek1TSkNBUjJJSUt3TXp1Yk5jQ2xWRQ?oc=5",
+      "id": "news.google.com/rss/articles/CBMi4wFBVV95cUxOS3JvZ2MxZjVLRk04akg3Sm9SR2F6ZUUtc3dqUDl2N21ucWFNYnN1SzR2TlN0YVplV2Zva19CTkpPdEI3NDZaeWxrWDcwUjZIWHUzaV9vYUNBTU9iblBrbUk0NXJ5c1gxbW8wNXN",
+      "content_type": "news"
+    },
     {
       "title": "Photon and Proton Craniospinal Irradiation: A Dosimetric Comparison Focusing on Bone Marrow Exposure",
       "summary": "This dosimetric study evaluates the impact of craniospinal irradiation techniques on bone marrow exposure. The results indicate that proton craniospinal irradiation (pCSI) offers superior sparing of bone marrow and organs at risk compared to photon-based methods.",
@@ -102,26 +132,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Risk factors for persistent pleural effusion after proton beam therapy for liver cancer",
-      "summary": "Researchers identified that higher diaphragmatic EQD2 mean dose is consistently associated with persistent pleural effusion following proton beam therapy for liver cancer. These findings offer exploratory dose-response data that require further external validation to improve treatment planning safety.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43179481/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43179481",
-      "content_type": "paper"
-    },
-    {
-      "title": "Task-dependent predictability of gamma passing rates in stereotactic body radiation therapy using UCoMX plan-complexity features",
-      "summary": "This machine learning benchmark evaluates the predictability of gamma passing rates in SBRT using plan-complexity features. Results indicate that while universal prediction remains challenging, the UCoMX-derived representation provides meaningful discriminatory information for specific radiotherapy task formulations.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178059/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43178059",
-      "content_type": "paper"
-    },
-    {
       "title": "Contouring for GI, Head and Neck and Thoracic Cancer - ASTRO Academy",
       "summary": "This educational resource from the ASTRO Academy provides clinical guidance on contouring practices for gastrointestinal, head and neck, and thoracic cancers. It serves as a professional development tool for radiation oncology clinicians looking to refine their treatment planning skills.",
       "category": "Radiation Oncology",
@@ -169,16 +179,6 @@
       "published_date": "2026-10-28",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQYWxaLTRZVHRIUFJnYXhnUEptU2lBMHlKRDRhZ09KWEdTdUJDRVpJODk3ZXpfUGJnRDdmRXR6YVBQQjJwbmdPWUg1SzZOMDVCUElqWHZ4Ul9sTXhBRGtTOGhvV0JSQnJwRTMwZ0FxcjhPcGZETDZJUUY0TlF4MFVZQWt5dUNCTTZZQVhFMU9wQTVld2pDTUs0NFdXNkhfWkJhdUZjZU4wZWR5aUh0cGx4akNCZzRTZXllZ1hsT1c0NmViaUl1RUxmTXEwT1NtUW85ZkxlcnhlNnQ1N1VOMk1ZSHdudzI2WTFKWDRLZXk1SmJiaFluNmRnOWJrUmlrbDVGc01DemJKbF9kR281VktVeGVLYmIybnFxT2dYcmRNd3hseDNDNzJwMjZLVWVmX3hLb1ZjZUZqUjJwdHB4a2c?oc=5",
       "id": "news.google.com/rss/articles/CBMivgJBVV95cUxQYWxaLTRZVHRIUFJnYXhnUEptU2lBMHlKRDRhZ09KWEdTdUJDRVpJODk3ZXpfUGJnRDdmRXR6YVBQQjJwbmdPWUg1SzZOMDVCUElqWHZ4Ul9sTXhBRGtTOGhvV0JSQnJwRTMwZ0F",
-      "content_type": "news"
-    },
-    {
-      "title": "ASTRO updates guideline on shorter-course radiation therapy for localized prostate cancer",
-      "summary": "ASTRO has released updated clinical guidelines regarding the use of hypofractionated radiation therapy for patients with localized prostate cancer. The update reflects evolving standards of care aimed at improving treatment efficiency and patient convenience.",
-      "category": "Radiation Oncology",
-      "source": "ASTRO News",
-      "published_date": "2026-10-27",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVllpc20wUkRhampGTlFsV00wY2RKUVJiRU5IME9PNE5xSDRFUncyd1hDaDJQelRQT0ZWLVoxdXVUUWkyblBQR19TM2RJRS1nOVBTTzZpVTVtMW9yS043SGVyQUdkT3RzRTU3UWxYemtCRkthclNXRzBiR0dWcWxkSEQycXJnVVIydEtwS1NUMFgzRHNjZmZqbUhka3c5UDFYOW1fWnV1em0yTm5QZVZZVkM5RWRkcEcxY21XbUF0bWNBOWIxcGkydkFUbUx3cXlLRU4yakl3MHlkZXdxa280Z05MM0k0ZHhZb0NxWlBKRUVMUkFwc3VwQUdkdmJXOVBxZG9ibg?oc=5",
-      "id": "news.google.com/rss/articles/CBMihAJBVV95cUxOVllpc20wUkRhampGTlFsV00wY2RKUVJiRU5IME9PNE5xSDRFUncyd1hDaDJQelRQT0ZWLVoxdXVUUWkyblBQR19TM2RJRS1nOVBTTzZpVTVtMW9yS043SGVyQUdkT3RzRTU3UWx",
       "content_type": "news"
     }
   ]
