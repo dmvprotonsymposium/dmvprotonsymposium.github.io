@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:05:53.239415+00:00",
+  "updated_at": "2026-12-17T13:25:39.000267+00:00",
   "articles": [
     {
       "title": "Posterior Thigh Flap Reconstruction of a Large Pelvic Fistula after Proton Beam Therapy for Recurrent Colorectal Cancer: A Case Report",
@@ -42,8 +42,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Standardization and inter-laboratory validation of CDKN1A, DDB2, FDXR, and PCNA gene-expression dose-response curves following in vitro irradiation",
-      "summary": "Researchers established and validated reference gene-expression dose-response curves for radiation dose estimation. This study is essential for refining triage protocols and monitoring exposure in patients undergoing radiation therapy or diagnostic CT imaging.",
+      "title": "Standardization and inter-laboratory validation of CDKN1A, DDB2, FDXR, and PCNA gene-expression dose-response curves following in vitro irradiation and evaluation in participants who underwent X-ray imaging and radiotherapy",
+      "summary": "This study establishes reference gene expression dose-response curves for radiation dose estimation and validates them through an inter-laboratory comparison involving computed tomography and radiotherapy participants. These assays provide a essential framework for radiation triage and medical management.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-16",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Pediatric Radiation Oncology in Latin America and the Caribbean: A Multinational Survey of Practice Patterns, Barriers, and Educational Needs",
-      "summary": "This survey identifies significant infrastructure and training gaps in pediatric radiation delivery across Latin America and the Caribbean. The findings emphasize the need for coordinated regional strategies to improve quality assurance and expand access to safe pediatric radiotherapy.",
+      "summary": "A multinational survey identifies significant gaps in pediatric radiation oncology service delivery, including training disparities and limited specialized infrastructure. The findings highlight the need for coordinated strategies to improve quality and patient safety in the region.",
       "category": "Radiation Oncology",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-16",
@@ -79,6 +79,16 @@
       "published_date": "2026-12-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194812/",
       "id": "pubmed.ncbi.nlm.nih.gov/43194812",
+      "content_type": "paper"
+    },
+    {
+      "title": "Multimodal artificial intelligence integrating peritumoral MRI and clinical data stratifies meningioma recurrence risk after radiotherapy",
+      "summary": "Researchers developed and validated a multimodal AI model that integrates peritumoral multiparametric MRI with clinical data to predict meningioma recurrence following adjuvant radiotherapy. This approach demonstrates potential for improving preoperative risk stratification in clinical settings.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199472/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43199472",
       "content_type": "paper"
     },
     {
@@ -112,16 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Convex-surface-loaded (reverse) episcleral plaque brachytherapy to treat conjunctival tumors with orbital extension",
-      "summary": "Researchers evaluated a hybrid technique for episcleral plaque brachytherapy to improve dose estimation for complex conjunctival tumors. The study concludes that this approach is a feasible and safe radiotherapy option for cases with orbital involvement.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193247/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43193247",
-      "content_type": "paper"
-    },
-    {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
       "summary": "ASTRO has formally requested that the Centers for Medicare & Medicaid Services (CMS) address payment disparities impacting freestanding radiation therapy centers. The society emphasizes that current reimbursement structures may threaten patient access to specialized radiation oncology services.",
       "category": "Radiation Oncology",
@@ -133,7 +133,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy provides a comprehensive look at the 2026 policy landscape, focusing on the significant implications of the CY 2027 Medicare final rules. The report details CMS's finalized payment changes, including notable rate adjustments for proton therapy services in hospital outpatient settings.",
+      "summary": "The National Association for Proton Therapy provides a comprehensive overview of 2026 advocacy efforts, focusing on key Medicare payment rule changes for proton therapy. The report details the impact of finalized CY 2027 payment rates for both hospital-based and freestanding centers.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -163,7 +163,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "This summary details the Centers for Medicare and Medicaid Services (CMS) final rules for 2027, which introduce significant changes to reimbursement for proton therapy. The analysis highlights an approximate 15% increase in payment for common proton treatment codes, driven by adjustments to the 340B drug program.",
+      "summary": "CMS has finalized its CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which take effect January 1, 2027. The updates include significant payment adjustments for proton therapy services and represent a major shift in reimbursement policy for the field.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
