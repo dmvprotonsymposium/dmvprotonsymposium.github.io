@@ -200,6 +200,36 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43199472/",
       "id": "pubmed.ncbi.nlm.nih.gov/43199472",
       "content_type": "paper"
+    },
+    {
+      "title": "Beyond volume: how mass dosimetry accounts for the combined effects of density and dose inhomogeneities",
+      "summary": "This study recommends investigating mass-based dosimetry outcomes to better characterize radiation effects when significant discrepancies arise compared to traditional volumetric evaluations in heterogeneous tissues. It suggests that mass-based methods offer improved physical and biological accuracy for treatment planning.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201157/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43201157",
+      "content_type": "paper"
+    },
+    {
+      "title": "An anthropomorphic pediatric head phantom for radiotherapy planning: inspiration from medical physics 3.0 and AAPM TG-336",
+      "summary": "This article discusses the development of an anthropomorphic phantom designed for CT-based anatomical characterization and treatment planning assessment in pediatric radiotherapy. The researchers note that while the tool supports planning evaluations, it does not establish experimental dosimetric accuracy or dose-engine equivalence.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201045/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43201045",
+      "content_type": "paper"
+    },
+    {
+      "title": "BayCare Proton Center Treats First Patient on Mevion S250 FIT™ with Leo Cancer Care's Marie® Solution",
+      "summary": "The BayCare Proton Center has initiated clinical operations using the Mevion S250 FIT proton therapy system integrated with Leo Cancer Care's Marie solution. This installation marks a milestone in utilizing new upright patient positioning and delivery technology for proton therapy treatments.",
+      "category": "Proton Therapy",
+      "source": "Proton Center Developments",
+      "published_date": "2026-11-05",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZrN245WENRZWNrd2hpcVVsS0ZBMFNpNlVnX1lIR1V4RDBTZm85bUxhWFFvNXY1aw?oc=5",
+      "id": "news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZ",
+      "content_type": "news"
     }
   ],
   "sent_article_urls": [
