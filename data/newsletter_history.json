@@ -130,6 +130,66 @@
       "url": "https://proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
       "id": "proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
       "content_type": "news"
+    },
+    {
+      "title": "Clinical Outcomes of Respiratory-Gated Pencil Beam Scanning Proton Beam Therapy for HCC: A Large-Scale PSM Analysis",
+      "summary": "This retrospective observational cohort study compared oncological outcomes and hepatic preservation between different respiratory-gated techniques for hepatocellular carcinoma. Researchers found no statistically significant differences in outcomes or hepatic function deterioration between the investigated PBS methods.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198752/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43198752",
+      "content_type": "paper"
+    },
+    {
+      "title": "Generating synthetic computed tomography for radiotherapy: SynthRAD2025 challenge report",
+      "summary": "This report summarizes findings from the SynthRAD2025 challenge regarding the generation of synthetic CT scans for radiation therapy planning. The study highlights how AI and synthetic imaging can address logistical burdens and reduce patient radiation exposure in adaptive radiotherapy workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198236/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43198236",
+      "content_type": "paper"
+    },
+    {
+      "title": "Standardization and inter-laboratory validation of CDKN1A, DDB2, FDXR, and PCNA gene-expression dose-response curves following in vitro irradiation",
+      "summary": "Researchers established and validated reference gene-expression dose-response curves for radiation dose estimation. This study is essential for refining triage protocols and monitoring exposure in patients undergoing radiation therapy or diagnostic CT imaging.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199022/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43199022",
+      "content_type": "paper"
+    },
+    {
+      "title": "Pediatric Radiation Oncology in Latin America and the Caribbean: A Multinational Survey of Practice Patterns, Barriers, and Educational Needs",
+      "summary": "This survey identifies significant infrastructure and training gaps in pediatric radiation delivery across Latin America and the Caribbean. The findings emphasize the need for coordinated regional strategies to improve quality assurance and expand access to safe pediatric radiotherapy.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197984/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43197984",
+      "content_type": "paper"
+    },
+    {
+      "title": "Barriers to and Needs for the Implementation of Artificial Intelligence in Radiation Therapy Planning in Saudi Arabia: A Cross-Sectional Survey",
+      "summary": "A survey of radiation oncology professionals indicates positive attitudes toward AI integration but reveals significant hurdles regarding training, validation, and regulatory governance. The study concludes that institutional guidance and local technical support are prerequisites for safe AI implementation.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195846/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43195846",
+      "content_type": "paper"
+    },
+    {
+      "title": "Evaluation of an artificial intelligence-based tool for brain metastasis auto-detection: A comparison with physician review",
+      "summary": "This study evaluated an automated AI tool for detecting brain metastases in clinical settings. While the tool showed high sensitivity and potential for improving planning efficiency, researchers stress the necessity of physician oversight and further prospective validation.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194812/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43194812",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
