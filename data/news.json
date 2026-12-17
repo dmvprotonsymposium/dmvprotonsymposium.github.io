@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T13:25:39.000267+00:00",
+  "updated_at": "2026-12-17T22:14:33.932545+00:00",
   "articles": [
+    {
+      "title": "Beyond volume: how mass dosimetry accounts for the combined effects of density and dose inhomogeneities",
+      "summary": "This study recommends investigating mass-based dosimetry outcomes to better characterize radiation effects when significant discrepancies arise compared to traditional volumetric evaluations in heterogeneous tissues. It suggests that mass-based methods offer improved physical and biological accuracy for treatment planning.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201157/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43201157",
+      "content_type": "paper"
+    },
+    {
+      "title": "An anthropomorphic pediatric head phantom for radiotherapy planning: inspiration from medical physics 3.0 and AAPM TG-336",
+      "summary": "This article discusses the development of an anthropomorphic phantom designed for CT-based anatomical characterization and treatment planning assessment in pediatric radiotherapy. The researchers note that while the tool supports planning evaluations, it does not establish experimental dosimetric accuracy or dose-engine equivalence.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201045/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43201045",
+      "content_type": "paper"
+    },
     {
       "title": "Posterior Thigh Flap Reconstruction of a Large Pelvic Fistula after Proton Beam Therapy for Recurrent Colorectal Cancer: A Case Report",
       "summary": "This case report details the successful management of a large presacral fistula in a patient following proton beam therapy for recurrent colorectal cancer. The outcome highlights the complex nature of post-radiation pelvic complications and the utility of surgical reconstruction.",
@@ -33,7 +53,7 @@
     },
     {
       "title": "Generating synthetic computed tomography for radiotherapy: SynthRAD2025 challenge report",
-      "summary": "This report summarizes findings from the SynthRAD2025 challenge regarding the generation of synthetic CT scans for radiation therapy planning. The study highlights how AI and synthetic imaging can address logistical burdens and reduce patient radiation exposure in adaptive radiotherapy workflows.",
+      "summary": "This report examines the role of synthetic CT in radiotherapy planning, highlighting its importance for reducing radiation exposure and logistical burdens in adaptive workflows. It discusses current advancements and the use of MRI-based synthetic imaging for accurate dose calculation.",
       "category": "AI & Imaging",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-16",
@@ -42,8 +62,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Standardization and inter-laboratory validation of CDKN1A, DDB2, FDXR, and PCNA gene-expression dose-response curves following in vitro irradiation and evaluation in participants who underwent X-ray imaging and radiotherapy",
-      "summary": "This study establishes reference gene expression dose-response curves for radiation dose estimation and validates them through an inter-laboratory comparison involving computed tomography and radiotherapy participants. These assays provide a essential framework for radiation triage and medical management.",
+      "title": "Standardization and inter-laboratory validation of gene-expression dose-response curves following irradiation",
+      "summary": "This research focuses on establishing reference gene-expression dose-response curves for radiation dose estimation using blood samples from CT and radiotherapy patients. The study provides an inter-laboratory validation framework useful for emergency triage and radiation safety management.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-16",
@@ -83,7 +103,7 @@
     },
     {
       "title": "Multimodal artificial intelligence integrating peritumoral MRI and clinical data stratifies meningioma recurrence risk after radiotherapy",
-      "summary": "Researchers developed and validated a multimodal AI model that integrates peritumoral multiparametric MRI with clinical data to predict meningioma recurrence following adjuvant radiotherapy. This approach demonstrates potential for improving preoperative risk stratification in clinical settings.",
+      "summary": "This study developed and validated a multimodal AI model using peritumoral MRI and clinical data to predict meningioma recurrence risk in patients following radiotherapy. The research aims to improve preoperative risk stratification in clinical settings.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-16",
@@ -102,26 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "AI-powered discovery of a novel CB2R agonist as potential therapy for radiation-induced pulmonary fibrosis",
-      "summary": "Researchers utilized artificial intelligence drug design to identify a novel cannabinoid CB2 receptor agonist as a potential intervention for radiation-induced pulmonary fibrosis. This discovery addresses a critical clinical need for targeted therapies to mitigate irreversible lung injury following thoracic radiotherapy.",
-      "category": "Research",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189401/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43189401",
-      "content_type": "paper"
-    },
-    {
-      "title": "A propensity score-matched comparison of particle therapy and transarterial chemoembolization for hepatocellular carcinoma: a retrospective two-center study",
-      "summary": "This retrospective study compares clinical outcomes between particle therapy and transarterial chemoembolization for hepatocellular carcinoma. The findings indicate potential differences in progression-free survival, highlighting the need for prospective standardized validation.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193812/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43193812",
-      "content_type": "paper"
-    },
-    {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
       "summary": "ASTRO has formally requested that the Centers for Medicare & Medicaid Services (CMS) address payment disparities impacting freestanding radiation therapy centers. The society emphasizes that current reimbursement structures may threaten patient access to specialized radiation oncology services.",
       "category": "Radiation Oncology",
@@ -133,7 +133,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy provides a comprehensive overview of 2026 advocacy efforts, focusing on key Medicare payment rule changes for proton therapy. The report details the impact of finalized CY 2027 payment rates for both hospital-based and freestanding centers.",
+      "summary": "The National Association for Proton Therapy (NAPT) reviews its 2026 advocacy efforts, focusing on major health policy developments including the CMS proposal for national Medicare payment rates in freestanding centers. The report highlights the organization's work on prior authorization reform and the impact of the CY 2027 Medicare final rules on proton therapy providers.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -163,7 +163,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "CMS has finalized its CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules, which take effect January 1, 2027. The updates include significant payment adjustments for proton therapy services and represent a major shift in reimbursement policy for the field.",
+      "summary": "This summary details the impact of the final 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules. It notes significant payment increases for hospital-based proton therapy services resulting from 340B drug payment adjustments and the establishment of new national payment rates for freestanding centers.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
@@ -173,12 +173,12 @@
     },
     {
       "title": "BayCare Proton Center Treats First Patient on Mevion S250 FIT™ with Leo Cancer Care's Marie® Solution",
-      "summary": "The BayCare Proton Center has successfully initiated patient treatments using the Mevion S250 FIT proton therapy system combined with the Marie solution from Leo Cancer Care. This deployment highlights recent advancements in compact proton therapy delivery and patient positioning technology.",
+      "summary": "The BayCare Proton Center has initiated clinical operations using the Mevion S250 FIT proton therapy system integrated with Leo Cancer Care's Marie solution. This installation marks a milestone in utilizing new upright patient positioning and delivery technology for proton therapy treatments.",
       "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZTZwNVpRYkZvMDlOWFpWN0tVQWZQMUtjRk9vYlpiVE9lVUNJc1RDY0tWbno3SHFSNndFSm1aa2dPdkdRcjNZdGdhTFFjcmhLblZCQ053TXZsaUFQcVc3WU1JeFZ3Z0JBN19neExjRGdYeTBFY2dDYjA2WmFzTV8xcFB4cmk5WHpOSkFGSmluWUhqYUM2cC1BU09lVTFGem5OOWtCck9KOEhvMnhJNWFvU1JPQzRMcURiM2c4MEtWZDJoT0hSZXQ0eXBwUGhFUEZvaDY1WElpVUZRcEZLZS0zaFVKQWRhQ2R1Z2c?oc=5",
-      "id": "news.google.com/rss/articles/CBMi6gFBVV95cUxOZTZwNVpRYkZvMDlOWFpWN0tVQWZQMUtjRk9vYlpiVE9lVUNJc1RDY0tWbno3SHFSNndFSm1aa2dPdkdRcjNZdGdhTFFjcmhLblZCQ053TXZsaUFQcVc3WU1JeFZ3Z0JBN19neEx",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZrN245WENRZWNrd2hpcVVsS0ZBMFNpNlVnX1lIR1V4RDBTZm85bUxhWFFvNXY1aw?oc=5",
+      "id": "news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZ",
       "content_type": "news"
     }
   ]
