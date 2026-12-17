@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:13:12.301699+00:00",
+  "updated_at": "2026-12-17T06:05:53.239415+00:00",
   "articles": [
     {
       "title": "Posterior Thigh Flap Reconstruction of a Large Pelvic Fistula after Proton Beam Therapy for Recurrent Colorectal Cancer: A Case Report",
@@ -19,6 +19,66 @@
       "published_date": "2026-12-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194813/",
       "id": "pubmed.ncbi.nlm.nih.gov/43194813",
+      "content_type": "paper"
+    },
+    {
+      "title": "Clinical Outcomes of Respiratory-Gated Pencil Beam Scanning Proton Beam Therapy for HCC: A Large-Scale PSM Analysis",
+      "summary": "This retrospective observational cohort study compared oncological outcomes and hepatic preservation between different respiratory-gated techniques for hepatocellular carcinoma. Researchers found no statistically significant differences in outcomes or hepatic function deterioration between the investigated PBS methods.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198752/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43198752",
+      "content_type": "paper"
+    },
+    {
+      "title": "Generating synthetic computed tomography for radiotherapy: SynthRAD2025 challenge report",
+      "summary": "This report summarizes findings from the SynthRAD2025 challenge regarding the generation of synthetic CT scans for radiation therapy planning. The study highlights how AI and synthetic imaging can address logistical burdens and reduce patient radiation exposure in adaptive radiotherapy workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198236/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43198236",
+      "content_type": "paper"
+    },
+    {
+      "title": "Standardization and inter-laboratory validation of CDKN1A, DDB2, FDXR, and PCNA gene-expression dose-response curves following in vitro irradiation",
+      "summary": "Researchers established and validated reference gene-expression dose-response curves for radiation dose estimation. This study is essential for refining triage protocols and monitoring exposure in patients undergoing radiation therapy or diagnostic CT imaging.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199022/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43199022",
+      "content_type": "paper"
+    },
+    {
+      "title": "Pediatric Radiation Oncology in Latin America and the Caribbean: A Multinational Survey of Practice Patterns, Barriers, and Educational Needs",
+      "summary": "This survey identifies significant infrastructure and training gaps in pediatric radiation delivery across Latin America and the Caribbean. The findings emphasize the need for coordinated regional strategies to improve quality assurance and expand access to safe pediatric radiotherapy.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197984/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43197984",
+      "content_type": "paper"
+    },
+    {
+      "title": "Barriers to and Needs for the Implementation of Artificial Intelligence in Radiation Therapy Planning in Saudi Arabia: A Cross-Sectional Survey",
+      "summary": "A survey of radiation oncology professionals indicates positive attitudes toward AI integration but reveals significant hurdles regarding training, validation, and regulatory governance. The study concludes that institutional guidance and local technical support are prerequisites for safe AI implementation.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195846/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43195846",
+      "content_type": "paper"
+    },
+    {
+      "title": "Evaluation of an artificial intelligence-based tool for brain metastasis auto-detection: A comparison with physician review",
+      "summary": "This study evaluated an automated AI tool for detecting brain metastases in clinical settings. While the tool showed high sensitivity and potential for improving planning efficiency, researchers stress the necessity of physician oversight and further prospective validation.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194812/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43194812",
       "content_type": "paper"
     },
     {
@@ -62,16 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Clinically-grounded agentic AI for lung cancer care",
-      "summary": "This article proposes a conceptual framework for pathway-aware agentic artificial intelligence in lung cancer care. The model aims to improve clinical orchestration across fragmented specialties and data sources in oncology.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193554/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43193554",
-      "content_type": "paper"
-    },
-    {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
       "summary": "ASTRO has formally requested that the Centers for Medicare & Medicaid Services (CMS) address payment disparities impacting freestanding radiation therapy centers. The society emphasizes that current reimbursement structures may threaten patient access to specialized radiation oncology services.",
       "category": "Radiation Oncology",
@@ -83,63 +133,13 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy provides a summary of its 2026 advocacy efforts, focusing on CMS policy changes and prior authorization reform. The report details the impact of the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System final rules on proton therapy reimbursement.",
+      "summary": "The National Association for Proton Therapy provides a comprehensive look at the 2026 policy landscape, focusing on the significant implications of the CY 2027 Medicare final rules. The report details CMS's finalized payment changes, including notable rate adjustments for proton therapy services in hospital outpatient settings.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
       "url": "https://proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
       "id": "proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
       "content_type": "news"
-    },
-    {
-      "title": "Photon and Proton Craniospinal Irradiation: A Dosimetric Comparison Focusing on Bone Marrow Exposure",
-      "summary": "This dosimetric study evaluates the impact of craniospinal irradiation techniques on bone marrow exposure. The results indicate that proton craniospinal irradiation (pCSI) offers superior sparing of bone marrow and organs at risk compared to photon-based methods.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43182388/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43182388",
-      "content_type": "paper"
-    },
-    {
-      "title": "Mitigating multileaf collimator island blocking through vertex grouping and assessing geometric correlations of peak-to-valley dose ratio in lattice radiotherapy",
-      "summary": "This research investigates methods to improve peak-to-valley dose ratios in lattice radiotherapy using vertex grouping. The study demonstrates that this approach optimizes beam-on time and planning efficiency compared to conventional segmentation.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43182544/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43182544",
-      "content_type": "paper"
-    },
-    {
-      "title": "Dosimetric robustness and computational efficiency of a novel 4D-bsPTV approach for respiratory-gated pencil beam scanning proton therapy",
-      "summary": "This retrospective study evaluates a novel 4D-bsPTV approach for liver tumors treated with respiratory-gated pencil beam scanning proton therapy. It analyzes the dosimetric robustness against setup errors, range uncertainties, and internal motion compared to standard planning techniques.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186402/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43186402",
-      "content_type": "paper"
-    },
-    {
-      "title": "Ultra-fast energy degrader design for rapid beam delivery in proton therapy",
-      "summary": "Researchers proposed a new energy degrader system to reduce energy layer switching times in proton therapy. This design aims to enhance beam delivery speed for both new compact systems and potential upgrades to existing facilities.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186386/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43186386",
-      "content_type": "paper"
-    },
-    {
-      "title": "Luminescent detectors for spatially resolved dosimetry in radiotherapy and beyond",
-      "summary": "This review discusses the evolution of luminescent detectors for spatially resolved dose measurements in complex radiotherapy modalities. It highlights their increasing importance in ion-beam therapy and ultra-high dose-rate applications.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186384/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43186384",
-      "content_type": "paper"
     },
     {
       "title": "Contouring for GI, Head and Neck and Thoracic Cancer - ASTRO Academy",
@@ -163,7 +163,7 @@
     },
     {
       "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "The Centers for Medicare and Medicaid Services (CMS) finalized the CY 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System, which take effect January 1, 2027. These rules include a significant increase in reimbursement for common proton therapy codes due to budget neutrality adjustments related to 340B drug payment reductions.",
+      "summary": "This summary details the Centers for Medicare and Medicaid Services (CMS) final rules for 2027, which introduce significant changes to reimbursement for proton therapy. The analysis highlights an approximate 15% increase in payment for common proton treatment codes, driven by adjustments to the 340B drug program.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-11-13",
