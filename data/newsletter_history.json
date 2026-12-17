@@ -190,6 +190,16 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194812/",
       "id": "pubmed.ncbi.nlm.nih.gov/43194812",
       "content_type": "paper"
+    },
+    {
+      "title": "Multimodal artificial intelligence integrating peritumoral MRI and clinical data stratifies meningioma recurrence risk after radiotherapy",
+      "summary": "Researchers developed and validated a multimodal AI model that integrates peritumoral multiparametric MRI with clinical data to predict meningioma recurrence following adjuvant radiotherapy. This approach demonstrates potential for improving preoperative risk stratification in clinical settings.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199472/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43199472",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
