@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:59:14.306747+00:00",
+  "updated_at": "2026-12-18T22:10:06.072581+00:00",
   "articles": [
     {
       "title": "Accelerator-based BNCT as a drug-device regimen: system engineering, clinical evidence, and regulatory considerations",
@@ -32,8 +32,18 @@
       "content_type": "paper"
     },
     {
+      "title": "Egypt's 57357 Opens Proton Therapy Center with EGP 10 Million in Support",
+      "summary": "The 57357 Children's Cancer Hospital has inaugurated a new proton therapy center to expand advanced radiation capabilities. The facility received significant financial support to bring this technology to the region.",
+      "category": "Proton Therapy",
+      "source": "Sada Elbalad English",
+      "published_date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
+      "id": "news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
+      "content_type": "news"
+    },
+    {
       "title": "Beyond volume: how mass dosimetry accounts for the combined effects of density and dose inhomogeneities",
-      "summary": "This study recommends investigating mass-based dosimetry outcomes to better characterize radiation effects when significant discrepancies arise compared to traditional volumetric evaluations in heterogeneous tissues. It suggests that mass-based methods offer improved physical and biological accuracy for treatment planning.",
+      "summary": "This research advocates for the adoption of mass-based dosimetry over traditional volumetric methods when evaluating radiotherapy treatment plans in heterogeneous tissues. The study suggests that mass-based metrics offer a more physically accurate characterization of radiation effects in complex clinical scenarios.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-17",
@@ -43,7 +53,7 @@
     },
     {
       "title": "An anthropomorphic pediatric head phantom for radiotherapy planning: inspiration from medical physics 3.0 and AAPM TG-336",
-      "summary": "This article discusses the development of an anthropomorphic phantom designed for CT-based anatomical characterization and treatment planning assessment in pediatric radiotherapy. The researchers note that while the tool supports planning evaluations, it does not establish experimental dosimetric accuracy or dose-engine equivalence.",
+      "summary": "This study introduces an anthropomorphic phantom designed to improve radiotherapy planning and assessment for pediatric patients. The development aligns with recent medical physics standards to enhance dosimetric accuracy and treatment-planning quality assurance.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-17",
@@ -53,7 +63,7 @@
     },
     {
       "title": "Multi-parameter optimization of (225)Ac production via proton irradiation of (226)Ra targets",
-      "summary": "This research outlines a four-parameter optimization framework for the production of Actinium-225 using proton irradiation. The study aims to address supply constraints and improve the efficiency of radionuclide production for targeted alpha therapy.",
+      "summary": "This study proposes a four-parameter optimization framework for the production of Actinium-225 using proton irradiation, addressing supply shortages for targeted alpha therapy. The findings provide critical technical guidance for production planning and impurity mitigation in radioisotope manufacturing.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-17",
@@ -63,8 +73,8 @@
     },
     {
       "title": "Implementation of a virtual quality assurance system using RayStation for online MR-Linac adaptive radiotherapy",
-      "summary": "Researchers implemented a virtual QA system within the RayStation environment to perform independent dose verification. The study demonstrates that the system integrates effectively into clinical adaptive radiotherapy workflows without significantly impacting treatment delivery times.",
-      "category": "Medical Physics",
+      "summary": "This study demonstrates the implementation of a virtual QA system for independent dose verification during online MR-guided adaptive radiotherapy. The results show that the integration supports efficient clinical workflows while maintaining high standards for dose accuracy.",
+      "category": "AI & Imaging",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-17",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205315/",
@@ -72,8 +82,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review",
-      "summary": "This review summarizes the current status of hyperthermia therapy as an adjunct to radiotherapy and chemotherapy for breast cancer. It identifies technological developments and quality assurance requirements for expanding clinical use in the intact breast.",
+      "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review of clinical experience, technology development, quality assurance, and future directions",
+      "summary": "This scoping review explores the role of hyperthermia as a treatment modality to enhance radiation efficacy in intact breast cancer. It provides a comprehensive overview of existing clinical experience, technical barriers, and necessary advancements in quality assurance.",
       "category": "Radiation Oncology",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-17",
@@ -89,6 +99,16 @@
       "published_date": "2026-12-17",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204874/",
       "id": "pubmed.ncbi.nlm.nih.gov/43204874",
+      "content_type": "paper"
+    },
+    {
+      "title": "Targeting Tumour-Derived Small Extracellular Vesicles by Organic 2D Nanomaterials to Boost Post-Radiotherapy Antitumour Immunity",
+      "summary": "This research investigates the use of 2D nanomaterials to counteract the immunosuppressive effects of tumor-derived extracellular vesicles following radiotherapy. The study aims to improve clinical outcomes by modulating the tumor microenvironment to enhance anti-tumor immunity.",
+      "category": "Research",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206338/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43206338",
       "content_type": "paper"
     },
     {
@@ -112,16 +132,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Clinical Outcomes of Respiratory-Gated Pencil Beam Scanning Proton Beam Therapy for HCC: A Large-Scale PSM Analysis",
-      "summary": "This retrospective observational cohort study compared oncological outcomes and hepatic preservation between different respiratory-gated techniques for hepatocellular carcinoma. Researchers found no statistically significant differences in outcomes or hepatic function deterioration between the investigated PBS methods.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198752/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43198752",
-      "content_type": "paper"
-    },
-    {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
       "summary": "The American Society for Radiation Oncology (ASTRO) has formally requested that CMS address payment disparities affecting freestanding radiation therapy centers. The organization seeks adjustments to ensure sustainable reimbursement models for high-quality cancer care.",
       "category": "Radiation Oncology",
@@ -133,7 +143,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "This annual report highlights NAPT's advocacy efforts throughout 2026, focusing on CMS policy changes regarding Medicare payment rates for freestanding proton therapy centers. It details the upcoming CY 2027 fee schedule and the impact of 340B program adjustments on hospital outpatient payment.",
+      "summary": "The National Association for Proton Therapy (NAPT) details its 2026 advocacy efforts, focusing on the significant impact of CMS Medicare payment rule changes for freestanding centers. The report addresses national payment policy developments for proton therapy that took effect in late 2026 and early 2027.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -153,9 +163,9 @@
     },
     {
       "title": "Marlborough Cancer Center Prepares For Proton Therapy Service",
-      "summary": "Marlborough Cancer Center is actively preparing to launch its new proton therapy service, representing a significant expansion of advanced radiation oncology options for the region. The project reflects ongoing trends in community-based access to specialized particle therapy.",
+      "summary": "The Marlborough Cancer Center is finalizing preparations to launch its proton therapy service. This expansion marks a regional milestone in increasing access to specialized radiation treatment.",
       "category": "Proton Therapy",
-      "source": "Proton Center Developments",
+      "source": "Patch",
       "published_date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajgzRkFsdU4ybjZMbzJ6N0M3d0dHQzBtbDFVOXctbTN1RlF3elcyck5mUWJ0YUx6UUdHMHg4alNV?oc=5",
       "id": "news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajg",
@@ -163,22 +173,12 @@
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, enhancing its clinical capabilities. The installation marks a major technology investment aimed at providing precise, high-energy particle radiation for complex cancer cases.",
+      "summary": "Morristown Medical Center has officially unveiled its new proton therapy system, representing a major technological upgrade for the regional cancer center. The installation aims to provide more precise radiation treatment options for patients in the surrounding area.",
       "category": "Proton Therapy",
-      "source": "Proton Center Developments",
+      "source": "NJ.com",
       "published_date": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU2TXJjY0hfeG1KbHZlVkljOTlXUUtidjJmT2tWdzhiSHVUYTNBS3BTemxVbFhWQjhNdmstdXFRWQ?oc=5",
       "id": "news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU",
-      "content_type": "news"
-    },
-    {
-      "title": "CY 2027 Medicare Final Rules and Impact on Proton Therapy",
-      "summary": "This summary details the impact of the final 2027 Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System rules. It notes significant payment increases for hospital-based proton therapy services resulting from 340B drug payment adjustments and the establishment of new national payment rates for freestanding centers.",
-      "category": "Proton Therapy",
-      "source": "NAPT News",
-      "published_date": "2026-11-13",
-      "url": "https://proton-therapy.org/cy-2027-medicare-final-rules-and-impact-on-proton-therapy/?utm_source=rss&utm_medium=rss&utm_campaign=cy-2027-medicare-final-rules-and-impact-on-proton-therapy",
-      "id": "proton-therapy.org/cy-2027-medicare-final-rules-and-impact-on-proton-therapy/?utm_source=rss&utm_medium=rss&utm_campaign=cy-2027-medicare-final-rules-and-impact-on-proton-therapy",
       "content_type": "news"
     }
   ]
