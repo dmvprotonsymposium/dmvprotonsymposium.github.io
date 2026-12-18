@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-18T05:35:57.540285+00:00",
+  "updated_at": "2026-12-18T12:59:14.306747+00:00",
   "articles": [
+    {
+      "title": "Accelerator-based BNCT as a drug-device regimen: system engineering, clinical evidence, and regulatory considerations",
+      "summary": "This article discusses the transition of Boron Neutron Capture Therapy from reactor-based to accelerator-based sources. It highlights the potential for hospital-based deployment and the ongoing clinical translation of this tumor-selective radiotherapy modality.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208189/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43208189",
+      "content_type": "paper"
+    },
+    {
+      "title": "Clinical implementation and feasibility report of a novel volumetric modulated arc therapy technique",
+      "summary": "Researchers evaluated a new volumetric modulated arc therapy (VMAT) technique integrating dynamic collimator rotation. The study confirms clinical feasibility and strong dosimetric performance, though future research is recommended for high-definition multileaf collimator applications.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207691/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43207691",
+      "content_type": "paper"
+    },
+    {
+      "title": "Artificial Intelligence in Cancer and Infectious Diseases Therapeutics",
+      "summary": "This review explores the current state-of-the-art applications of AI in oncology, specifically focusing on its integration into tumor detection, histopathology, and radiotherapy. It addresses the challenges and future perspectives for implementing these data-driven tools in clinical settings.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208129/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43208129",
+      "content_type": "paper"
+    },
     {
       "title": "Beyond volume: how mass dosimetry accounts for the combined effects of density and dose inhomogeneities",
       "summary": "This study recommends investigating mass-based dosimetry outcomes to better characterize radiation effects when significant discrepancies arise compared to traditional volumetric evaluations in heterogeneous tissues. It suggests that mass-based methods offer improved physical and biological accuracy for treatment planning.",
@@ -42,6 +72,26 @@
       "content_type": "paper"
     },
     {
+      "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review",
+      "summary": "This review summarizes the current status of hyperthermia therapy as an adjunct to radiotherapy and chemotherapy for breast cancer. It identifies technological developments and quality assurance requirements for expanding clinical use in the intact breast.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206352/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43206352",
+      "content_type": "paper"
+    },
+    {
+      "title": "What Is the Status of AI-Assisted Tools in Canadian Oncology Workflows?",
+      "summary": "This viewpoint examines the integration of AI tools across the cancer care continuum in Canada. The analysis highlights operational developments and challenges in adopting AI for clinical workflows, providing insights relevant to broader medical physics and oncology practices.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204874/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43204874",
+      "content_type": "paper"
+    },
+    {
       "title": "Posterior Thigh Flap Reconstruction of a Large Pelvic Fistula after Proton Beam Therapy for Recurrent Colorectal Cancer: A Case Report",
       "summary": "This case report details the successful management of a large presacral fistula in a patient following proton beam therapy for recurrent colorectal cancer. The outcome highlights the complex nature of post-radiation pelvic complications and the utility of surgical reconstruction.",
       "category": "Proton Therapy",
@@ -69,56 +119,6 @@
       "published_date": "2026-12-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198752/",
       "id": "pubmed.ncbi.nlm.nih.gov/43198752",
-      "content_type": "paper"
-    },
-    {
-      "title": "Generating synthetic computed tomography for radiotherapy: SynthRAD2025 challenge report",
-      "summary": "This report examines the role of synthetic CT in radiotherapy planning, highlighting its importance for reducing radiation exposure and logistical burdens in adaptive workflows. It discusses current advancements and the use of MRI-based synthetic imaging for accurate dose calculation.",
-      "category": "AI & Imaging",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198236/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43198236",
-      "content_type": "paper"
-    },
-    {
-      "title": "Standardization and inter-laboratory validation of gene-expression dose-response curves following irradiation",
-      "summary": "This research focuses on establishing reference gene-expression dose-response curves for radiation dose estimation using blood samples from CT and radiotherapy patients. The study provides an inter-laboratory validation framework useful for emergency triage and radiation safety management.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199022/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43199022",
-      "content_type": "paper"
-    },
-    {
-      "title": "Pediatric Radiation Oncology in Latin America and the Caribbean: A Multinational Survey of Practice Patterns, Barriers, and Educational Needs",
-      "summary": "A multinational survey identifies significant gaps in pediatric radiation oncology service delivery, including training disparities and limited specialized infrastructure. The findings highlight the need for coordinated strategies to improve quality and patient safety in the region.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197984/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43197984",
-      "content_type": "paper"
-    },
-    {
-      "title": "Barriers to and Needs for the Implementation of Artificial Intelligence in Radiation Therapy Planning in Saudi Arabia: A Cross-Sectional Survey",
-      "summary": "A survey of radiation oncology professionals indicates positive attitudes toward AI integration but reveals significant hurdles regarding training, validation, and regulatory governance. The study concludes that institutional guidance and local technical support are prerequisites for safe AI implementation.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43195846/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43195846",
-      "content_type": "paper"
-    },
-    {
-      "title": "Evaluation of an artificial intelligence-based tool for brain metastasis auto-detection: A comparison with physician review",
-      "summary": "This study evaluated an automated AI tool for detecting brain metastases in clinical settings. While the tool showed high sensitivity and potential for improving planning efficiency, researchers stress the necessity of physician oversight and further prospective validation.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194812/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43194812",
       "content_type": "paper"
     },
     {
@@ -153,7 +153,7 @@
     },
     {
       "title": "Marlborough Cancer Center Prepares For Proton Therapy Service",
-      "summary": "The Marlborough Cancer Center is currently preparing for the integration of proton therapy services. This facility update marks a significant expansion of regional access to advanced radiotherapy technology.",
+      "summary": "Marlborough Cancer Center is actively preparing to launch its new proton therapy service, representing a significant expansion of advanced radiation oncology options for the region. The project reflects ongoing trends in community-based access to specialized particle therapy.",
       "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-12-08",
@@ -163,7 +163,7 @@
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system. The state-of-the-art facility is expected to enhance the delivery of precise radiation treatment for complex oncology cases in the region.",
+      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, enhancing its clinical capabilities. The installation marks a major technology investment aimed at providing precise, high-energy particle radiation for complex cancer cases.",
       "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-12-04",
