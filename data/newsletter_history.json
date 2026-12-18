@@ -230,6 +230,36 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZrN245WENRZWNrd2hpcVVsS0ZBMFNpNlVnX1lIR1V4RDBTZm85bUxhWFFvNXY1aw?oc=5",
       "id": "news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZ",
       "content_type": "news"
+    },
+    {
+      "title": "Multi-parameter optimization of (225)Ac production via proton irradiation of (226)Ra targets",
+      "summary": "This research outlines a four-parameter optimization framework for the production of Actinium-225 using proton irradiation. The study aims to address supply constraints and improve the efficiency of radionuclide production for targeted alpha therapy.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205248/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43205248",
+      "content_type": "paper"
+    },
+    {
+      "title": "Implementation of a virtual quality assurance system using RayStation for online MR-Linac adaptive radiotherapy",
+      "summary": "Researchers implemented a virtual QA system within the RayStation environment to perform independent dose verification. The study demonstrates that the system integrates effectively into clinical adaptive radiotherapy workflows without significantly impacting treatment delivery times.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205315/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43205315",
+      "content_type": "paper"
+    },
+    {
+      "title": "Marlborough Cancer Center Prepares For Proton Therapy Service",
+      "summary": "The Marlborough Cancer Center is currently preparing for the integration of proton therapy services. This facility update marks a significant expansion of regional access to advanced radiotherapy technology.",
+      "category": "Proton Therapy",
+      "source": "Proton Center Developments",
+      "published_date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajgzRkFsdU4ybjZMbzJ6N0M3d0dHQzBtbDFVOXctbTN1RlF3elcyck5mUWJ0YUx6UUdHMHg4alNV?oc=5",
+      "id": "news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajg",
+      "content_type": "news"
     }
   ],
   "sent_article_urls": [
