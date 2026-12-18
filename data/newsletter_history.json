@@ -260,6 +260,56 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajgzRkFsdU4ybjZMbzJ6N0M3d0dHQzBtbDFVOXctbTN1RlF3elcyck5mUWJ0YUx6UUdHMHg4alNV?oc=5",
       "id": "news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajg",
       "content_type": "news"
+    },
+    {
+      "title": "Accelerator-based BNCT as a drug-device regimen: system engineering, clinical evidence, and regulatory considerations",
+      "summary": "This article discusses the transition of Boron Neutron Capture Therapy from reactor-based to accelerator-based sources. It highlights the potential for hospital-based deployment and the ongoing clinical translation of this tumor-selective radiotherapy modality.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208189/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43208189",
+      "content_type": "paper"
+    },
+    {
+      "title": "Clinical implementation and feasibility report of a novel volumetric modulated arc therapy technique",
+      "summary": "Researchers evaluated a new volumetric modulated arc therapy (VMAT) technique integrating dynamic collimator rotation. The study confirms clinical feasibility and strong dosimetric performance, though future research is recommended for high-definition multileaf collimator applications.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207691/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43207691",
+      "content_type": "paper"
+    },
+    {
+      "title": "Artificial Intelligence in Cancer and Infectious Diseases Therapeutics",
+      "summary": "This review explores the current state-of-the-art applications of AI in oncology, specifically focusing on its integration into tumor detection, histopathology, and radiotherapy. It addresses the challenges and future perspectives for implementing these data-driven tools in clinical settings.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208129/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43208129",
+      "content_type": "paper"
+    },
+    {
+      "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review",
+      "summary": "This review summarizes the current status of hyperthermia therapy as an adjunct to radiotherapy and chemotherapy for breast cancer. It identifies technological developments and quality assurance requirements for expanding clinical use in the intact breast.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206352/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43206352",
+      "content_type": "paper"
+    },
+    {
+      "title": "What Is the Status of AI-Assisted Tools in Canadian Oncology Workflows?",
+      "summary": "This viewpoint examines the integration of AI tools across the cancer care continuum in Canada. The analysis highlights operational developments and challenges in adopting AI for clinical workflows, providing insights relevant to broader medical physics and oncology practices.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204874/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43204874",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
