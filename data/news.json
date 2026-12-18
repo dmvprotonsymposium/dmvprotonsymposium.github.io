@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:14:33.932545+00:00",
+  "updated_at": "2026-12-18T05:35:57.540285+00:00",
   "articles": [
     {
       "title": "Beyond volume: how mass dosimetry accounts for the combined effects of density and dose inhomogeneities",
@@ -19,6 +19,26 @@
       "published_date": "2026-12-17",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43201045/",
       "id": "pubmed.ncbi.nlm.nih.gov/43201045",
+      "content_type": "paper"
+    },
+    {
+      "title": "Multi-parameter optimization of (225)Ac production via proton irradiation of (226)Ra targets",
+      "summary": "This research outlines a four-parameter optimization framework for the production of Actinium-225 using proton irradiation. The study aims to address supply constraints and improve the efficiency of radionuclide production for targeted alpha therapy.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205248/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43205248",
+      "content_type": "paper"
+    },
+    {
+      "title": "Implementation of a virtual quality assurance system using RayStation for online MR-Linac adaptive radiotherapy",
+      "summary": "Researchers implemented a virtual QA system within the RayStation environment to perform independent dose verification. The study demonstrates that the system integrates effectively into clinical adaptive radiotherapy workflows without significantly impacting treatment delivery times.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205315/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43205315",
       "content_type": "paper"
     },
     {
@@ -102,28 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Multimodal artificial intelligence integrating peritumoral MRI and clinical data stratifies meningioma recurrence risk after radiotherapy",
-      "summary": "This study developed and validated a multimodal AI model using peritumoral MRI and clinical data to predict meningioma recurrence risk in patients following radiotherapy. The research aims to improve preoperative risk stratification in clinical settings.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199472/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43199472",
-      "content_type": "paper"
-    },
-    {
-      "title": "Status and practice of proton therapy of pregnant patients in Europe",
-      "summary": "This study examines the current practices for using pencil beam scanning proton therapy in pregnant patients. Findings suggest that modern image-guided delivery can achieve acceptably low intrauterine doses for maternal target volumes localized between the head and mediastinum, though patient-specific dosimetric validation remains essential.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192217/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43192217",
-      "content_type": "paper"
-    },
-    {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
-      "summary": "ASTRO has formally requested that the Centers for Medicare & Medicaid Services (CMS) address payment disparities impacting freestanding radiation therapy centers. The society emphasizes that current reimbursement structures may threaten patient access to specialized radiation oncology services.",
+      "summary": "The American Society for Radiation Oncology (ASTRO) has formally requested that CMS address payment disparities affecting freestanding radiation therapy centers. The organization seeks adjustments to ensure sustainable reimbursement models for high-quality cancer care.",
       "category": "Radiation Oncology",
       "source": "ASTRO News",
       "published_date": "2026-12-15",
@@ -133,7 +133,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy (NAPT) reviews its 2026 advocacy efforts, focusing on major health policy developments including the CMS proposal for national Medicare payment rates in freestanding centers. The report highlights the organization's work on prior authorization reform and the impact of the CY 2027 Medicare final rules on proton therapy providers.",
+      "summary": "This annual report highlights NAPT's advocacy efforts throughout 2026, focusing on CMS policy changes regarding Medicare payment rates for freestanding proton therapy centers. It details the upcoming CY 2027 fee schedule and the impact of 340B program adjustments on hospital outpatient payment.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -152,10 +152,20 @@
       "content_type": "news"
     },
     {
-      "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant addition to regional cancer treatment capabilities. The center is now positioned to offer advanced proton beam therapy to patients in the area.",
+      "title": "Marlborough Cancer Center Prepares For Proton Therapy Service",
+      "summary": "The Marlborough Cancer Center is currently preparing for the integration of proton therapy services. This facility update marks a significant expansion of regional access to advanced radiotherapy technology.",
       "category": "Proton Therapy",
-      "source": "NJ.com",
+      "source": "Proton Center Developments",
+      "published_date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajgzRkFsdU4ybjZMbzJ6N0M3d0dHQzBtbDFVOXctbTN1RlF3elcyck5mUWJ0YUx6UUdHMHg4alNV?oc=5",
+      "id": "news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajg",
+      "content_type": "news"
+    },
+    {
+      "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
+      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system. The state-of-the-art facility is expected to enhance the delivery of precise radiation treatment for complex oncology cases in the region.",
+      "category": "Proton Therapy",
+      "source": "Proton Center Developments",
       "published_date": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU2TXJjY0hfeG1KbHZlVkljOTlXUUtidjJmT2tWdzhiSHVUYTNBS3BTemxVbFhWQjhNdmstdXFRWQ?oc=5",
       "id": "news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU",
@@ -169,16 +179,6 @@
       "published_date": "2026-11-13",
       "url": "https://proton-therapy.org/cy-2027-medicare-final-rules-and-impact-on-proton-therapy/?utm_source=rss&utm_medium=rss&utm_campaign=cy-2027-medicare-final-rules-and-impact-on-proton-therapy",
       "id": "proton-therapy.org/cy-2027-medicare-final-rules-and-impact-on-proton-therapy/?utm_source=rss&utm_medium=rss&utm_campaign=cy-2027-medicare-final-rules-and-impact-on-proton-therapy",
-      "content_type": "news"
-    },
-    {
-      "title": "BayCare Proton Center Treats First Patient on Mevion S250 FIT™ with Leo Cancer Care's Marie® Solution",
-      "summary": "The BayCare Proton Center has initiated clinical operations using the Mevion S250 FIT proton therapy system integrated with Leo Cancer Care's Marie solution. This installation marks a milestone in utilizing new upright patient positioning and delivery technology for proton therapy treatments.",
-      "category": "Proton Therapy",
-      "source": "Proton Center Developments",
-      "published_date": "2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZrN245WENRZWNrd2hpcVVsS0ZBMFNpNlVnX1lIR1V4RDBTZm85bUxhWFFvNXY1aw?oc=5",
-      "id": "news.google.com/rss/articles/CBMimwFBVV95cUxNZGxSSUFpQzI0Tnp1THdiY0ViLVZGU2RnclZMbkRiOGJWTFgzaVRkdDFMSFVKRWppX2JOYm5weFF1ZGxETHh6MTV5ZVVqRTBNOXlwaDh6cTBhRXU0cW4td3ZyVlhfN3ROa09rRkZ",
       "content_type": "news"
     }
   ]
