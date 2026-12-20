@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-20T05:16:25.383245+00:00",
+  "updated_at": "2026-12-20T12:36:00.697373+00:00",
   "articles": [
+    {
+      "title": "International Survey of Imaging Practices in Particle Therapy Centres",
+      "summary": "This international survey highlights common foundations and substantial heterogeneity in the implementation of advanced imaging-related workflows in particle therapy. The results underscore the necessity for community-driven harmonization and further multi-center studies to establish evidence-based imaging and motion-management protocols.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214597/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214597",
+      "content_type": "paper"
+    },
+    {
+      "title": "Static-arc proton therapy pre-clinical assessment and initial clinical experience in head and neck treatment",
+      "summary": "Pre-clinical assessment indicates that static-arc proton therapy is a feasible technique that improves organ-at-risk sparing compared to multi-field optimization for bilateral head and neck cancer. Clinical findings showed comparable target coverage and robustness, with no significant difference in delivery time.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214409/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214409",
+      "content_type": "paper"
+    },
+    {
+      "title": "Adapting linear accelerator quality assurance to upright fixed-beam radiotherapy: A proposed framework for commissioning and routine testing",
+      "summary": "This document proposes a quality assurance framework tailored for physicists evaluating or implementing upright photon radiotherapy systems. It supports consistent application of existing safety standards while noting that further clinical experience is required to refine these commissioning protocols.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215572/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43215572",
+      "content_type": "paper"
+    },
+    {
+      "title": "Characterization and ex vivo application of flexible 2D scintillating coatings in ultra-high dose rate electron beams for FLASH radiotherapy",
+      "summary": "Researchers demonstrate the use of a camera-scintillation sheet combination for real-time 2D dosimetry in ultra-high dose rate (UHDR) electron beams. This work provides a potential pathway for spatial dose distribution monitoring during pre-clinical FLASH radiotherapy experiments.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216354/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43216354",
+      "content_type": "paper"
+    },
+    {
+      "title": "Putting ChatGPT to the Test: Accuracy and Error Patterns in Clinical and Physics-Based Radiation Oncology Questions",
+      "summary": "This study evaluated the performance of large language models across clinical and medical physics radiation oncology examination banks. The analysis highlights current accuracy levels and specific error patterns that may affect the utility of such models as revision tools in specialized oncology training.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214755/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214755",
+      "content_type": "paper"
+    },
     {
       "title": "Accelerator-based BNCT as a drug-device regimen: system engineering, clinical evidence, and regulatory considerations",
       "summary": "This article explores the transition of Boron Neutron Capture Therapy from nuclear reactors to hospital-based accelerator systems. It highlights the engineering requirements, clinical evidence, and regulatory pathways necessary for broader adoption of this tumor-selective radiotherapy modality.",
@@ -82,56 +132,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Implementation of a virtual quality assurance system using RayStation for online MR-Linac adaptive radiotherapy",
-      "summary": "This study reports on the successful implementation of a virtual quality assurance system for independent dose verification during MR-guided adaptive radiotherapy. The workflow integration demonstrated high dose accuracy without significantly increasing clinical treatment times.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205315/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43205315",
-      "content_type": "paper"
-    },
-    {
-      "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review of clinical experience, technology development, quality assurance, and future directions",
-      "summary": "This scoping review explores the current state of hyperthermia therapy in the treatment of intact breast cancer. It summarizes clinical experience, technical advancements, and essential quality assurance requirements for this adjuvant treatment modality.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43206352/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43206352",
-      "content_type": "paper"
-    },
-    {
-      "title": "What Is the Status of AI-Assisted Tools in Canadian Oncology Workflows?",
-      "summary": "This viewpoint examines the integration of AI tools across the cancer care continuum in Canada. The analysis highlights operational developments and challenges in adopting AI for clinical workflows, providing insights relevant to broader medical physics and oncology practices.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204874/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43204874",
-      "content_type": "paper"
-    },
-    {
-      "title": "Targeting Tumour-Derived Small Extracellular Vesicles by Organic 2D Nanomaterials to Boost Post-Radiotherapy Antitumour Immunity",
-      "summary": "This research investigates the use of 2D nanomaterials to counteract the immunosuppressive effects of tumor-derived extracellular vesicles following radiotherapy. The study aims to improve clinical outcomes by modulating the tumor microenvironment to enhance anti-tumor immunity.",
-      "category": "Research",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43206338/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43206338",
-      "content_type": "paper"
-    },
-    {
-      "title": "Posterior Thigh Flap Reconstruction of a Large Pelvic Fistula after Proton Beam Therapy for Recurrent Colorectal Cancer: A Case Report",
-      "summary": "This case report details the successful management of a large presacral fistula in a patient following proton beam therapy for recurrent colorectal cancer. The outcome highlights the complex nature of post-radiation pelvic complications and the utility of surgical reconstruction.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43195288/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43195288",
-      "content_type": "paper"
-    },
-    {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
       "summary": "The American Society for Radiation Oncology (ASTRO) has formally requested that CMS address payment disparities affecting freestanding radiation therapy centers. The organization seeks adjustments to ensure sustainable reimbursement models for high-quality cancer care.",
       "category": "Radiation Oncology",
@@ -143,7 +143,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy provides a comprehensive overview of its 2026 health policy initiatives, including the significant impact of CMS final rules on Medicare payment rates for freestanding and hospital-based proton therapy centers. The report highlights the organization's work on prior authorization reform and the strengthening of clinical evidence for proton therapy access.",
+      "summary": "The National Association for Proton Therapy (NAPT) released a report outlining key 2026 policy developments, including CMS updates to Medicare reimbursement rates for proton therapy in both hospital-based and freestanding centers. The report highlights the impact of CY 2027 final rules on patient access and provider payment structures effective January 1, 2027.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -163,8 +163,8 @@
     },
     {
       "title": "Marlborough Cancer Center Prepares For Proton Therapy Service",
-      "summary": "The Marlborough Cancer Center is finalizing preparations to launch a new proton therapy service. This expansion reflects the growing regional availability of particle therapy for cancer patients.",
-      "category": "Regional",
+      "summary": "Marlborough Cancer Center is making final preparations for the introduction of new proton therapy services. The facility aims to expand local access to advanced particle beam treatment options for regional cancer patients.",
+      "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajgzRkFsdU4ybjZMbzJ6N0M3d0dHQzBtbDFVOXctbTN1RlF3elcyck5mUWJ0YUx6UUdHMHg4alNV?oc=5",
@@ -173,7 +173,7 @@
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled a new proton therapy system representing a significant technology investment for the facility. This addition enhances the center's capacity to provide advanced radiation oncology services.",
+      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant technology upgrade for the facility. This installation represents a major investment in advanced radiotherapy capabilities to support cancer treatment in the region.",
       "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-12-04",
