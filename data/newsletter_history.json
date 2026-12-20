@@ -340,6 +340,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43206338/",
       "id": "pubmed.ncbi.nlm.nih.gov/43206338",
       "content_type": "paper"
+    },
+    {
+      "title": "International Survey of Imaging Practices in Particle Therapy Centres",
+      "summary": "This international survey highlights common foundations and substantial heterogeneity in the implementation of advanced imaging-related workflows in particle therapy. The results underscore the necessity for community-driven harmonization and further multi-center studies to establish evidence-based imaging and motion-management protocols.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214597/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214597",
+      "content_type": "paper"
+    },
+    {
+      "title": "Static-arc proton therapy pre-clinical assessment and initial clinical experience in head and neck treatment",
+      "summary": "Pre-clinical assessment indicates that static-arc proton therapy is a feasible technique that improves organ-at-risk sparing compared to multi-field optimization for bilateral head and neck cancer. Clinical findings showed comparable target coverage and robustness, with no significant difference in delivery time.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214409/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214409",
+      "content_type": "paper"
+    },
+    {
+      "title": "Adapting linear accelerator quality assurance to upright fixed-beam radiotherapy: A proposed framework for commissioning and routine testing",
+      "summary": "This document proposes a quality assurance framework tailored for physicists evaluating or implementing upright photon radiotherapy systems. It supports consistent application of existing safety standards while noting that further clinical experience is required to refine these commissioning protocols.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215572/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43215572",
+      "content_type": "paper"
+    },
+    {
+      "title": "Characterization and ex vivo application of flexible 2D scintillating coatings in ultra-high dose rate electron beams for FLASH radiotherapy",
+      "summary": "Researchers demonstrate the use of a camera-scintillation sheet combination for real-time 2D dosimetry in ultra-high dose rate (UHDR) electron beams. This work provides a potential pathway for spatial dose distribution monitoring during pre-clinical FLASH radiotherapy experiments.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216354/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43216354",
+      "content_type": "paper"
+    },
+    {
+      "title": "Putting ChatGPT to the Test: Accuracy and Error Patterns in Clinical and Physics-Based Radiation Oncology Questions",
+      "summary": "This study evaluated the performance of large language models across clinical and medical physics radiation oncology examination banks. The analysis highlights current accuracy levels and specific error patterns that may affect the utility of such models as revision tools in specialized oncology training.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214755/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214755",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
