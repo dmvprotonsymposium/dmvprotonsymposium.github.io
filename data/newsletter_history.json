@@ -390,6 +390,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43214755/",
       "id": "pubmed.ncbi.nlm.nih.gov/43214755",
       "content_type": "paper"
+    },
+    {
+      "title": "Simultaneous dose and intra-pulse monitoring with off-field diamond detectors in ultra-high dose rate electron beams",
+      "summary": "This study evaluates the performance of diamond detectors for monitoring dose and intra-pulse structure in UHDR electron beams. The results indicate that flash-optimized detectors can effectively resolve intra-pulse characteristics, supporting their use as secondary dose monitors in clinical settings.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214428/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43214428",
+      "content_type": "paper"
+    },
+    {
+      "title": "Inter-institutional variability in small-field lung sbrt: A heterogeneous virtual phantom benchmarking study",
+      "summary": "This multicenter study investigates how lung-equivalent heterogeneity affects dose calculation variability in small-field stereotactic body radiation therapy (SBRT). The findings offer insight into inter-institutional consistency and the impact of tissue density on plan robustness.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216851/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43216851",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
