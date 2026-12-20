@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T21:28:31.233486+00:00",
+  "updated_at": "2026-12-20T05:16:25.383245+00:00",
   "articles": [
     {
       "title": "Accelerator-based BNCT as a drug-device regimen: system engineering, clinical evidence, and regulatory considerations",
-      "summary": "This review discusses the transition of Boron Neutron Capture Therapy from nuclear reactors to hospital-based accelerator systems. It covers the technical engineering requirements, clinical evidence, and regulatory landscape necessary for implementing this tumor-selective radiotherapy modality.",
+      "summary": "This article explores the transition of Boron Neutron Capture Therapy from nuclear reactors to hospital-based accelerator systems. It highlights the engineering requirements, clinical evidence, and regulatory pathways necessary for broader adoption of this tumor-selective radiotherapy modality.",
       "category": "Radiation Oncology",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-18",
@@ -13,7 +13,7 @@
     },
     {
       "title": "Clinical implementation and feasibility report of a novel volumetric modulated arc therapy technique integrating static and dynamic collimator rotation",
-      "summary": "This feasibility study evaluates a new volumetric modulated arc therapy technique using integrated collimator rotation. Findings indicate that the method is clinically viable, meeting institutional objectives for treatment planning and quality assurance.",
+      "summary": "Researchers evaluated a new volumetric modulated arc therapy (VMAT) technique that combines static and dynamic collimator rotation. The findings confirm clinical feasibility and verify high plan quality assurance pass rates for this approach.",
       "category": "Radiation Oncology",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-18",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives",
-      "summary": "This paper reviews the current state of AI applications in oncology and infectious disease management. It highlights recent advancements in radiotherapy planning, tumor detection, and outcome prediction, while outlining the challenges to broader clinical integration.",
+      "summary": "This review summarizes current AI advancements in oncology, specifically focusing on tumor detection, histopathology, and radiation therapy. It outlines the transformative potential of AI-driven data analysis in treatment selection and outcome prediction.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-18",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Experimental benchmarking and validation of a FLUKA-based whole-body counter model",
-      "summary": "This study details the development and validation of a high-fidelity computational model for in vivo radiation monitoring using the FLUKA Monte Carlo code. The research provides a method for evaluating nonuniform contamination in different body types, enhancing safety protocols in medical physics.",
+      "summary": "This study details the development and validation of a high-fidelity computational model using the FLUKA Monte Carlo code to perform in vivo radiation monitoring. The model serves as a robust alternative to physical phantoms for evaluating radiation contamination across diverse body types.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-18",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Multi-parameter optimization of (225)Ac production via proton irradiation of (226)Ra targets",
-      "summary": "This study proposes a four-parameter optimization framework to improve the large-scale production of Actinium-225 using proton irradiation. The research addresses supply shortages for targeted alpha therapy by optimizing production planning and minimizing isotopic impurities.",
+      "summary": "This study addresses supply shortages of Actinium-225, a critical radionuclide for targeted alpha therapy, by proposing an optimization framework for production via proton irradiation. The research provides a strategy to manage costs and isotopic purity challenges in clinical supply chains.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-17",
@@ -83,7 +83,7 @@
     },
     {
       "title": "Implementation of a virtual quality assurance system using RayStation for online MR-Linac adaptive radiotherapy",
-      "summary": "Researchers implemented a virtual quality assurance system for independent dose verification during online MR-guided adaptive radiotherapy. The system demonstrates effective dose accuracy verification with minimal impact on clinical workflows.",
+      "summary": "This study reports on the successful implementation of a virtual quality assurance system for independent dose verification during MR-guided adaptive radiotherapy. The workflow integration demonstrated high dose accuracy without significantly increasing clinical treatment times.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-17",
@@ -143,7 +143,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy provides a year-end review of its advocacy efforts, specifically focusing on the impact of new Medicare payment rules for freestanding and hospital-based centers. The report highlights the 2027 CMS final rule changes that will influence financial operations for proton therapy providers.",
+      "summary": "The National Association for Proton Therapy provides a comprehensive overview of its 2026 health policy initiatives, including the significant impact of CMS final rules on Medicare payment rates for freestanding and hospital-based proton therapy centers. The report highlights the organization's work on prior authorization reform and the strengthening of clinical evidence for proton therapy access.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -163,9 +163,9 @@
     },
     {
       "title": "Marlborough Cancer Center Prepares For Proton Therapy Service",
-      "summary": "The Marlborough Cancer Center is finalizing preparations to integrate proton therapy services into its oncology offerings. This expansion aims to enhance access to particle therapy for the local patient population.",
-      "category": "Proton Therapy",
-      "source": "Patch",
+      "summary": "The Marlborough Cancer Center is finalizing preparations to launch a new proton therapy service. This expansion reflects the growing regional availability of particle therapy for cancer patients.",
+      "category": "Regional",
+      "source": "Proton Center Developments",
       "published_date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajgzRkFsdU4ybjZMbzJ6N0M3d0dHQzBtbDFVOXctbTN1RlF3elcyck5mUWJ0YUx6UUdHMHg4alNV?oc=5",
       "id": "news.google.com/rss/articles/CBMiowFBVV95cUxObGZEZzlUUk9pMm9fdkdhSU1UaWFCb2ZHVEJOazAwU0RwRDJpdTdtOUhGeWs0cUVwdXRRNUNxeXVESlB3dTQ0REJkeVM4T3hCd1dCLTNla25JSTlyeEpEX3V0dV9HSzZTaWhmajg",
@@ -173,9 +173,9 @@
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled its new proton therapy facility, representing a significant investment in advanced radiation technology. The center is now positioned to provide high-precision proton beam treatments to patients in the region.",
+      "summary": "Morristown Medical Center has officially unveiled a new proton therapy system representing a significant technology investment for the facility. This addition enhances the center's capacity to provide advanced radiation oncology services.",
       "category": "Proton Therapy",
-      "source": "NJ.com",
+      "source": "Proton Center Developments",
       "published_date": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU2TXJjY0hfeG1KbHZlVkljOTlXUUtidjJmT2tWdzhiSHVUYTNBS3BTemxVbFhWQjhNdmstdXFRWQ?oc=5",
       "id": "news.google.com/rss/articles/CBMipAFBVV95cUxPRWVyTFJuMHZqejNOVGktRDFlV25GQnJkREt4c0d0UE45UDNvcWFKUURWS3QwQU11X2VCTm91V04yRTJtUlRqYXp3LTYtNzNaTjcydm9tNDNheXpUbmlEVGlTLUo3SVhBZVMzdWU",
