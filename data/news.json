@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-20T21:45:34.830723+00:00",
+  "updated_at": "2026-12-21T05:53:12.776704+00:00",
   "articles": [
+    {
+      "title": "Alignment of causal aims, methods and claims in normal tissue complication probability modelling studies",
+      "summary": "This study examines the causal claims made in normal tissue complication probability (NTCP) modeling studies. Researchers found that many studies make causal claims despite methods that do not explicitly focus on causal estimation, highlighting the need for increased transparency and causal thinking in radiation oncology predictive modeling.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217125/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43217125",
+      "content_type": "paper"
+    },
     {
       "title": "International Survey of Imaging Practices in Particle Therapy Centres",
       "summary": "This international survey highlights common foundations and substantial heterogeneity in the implementation of advanced imaging-related workflows in particle therapy. The results underscore the necessity for community-driven harmonization and further multi-center studies to establish evidence-based imaging and motion-management protocols.",
@@ -72,6 +82,16 @@
       "content_type": "paper"
     },
     {
+      "title": "GTV expert response: a plan-based approach to induction therapy in bulky unresectable EGFR-mutated stage III NSCLC",
+      "summary": "This article discusses the rationale for induction therapy in bulky unresectable EGFR-mutated non-small cell lung cancer based on the assessment of definitive chemoradiotherapy plans. It explores whether induction therapy, potentially followed by targeted treatment, offers clinical advantages when tumor bulk compromises standard radiotherapy planning.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216817/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43216817",
+      "content_type": "paper"
+    },
+    {
       "title": "Accelerator-based BNCT as a drug-device regimen: system engineering, clinical evidence, and regulatory considerations",
       "summary": "This article explores the transition of Boron Neutron Capture Therapy from nuclear reactors to hospital-based accelerator systems. It highlights the engineering requirements, clinical evidence, and regulatory pathways necessary for broader adoption of this tumor-selective radiotherapy modality.",
       "category": "Radiation Oncology",
@@ -102,34 +122,14 @@
       "content_type": "paper"
     },
     {
-      "title": "Experimental benchmarking and validation of a FLUKA-based whole-body counter model",
-      "summary": "This study details the development and validation of a high-fidelity computational model using the FLUKA Monte Carlo code to perform in vivo radiation monitoring. The model serves as a robust alternative to physical phantoms for evaluating radiation contamination across diverse body types.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210710/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43210710",
-      "content_type": "paper"
-    },
-    {
       "title": "Egypt's 57357 Opens Proton Therapy Center with EGP 10 Million in Support",
-      "summary": "The 57357 Children's Cancer Hospital in Egypt has officially opened a new proton therapy center to expand advanced radiation capabilities in the region. The project received significant financial backing to support the implementation of this specialized treatment facility.",
+      "summary": "Children's Cancer Hospital Egypt 57357 has inaugurated a new proton therapy center to expand advanced pediatric radiotherapy capabilities in the region. The project received significant financial backing to support the deployment of this technology.",
       "category": "Proton Therapy",
-      "source": "Sada Elbalad English",
+      "source": "Proton Center Developments",
       "published_date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
       "id": "news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
       "content_type": "news"
-    },
-    {
-      "title": "Beyond volume: how mass dosimetry accounts for the combined effects of density and dose inhomogeneities",
-      "summary": "This paper evaluates the importance of mass-based dosimetry in radiotherapy treatment planning involving heterogeneous tissues. The authors recommend comparing mass-based outcomes with traditional DVH evaluations when discrepancies in physical and biological radiation effects are suspected.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43201157/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43201157",
-      "content_type": "paper"
     },
     {
       "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
@@ -143,7 +143,7 @@
     },
     {
       "title": "NAPT Advocacy Report: 2026",
-      "summary": "The National Association for Proton Therapy provides a comprehensive overview of 2026 policy developments, focusing on the CMS final rules for 2027 that establish national Medicare payment rates for freestanding proton therapy centers. The report highlights the impact of these changes on both hospital-based and independent providers while summarizing the year's broader advocacy efforts regarding prior authorization and evidence-based access.",
+      "summary": "The National Association for Proton Therapy (NAPT) released its 2026 summary, highlighting critical policy developments including the CMS final rules for the Medicare Physician Fee Schedule and Hospital Outpatient Prospective Payment System. These changes, effective January 1, 2027, impact reimbursement for freestanding and hospital-based proton therapy providers.",
       "category": "Proton Therapy",
       "source": "NAPT News",
       "published_date": "2026-12-15",
@@ -173,7 +173,7 @@
     },
     {
       "title": "Morristown Medical Center unveils multi-million-dollar proton therapy system",
-      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system. The facility is now equipped to offer advanced particle therapy, marking a significant upgrade to regional radiation oncology infrastructure.",
+      "summary": "Morristown Medical Center has officially unveiled its new multi-million-dollar proton therapy system, marking a significant advancement in regional radiotherapy access. The system is designed to provide precise treatment for complex tumors while sparing surrounding healthy tissue.",
       "category": "Proton Therapy",
       "source": "Proton Center Developments",
       "published_date": "2026-12-04",
