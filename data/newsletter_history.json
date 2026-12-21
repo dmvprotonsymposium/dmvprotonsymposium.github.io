@@ -410,6 +410,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43216851/",
       "id": "pubmed.ncbi.nlm.nih.gov/43216851",
       "content_type": "paper"
+    },
+    {
+      "title": "Alignment of causal aims, methods and claims in normal tissue complication probability modelling studies",
+      "summary": "This study examines the causal claims made in normal tissue complication probability (NTCP) modeling studies. Researchers found that many studies make causal claims despite methods that do not explicitly focus on causal estimation, highlighting the need for increased transparency and causal thinking in radiation oncology predictive modeling.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217125/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43217125",
+      "content_type": "paper"
+    },
+    {
+      "title": "GTV expert response: a plan-based approach to induction therapy in bulky unresectable EGFR-mutated stage III NSCLC",
+      "summary": "This article discusses the rationale for induction therapy in bulky unresectable EGFR-mutated non-small cell lung cancer based on the assessment of definitive chemoradiotherapy plans. It explores whether induction therapy, potentially followed by targeted treatment, offers clinical advantages when tumor bulk compromises standard radiotherapy planning.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216817/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43216817",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
