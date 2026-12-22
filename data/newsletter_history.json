@@ -30,6 +30,76 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218801/",
       "id": "pubmed.ncbi.nlm.nih.gov/43218801",
       "content_type": "paper"
+    },
+    {
+      "title": "Verification of patient treatment delivery in whole-brain proton irradiation using film-based exit-port in-vivo measurements",
+      "summary": "This study demonstrates that film-based proton exit-port dosimetry allows for direct in-vivo verification of treatment delivery. This method enables the assessment of setup and range deviations without the need for additional imaging dose.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225585/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43225585",
+      "content_type": "paper"
+    },
+    {
+      "title": "Automated beam-angle optimisation in intensity-modulated proton therapy comparing patient-specific deep learning predictions versus population-based class-solution",
+      "summary": "Researchers compared automated planning strategies for beam-angle optimization, finding that deep-learning-based and class-solution methods both outperformed clinical standard approaches in plan quality. The study suggests effective strategies for streamlining intensity-modulated proton therapy planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225104/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43225104",
+      "content_type": "paper"
+    },
+    {
+      "title": "Feasibility study of a multi-cylindrical ionization chamber array for stereotactic radiotherapy quality assurance",
+      "summary": "This study evaluated a new three-dimensional multi-ring detector array designed for stereotactic radiosurgery and stereotactic body radiation therapy quality assurance. Dosimetric results demonstrated stable repeatability, dose-rate independence, and linearity suitable for precise clinical QA.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225561/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43225561",
+      "content_type": "paper"
+    },
+    {
+      "title": "Dosimetric comparison of proton and photon elective nodal radiotherapy and dose-toxicity relationships in oligorecurrent prostate cancer",
+      "summary": "A post-hoc analysis of the RHAPSODY trial indicates that proton beam therapy significantly reduces organ-at-risk exposure during elective nodal radiotherapy compared to photon therapy. The study explores the associations between specific dose metrics and acute gastrointestinal toxicity outcomes.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223477/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43223477",
+      "content_type": "paper"
+    },
+    {
+      "title": "Implementing CT-Guided Online Adaptive Radiation Therapy (CT-ART) - ASTRO Poster Library",
+      "summary": "This report examines the clinical implementation of CT-guided online adaptive radiation therapy, highlighting advancements in real-time treatment plan adjustment. It provides insights into operational workflows for centers integrating adaptive technology.",
+      "category": "AI & Imaging",
+      "source": "ASTRO News",
+      "published_date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONDlQcHNVaE5aWng3aU5JZWtUbzlkdTdkTUF0Ty1IdnpYSlBrTHphRlRFRUhTVUVKb2RrU2YyZE1MYlNQWlJ3OFVJYmtmS001LTlENlNTN244bWhiclpzSEllMEV1NXZSd2pRQmtuODZ1U3ZieG9nTFNDclhXSmVQUXRHQ0JSY0k3d0dOME0tODVBY1Z2Ylhjc2pwMTYtSEpTSGg2NGtKZ2ZBX21jblpCWk5jaDAxV2d5R3ZrWkNZN2x6eTR3MDRUdzIyOTNxV1QtOXc?oc=5",
+      "id": "news.google.com/rss/articles/CBMi0gFBVV95cUxONDlQcHNVaE5aWng3aU5JZWtUbzlkdTdkTUF0Ty1IdnpYSlBrTHphRlRFRUhTVUVKb2RrU2YyZE1MYlNQWlJ3OFVJYmtmS001LTlENlNTN244bWhiclpzSEllMEV1NXZSd2pRQmt",
+      "content_type": "news"
+    },
+    {
+      "title": "Daily Adaptive vs. Non-Adaptive External Beam Radiation Therapy - ASTRO Poster Library",
+      "summary": "This study compares clinical outcomes and workflow efficiency between daily adaptive and conventional external beam radiation therapy. The findings offer valuable data for centers evaluating the adoption of adaptive radiotherapy systems.",
+      "category": "Radiation Oncology",
+      "source": "ASTRO News",
+      "published_date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX2MzN0VhUHE5ek5UZlNTQkNVYUFZN21OUE8tdnplQl9CRlUtNDYxZm42bEVMQXMta1Q4ano1amRtRkFBU1JpM0o1SllSMkVsdnpkVDVCSDRXR3M4ZGdZbHQ4aTM0SEFXUUNmeHhYVFNLYmQxcjRDd2Zucm5NMjl2Y3ZuVjZmUkdqR0JQdXJueXN5VVRjSUc0M1VCNjBEZ0lyVE0xMEdrWEhKLThCeU9ZXzkzalpFNFJtdFhaVzV3TVpna0ZuMnRmNGhlOVlMUWx1?oc=5",
+      "id": "news.google.com/rss/articles/CBMi0AFBVV95cUxOX2MzN0VhUHE5ek5UZlNTQkNVYUFZN21OUE8tdnplQl9CRlUtNDYxZm42bEVMQXMta1Q4ano1amRtRkFBU1JpM0o1SllSMkVsdnpkVDVCSDRXR3M4ZGdZbHQ4aTM0SEFXUUNmeHh",
+      "content_type": "news"
+    },
+    {
+      "title": "Time‑ and Response‑Guided Adapt‑on‑Demand Radiation Therapy - ASTRO Poster Library",
+      "summary": "This presentation explores an 'adapt-on-demand' methodology for radiation therapy, focusing on response-guided protocols. The research demonstrates how dynamic adjustment of treatment plans can improve precision in targeted delivery.",
+      "category": "Radiation Oncology",
+      "source": "ASTRO News",
+      "published_date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9FNXJQUkwyUkUwWFJLaE5LMVYzT1RwQXFMaGJXejBOcGF5OVlKQ1NhZlJGUW5NTXR0dFA2Mm5weDltVENDdGhtMUdSdFdmSDBrT3dGdm5lZ3FBc2tYeU9CZmplU0hOTGNwYXFzZ1NHdnB0TmdVWnloYXA5WUMzN0pIZ0tJeU1v?oc=5",
+      "id": "news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9",
+      "content_type": "news"
     }
   ],
   "sent_article_urls": [
