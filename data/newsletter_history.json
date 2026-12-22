@@ -100,6 +100,56 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9FNXJQUkwyUkUwWFJLaE5LMVYzT1RwQXFMaGJXejBOcGF5OVlKQ1NhZlJGUW5NTXR0dFA2Mm5weDltVENDdGhtMUdSdFdmSDBrT3dGdm5lZ3FBc2tYeU9CZmplU0hOTGNwYXFzZ1NHdnB0TmdVWnloYXA5WUMzN0pIZ0tJeU1v?oc=5",
       "id": "news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9",
       "content_type": "news"
+    },
+    {
+      "title": "Dosimetric characterization of Valencia surface applicators using HDR brachytherapy Flexisource 192Ir: Experimental and Monte Carlo validation",
+      "summary": "This study validates that existing Valencia commissioning parameters remain valid when transitioning from mHDR-v2 to Flexisource, providing essential data for medical physicists in brachytherapy quality assurance.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224860/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43224860",
+      "content_type": "paper"
+    },
+    {
+      "title": "26 Advances That Shaped Cancer Research in 2026",
+      "summary": "This overview summarizes major scientific progress in cancer research, prevention, and treatment throughout 2026. It highlights key developments that continue to influence clinical practice and research directions for the radiation oncology field.",
+      "category": "Research",
+      "source": "NCI Cancer Currents",
+      "published_date": "2026-12-22",
+      "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2026/26-advances-shaped-cancer-research-2026",
+      "id": "www.cancer.gov/news-events/cancer-currents-blog/2026/26-advances-shaped-cancer-research-2026",
+      "content_type": "news"
+    },
+    {
+      "title": "How ignoring causality in prediction models may lead to misguided treatment decisions",
+      "summary": "This correspondence emphasizes the limitations of current normal tissue complication probability models in guiding treatment decisions and advocates for approaches that better account for causal relationships in dose-risk modeling.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219629/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43219629",
+      "content_type": "paper"
+    },
+    {
+      "title": "Large versus small oral cavity delineation with lip dose constraints for improved oral protection in volumetric modulated arc therapy for nasopharyngeal carcinoma",
+      "summary": "This research demonstrates that refined delineation methods can significantly reduce dose to the oral cavity and associated structures in VMAT planning for nasopharyngeal carcinoma without compromising target coverage.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224346/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43224346",
+      "content_type": "paper"
+    },
+    {
+      "title": "A deep learning network for rapid and accurate VMAT dose prediction with gantry motion modeling",
+      "summary": "Researchers have developed a sub-arc-based deep learning model capable of high-accuracy VMAT dose prediction, offering potential for accelerated treatment planning and adaptive radiotherapy workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219212/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43219212",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
