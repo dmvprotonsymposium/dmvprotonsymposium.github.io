@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:19:50.187351+00:00",
+  "updated_at": "2026-12-22T23:17:11.999981+00:00",
   "articles": [
     {
       "title": "Verification of patient treatment delivery in whole-brain proton irradiation using film-based exit-port in-vivo measurements",
@@ -32,6 +32,16 @@
       "content_type": "paper"
     },
     {
+      "title": "Dosimetric characterization of Valencia surface applicators using HDR brachytherapy Flexisource 192Ir: Experimental and Monte Carlo validation",
+      "summary": "This study validates that existing Valencia commissioning parameters remain valid when transitioning from mHDR-v2 to Flexisource, providing essential data for medical physicists in brachytherapy quality assurance.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224860/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43224860",
+      "content_type": "paper"
+    },
+    {
       "title": "NAPT Advocacy Report: 2026",
       "summary": "The National Association for Proton Therapy has released its 2026 advocacy report, outlining key legislative and regulatory priorities for the proton therapy community. The document addresses current challenges in patient access and provides recommendations for strengthening reimbursement frameworks.",
       "category": "Proton Therapy",
@@ -39,6 +49,16 @@
       "published_date": "2026-12-22",
       "url": "https://proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
       "id": "proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
+      "content_type": "news"
+    },
+    {
+      "title": "26 Advances That Shaped Cancer Research in 2026",
+      "summary": "This overview summarizes major scientific progress in cancer research, prevention, and treatment throughout 2026. It highlights key developments that continue to influence clinical practice and research directions for the radiation oncology field.",
+      "category": "Research",
+      "source": "NCI Cancer Currents",
+      "published_date": "2026-12-22",
+      "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2026/26-advances-shaped-cancer-research-2026",
+      "id": "www.cancer.gov/news-events/cancer-currents-blog/2026/26-advances-shaped-cancer-research-2026",
       "content_type": "news"
     },
     {
@@ -69,6 +89,36 @@
       "published_date": "2026-12-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43223477/",
       "id": "pubmed.ncbi.nlm.nih.gov/43223477",
+      "content_type": "paper"
+    },
+    {
+      "title": "How ignoring causality in prediction models may lead to misguided treatment decisions",
+      "summary": "This correspondence emphasizes the limitations of current normal tissue complication probability models in guiding treatment decisions and advocates for approaches that better account for causal relationships in dose-risk modeling.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219629/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43219629",
+      "content_type": "paper"
+    },
+    {
+      "title": "Large versus small oral cavity delineation with lip dose constraints for improved oral protection in volumetric modulated arc therapy for nasopharyngeal carcinoma",
+      "summary": "This research demonstrates that refined delineation methods can significantly reduce dose to the oral cavity and associated structures in VMAT planning for nasopharyngeal carcinoma without compromising target coverage.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224346/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43224346",
+      "content_type": "paper"
+    },
+    {
+      "title": "A deep learning network for rapid and accurate VMAT dose prediction with gantry motion modeling",
+      "summary": "Researchers have developed a sub-arc-based deep learning model capable of high-accuracy VMAT dose prediction, offering potential for accelerated treatment planning and adaptive radiotherapy workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219212/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43219212",
       "content_type": "paper"
     },
     {
@@ -122,46 +172,6 @@
       "content_type": "paper"
     },
     {
-      "title": "International Survey of Imaging Practices in Particle Therapy Centres",
-      "summary": "This international survey highlights common foundations and substantial heterogeneity in the implementation of advanced imaging-related workflows in particle therapy. The results underscore the necessity for community-driven harmonization and further multi-center studies to establish evidence-based imaging and motion-management protocols.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43214597/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43214597",
-      "content_type": "paper"
-    },
-    {
-      "title": "Static-arc proton therapy pre-clinical assessment and initial clinical experience in head and neck treatment",
-      "summary": "The researchers report that static-arc proton therapy is a feasible technique that improves the sparing of organs at risk compared to multi-field optimization for head and neck cancers. Delivery times were comparable to existing standards.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43214409/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43214409",
-      "content_type": "paper"
-    },
-    {
-      "title": "Adapting linear accelerator quality assurance to upright fixed-beam radiotherapy: A proposed framework for commissioning and routine testing",
-      "summary": "This document proposes a quality assurance (QA) framework specifically adapted for emerging upright photon radiotherapy systems. The framework aims to provide physicists with consistent methods for commissioning and testing as clinical experience with these systems grows.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43215572/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43215572",
-      "content_type": "paper"
-    },
-    {
-      "title": "Characterization and ex vivo application of flexible 2D scintillating coatings in ultra-high dose rate electron beams for FLASH radiotherapy",
-      "summary": "This research addresses the challenges of real-time dosimetry in ultra-high dose rate (UHDR) electron beams. The study presents an experimental camera-scintillation sheet system designed to measure the spatial dose distribution for preclinical FLASH radiotherapy applications.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216354/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43216354",
-      "content_type": "paper"
-    },
-    {
       "title": "Egypt's 57357 Opens Proton Therapy Center with EGP 10 Million in Support",
       "summary": "Children's Cancer Hospital Egypt 57357 has inaugurated a new proton therapy center to expand advanced pediatric radiotherapy capabilities in the region. The project received significant financial backing to support the deployment of this technology.",
       "category": "Proton Therapy",
@@ -169,16 +179,6 @@
       "published_date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
       "id": "news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
-      "content_type": "news"
-    },
-    {
-      "title": "ASTRO Presses CMS to Correct Freestanding Radiation Therapy Payments",
-      "summary": "The American Society for Radiation Oncology (ASTRO) has formally requested that CMS address payment disparities affecting freestanding radiation therapy centers. The organization seeks adjustments to ensure sustainable reimbursement models for high-quality cancer care.",
-      "category": "Radiation Oncology",
-      "source": "ASTRO News",
-      "published_date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS3JvZ2MxZjVLRk04akg3Sm9SR2F6ZUUtc3dqUDl2N21ucWFNYnN1SzR2TlN0YVplV2Zva19CTkpPdEI3NDZaeWxrWDcwUjZIWHUzaV9vYUNBTU9iblBrbUk0NXJ5c1gxbW8wNXNoR3BPQm1XNXZtZzR2VkctOTV1VDYyY0hfbkVqSEZtSlE4X2puMGU2NUNWY3JQU25aYnE5Mm8zQ2IxSVJGcjh1Zko2RVNDcXJlT0xnNzNibU5wd29vQVpYb3U2M1FXNU1Tek1TSkNBUjJJSUt3TXp1Yk5jQ2xWRQ?oc=5",
-      "id": "news.google.com/rss/articles/CBMi4wFBVV95cUxOS3JvZ2MxZjVLRk04akg3Sm9SR2F6ZUUtc3dqUDl2N21ucWFNYnN1SzR2TlN0YVplV2Zva19CTkpPdEI3NDZaeWxrWDcwUjZIWHUzaV9vYUNBTU9iblBrbUk0NXJ5c1gxbW8wNXN",
       "content_type": "news"
     }
   ]
