@@ -150,6 +150,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219212/",
       "id": "pubmed.ncbi.nlm.nih.gov/43219212",
       "content_type": "paper"
+    },
+    {
+      "title": "Outcomes Following Proton Therapy for Unresectable Osteosarcoma in Children and Young Adults",
+      "summary": "This study reports on the clinical outcomes and toxicities of proton therapy in pediatric patients with unresectable osteosarcoma. While proton therapy provides dosimetric advantages over photon-based treatments, researchers observed that the therapeutic ratio remains complex regarding disease control and patient toxicity.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228195/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43228195",
+      "content_type": "paper"
+    },
+    {
+      "title": "Comparative evaluation of two surface-guided radiation therapy systems: Phantom-based characterization and clinical validation in breast radiotherapy",
+      "summary": "This study compares the performance of two surface-guided radiation therapy (SGRT) systems using both phantom experiments and clinical validation in breast cancer patients. It provides insights into the positioning accuracy and setup repeatability of modern SGRT technology.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227459/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43227459",
+      "content_type": "paper"
+    },
+    {
+      "title": "Personalized Radioembolization Dosimetry and Radiation Segmentectomy as Curative-Intent HCC Therapies: From DOSISPHERE-01 to Modern RADSEG(TM) Approach",
+      "summary": "This review examines the evolution of yttrium-90 transarterial radioembolization from a palliative procedure to a potential curative-intent treatment for hepatocellular carcinoma. It highlights the critical roles of personalized dosimetry and specialized surgical approaches in improving patient outcomes.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226468/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43226468",
+      "content_type": "paper"
+    },
+    {
+      "title": "Low Dose Radiation by Lutetium-177 Abrogates NK-92 Cell Proliferation without Compromising Cytotoxicity against Prostate Cancer Cells",
+      "summary": "Researchers investigated whether low-dose beta-particle irradiation using Lutetium-177 could effectively suppress the proliferation of NK-92 cells used in immunotherapy. The findings suggest this approach may overcome limitations associated with traditional gamma-irradiation methods for adoptive cell therapies.",
+      "category": "Research",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225309/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43225309",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
