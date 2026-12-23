@@ -190,6 +190,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43225309/",
       "id": "pubmed.ncbi.nlm.nih.gov/43225309",
       "content_type": "paper"
+    },
+    {
+      "title": "Teaching organ-at-risk delineation in the AI era: educational impact and dosimetric relevance of a structured training intervention",
+      "summary": "This study assesses a structured training intervention aimed at improving OAR contouring accuracy among residents, evaluating both the educational impact and the relevance for subsequent radiotherapy planning. The findings highlight the evolving role of AI and standardized training in ensuring contouring quality for radiation therapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229147/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43229147",
+      "content_type": "paper"
+    },
+    {
+      "title": "Dosimetric analysis of CT/MRI-based target delineation differences in radiotherapy for brain metastases close to the skull",
+      "summary": "This research analyzes how CT-only based GTV delineation can lead to inadequate dose coverage in brain metastases near the skull compared to contrast-enhanced MRI. The authors recommend routine image fusion of MRI with planning CT to ensure precise prescription-dose delivery in stereotactic radiotherapy scenarios.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229024/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43229024",
+      "content_type": "paper"
+    },
+    {
+      "title": "Artificial intelligence in pediatric oncology imaging: current applications, challenges, and future perspectives",
+      "summary": "This review article outlines the current landscape and future potential of AI in pediatric oncology imaging, including its role in treatment-response assessment and personalized management. The authors emphasize the need for collaborative data sharing and prospective clinical validation to integrate these tools effectively into practice.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228944/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43228944",
+      "content_type": "paper"
+    },
+    {
+      "title": "Explainable brain tumor classification from computed tomography images using class activation map-guided Kolmogorov-Arnold networks",
+      "summary": "This study introduces an interpretable deep learning framework utilizing Kolmogorov-Arnold Networks to improve the classification of brain tumors from CT imaging. By focusing on explainable AI, this method aims to assist clinicians in differentiating between healthy and pathological tissues in complex anatomical regions.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228183/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43228183",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
