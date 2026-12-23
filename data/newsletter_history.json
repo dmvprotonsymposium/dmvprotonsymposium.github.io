@@ -230,6 +230,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228183/",
       "id": "pubmed.ncbi.nlm.nih.gov/43228183",
       "content_type": "paper"
+    },
+    {
+      "title": "Causes and long-term course of ototoxicity in pediatric medulloblastoma and ependymoma patients",
+      "summary": "This study examines the incidence and long-term trajectory of ototoxicity in pediatric patients treated for medulloblastoma and ependymoma. The authors suggest that radiation oncologists should scrutinize and minimize cochlear irradiation doses when possible to preserve quality of life.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231346/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43231346",
+      "content_type": "paper"
+    },
+    {
+      "title": "Beyond Machines: A Scoping Review of Barriers for Sustainable Radiotherapy Services in Low- and Middle-Income Countries",
+      "summary": "This scoping review highlights that the successful implementation of radiotherapy services globally requires more than equipment procurement. The authors advocate for an integrated approach addressing workforce development, infrastructure, quality assurance, and sustainable financing models.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233408/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43233408",
+      "content_type": "paper"
+    },
+    {
+      "title": "FI-NET: Feature-Infused Hybrid Network for Lung Nodule Segmentation",
+      "summary": "Researchers proposed a feature-infused nnU-Net framework to improve the accuracy of pulmonary nodule segmentation in CT scans. By integrating radiologically meaningful priors with deep learning representations, the method aims to enhance automated workflows for radiotherapy planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232009/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43232009",
+      "content_type": "paper"
+    },
+    {
+      "title": "VAE-Regularized Neural Networks for Robust and Efficient Meningioma Brain Tumor Segmentation",
+      "summary": "This study introduces a variational autoencoder (VAE) branch into 3D U-Net-based architectures to improve segmentation performance for meningiomas in MRI. The approach enhances training efficiency and robustness, which are critical for precision in treatment planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232008/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43232008",
+      "content_type": "paper"
+    },
+    {
+      "title": "Automated Lung Tumor and Organ-at-Risk Segmentation Using Attention-Enhanced UNET",
+      "summary": "The proposed DAM UNET framework utilizes dual attention modules to perform automated segmentation of lung tumors and organs-at-risk. The study demonstrates the model's potential for improving the speed and consistency of radiotherapy contouring workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231936/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43231936",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
