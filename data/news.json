@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-23T14:03:25.929720+00:00",
+  "updated_at": "2026-12-23T23:12:57.552228+00:00",
   "articles": [
+    {
+      "title": "Causes and long-term course of ototoxicity in pediatric medulloblastoma and ependymoma patients",
+      "summary": "This study examines the incidence and long-term trajectory of ototoxicity in pediatric patients treated for medulloblastoma and ependymoma. The authors suggest that radiation oncologists should scrutinize and minimize cochlear irradiation doses when possible to preserve quality of life.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231346/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43231346",
+      "content_type": "paper"
+    },
+    {
+      "title": "Beyond Machines: A Scoping Review of Barriers for Sustainable Radiotherapy Services in Low- and Middle-Income Countries",
+      "summary": "This scoping review highlights that the successful implementation of radiotherapy services globally requires more than equipment procurement. The authors advocate for an integrated approach addressing workforce development, infrastructure, quality assurance, and sustainable financing models.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233408/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43233408",
+      "content_type": "paper"
+    },
+    {
+      "title": "FI-NET: Feature-Infused Hybrid Network for Lung Nodule Segmentation",
+      "summary": "Researchers proposed a feature-infused nnU-Net framework to improve the accuracy of pulmonary nodule segmentation in CT scans. By integrating radiologically meaningful priors with deep learning representations, the method aims to enhance automated workflows for radiotherapy planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232009/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43232009",
+      "content_type": "paper"
+    },
+    {
+      "title": "VAE-Regularized Neural Networks for Robust and Efficient Meningioma Brain Tumor Segmentation",
+      "summary": "This study introduces a variational autoencoder (VAE) branch into 3D U-Net-based architectures to improve segmentation performance for meningiomas in MRI. The approach enhances training efficiency and robustness, which are critical for precision in treatment planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232008/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43232008",
+      "content_type": "paper"
+    },
+    {
+      "title": "Automated Lung Tumor and Organ-at-Risk Segmentation Using Attention-Enhanced UNET",
+      "summary": "The proposed DAM UNET framework utilizes dual attention modules to perform automated segmentation of lung tumors and organs-at-risk. The study demonstrates the model's potential for improving the speed and consistency of radiotherapy contouring workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231936/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43231936",
+      "content_type": "paper"
+    },
     {
       "title": "Verification of patient treatment delivery in whole-brain proton irradiation using film-based exit-port in-vivo measurements",
       "summary": "This study demonstrates that film-based proton exit-port dosimetry allows for direct in-vivo verification of treatment delivery. This method enables the assessment of setup and range deviations without the need for additional imaging dose.",
@@ -72,56 +122,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Low Dose Radiation by Lutetium-177 Abrogates NK-92 Cell Proliferation without Compromising Cytotoxicity against Prostate Cancer Cells",
-      "summary": "Researchers investigated whether low-dose beta-particle irradiation using Lutetium-177 could effectively suppress the proliferation of NK-92 cells used in immunotherapy. The findings suggest this approach may overcome limitations associated with traditional gamma-irradiation methods for adoptive cell therapies.",
-      "category": "Research",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225309/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43225309",
-      "content_type": "paper"
-    },
-    {
-      "title": "Teaching organ-at-risk delineation in the AI era: educational impact and dosimetric relevance of a structured training intervention",
-      "summary": "This study assesses a structured training intervention aimed at improving OAR contouring accuracy among residents, evaluating both the educational impact and the relevance for subsequent radiotherapy planning. The findings highlight the evolving role of AI and standardized training in ensuring contouring quality for radiation therapy.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229147/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43229147",
-      "content_type": "paper"
-    },
-    {
-      "title": "Dosimetric analysis of CT/MRI-based target delineation differences in radiotherapy for brain metastases close to the skull",
-      "summary": "This research analyzes how CT-only based GTV delineation can lead to inadequate dose coverage in brain metastases near the skull compared to contrast-enhanced MRI. The authors recommend routine image fusion of MRI with planning CT to ensure precise prescription-dose delivery in stereotactic radiotherapy scenarios.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229024/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43229024",
-      "content_type": "paper"
-    },
-    {
-      "title": "Artificial intelligence in pediatric oncology imaging: current applications, challenges, and future perspectives",
-      "summary": "This review article outlines the current landscape and future potential of AI in pediatric oncology imaging, including its role in treatment-response assessment and personalized management. The authors emphasize the need for collaborative data sharing and prospective clinical validation to integrate these tools effectively into practice.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228944/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43228944",
-      "content_type": "paper"
-    },
-    {
-      "title": "Explainable brain tumor classification from computed tomography images using class activation map-guided Kolmogorov-Arnold networks",
-      "summary": "This study introduces an interpretable deep learning framework utilizing Kolmogorov-Arnold Networks to improve the classification of brain tumors from CT imaging. By focusing on explainable AI, this method aims to assist clinicians in differentiating between healthy and pathological tissues in complex anatomical regions.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228183/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43228183",
-      "content_type": "paper"
-    },
-    {
       "title": "NAPT Advocacy Report: 2026",
       "summary": "The National Association for Proton Therapy has released its 2026 advocacy report, outlining key legislative and regulatory priorities for the proton therapy community. The document addresses current challenges in patient access and provides recommendations for strengthening reimbursement frameworks.",
       "category": "Proton Therapy",
@@ -143,7 +143,7 @@
     },
     {
       "title": "Implementing CT-Guided Online Adaptive Radiation Therapy (CT-ART) - ASTRO Poster Library",
-      "summary": "This collection of posters from the ASTRO library highlights practical implementations and clinical considerations for CT-guided online adaptive radiation therapy. The research examines workflow integration and technical requirements for delivering adaptive treatments.",
+      "summary": "This collection of posters from the ASTRO library examines the clinical implementation and outcomes of CT-guided online adaptive radiotherapy. These resources provide professional insights into the current integration of adaptive workflows in radiation oncology practice.",
       "category": "Radiation Oncology",
       "source": "ASTRO News",
       "published_date": "2026-12-21",
