@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:24:15.197346+00:00",
+  "updated_at": "2026-12-25T18:49:24.072660+00:00",
   "articles": [
     {
       "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer: a retrospective cohort study",
@@ -60,6 +60,16 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43238063/",
       "id": "pubmed.ncbi.nlm.nih.gov/43238063",
       "content_type": "paper"
+    },
+    {
+      "title": "AAPM Group Looking for Volunteers",
+      "summary": "The AAPM Workgroup on Treatment Planning has announced an opening for a new member. Interested medical physicists are encouraged to learn more about the role and apply.",
+      "category": "Medical Physics",
+      "source": "AAPM News",
+      "published_date": "2026-12-24",
+      "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9718",
+      "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9718",
+      "content_type": "news"
     },
     {
       "title": "Causes and long-term course of ototoxicity in pediatric medulloblastoma and ependymoma patients",
@@ -169,16 +179,6 @@
       "published_date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9FNXJQUkwyUkUwWFJLaE5LMVYzT1RwQXFMaGJXejBOcGF5OVlKQ1NhZlJGUW5NTXR0dFA2Mm5weDltVENDdGhtMUdSdFdmSDBrT3dGdm5lZ3FBc2tYeU9CZmplU0hOTGNwYXFzZ1NHdnB0TmdVWnloYXA5WUMzN0pIZ0tJeU1v?oc=5",
       "id": "news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9",
-      "content_type": "news"
-    },
-    {
-      "title": "Egypt's 57357 Opens Proton Therapy Center with EGP 10 Million in Support",
-      "summary": "Children's Cancer Hospital Egypt 57357 has inaugurated a new proton therapy center to expand advanced pediatric radiotherapy capabilities in the region. The project received significant financial backing to support the deployment of this technology.",
-      "category": "Proton Therapy",
-      "source": "Proton Center Developments",
-      "published_date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
-      "id": "news.google.com/rss/articles/CBMiX0FVX3lxTE1OOXlRXzlpQ05MSEh3SWduc1hFWDlGVERrU3NueldLSUdrNURabXQyZ3d1bnN5c0kyYlVCc244c3phRGpjenV2eUlGSVRSejNXOWdybkVmTWUtaEdiSGxZ?oc=5",
       "content_type": "news"
     }
   ]
