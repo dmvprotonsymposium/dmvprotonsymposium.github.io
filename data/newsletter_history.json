@@ -60,6 +60,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234051/",
       "id": "pubmed.ncbi.nlm.nih.gov/43234051",
       "content_type": "paper"
+    },
+    {
+      "title": "Radiomics in meningioma: a narrative review with a focus on radiation oncology",
+      "summary": "This review explores the application of radiomics in managing meningiomas, particularly for patients undergoing radiotherapy. It highlights how these quantitative imaging features can assist in treatment planning, predicting treatment response, and personalized patient management.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235888/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43235888",
+      "content_type": "paper"
+    },
+    {
+      "title": "Challenges in Stroke Risk Assessment and Comparison of Risk Prediction Tools in a Real-World Cohort of Childhood, Adolescent and Young Adult Cancer Survivors",
+      "summary": "This clinical audit compares cardiovascular risk prediction tools for childhood, adolescent, and young adult cancer survivors, many of whom have histories of cranial radiotherapy. The study highlights the limitations of general cardiovascular calculators in accounting for cancer-specific risk factors.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238063/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43238063",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
