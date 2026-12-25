@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:55:25.846233+00:00",
+  "updated_at": "2026-12-25T06:24:15.197346+00:00",
   "articles": [
     {
       "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer: a retrospective cohort study",
@@ -39,6 +39,26 @@
       "published_date": "2026-12-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43236006/",
       "id": "pubmed.ncbi.nlm.nih.gov/43236006",
+      "content_type": "paper"
+    },
+    {
+      "title": "Radiomics in meningioma: a narrative review with a focus on radiation oncology",
+      "summary": "This review explores the application of radiomics in managing meningiomas, particularly for patients undergoing radiotherapy. It highlights how these quantitative imaging features can assist in treatment planning, predicting treatment response, and personalized patient management.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235888/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43235888",
+      "content_type": "paper"
+    },
+    {
+      "title": "Challenges in Stroke Risk Assessment and Comparison of Risk Prediction Tools in a Real-World Cohort of Childhood, Adolescent and Young Adult Cancer Survivors",
+      "summary": "This clinical audit compares cardiovascular risk prediction tools for childhood, adolescent, and young adult cancer survivors, many of whom have histories of cranial radiotherapy. The study highlights the limitations of general cardiovascular calculators in accounting for cancer-specific risk factors.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238063/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43238063",
       "content_type": "paper"
     },
     {
@@ -93,32 +113,12 @@
     },
     {
       "title": "Region-specific dose-rate differences associated with radiation-induced optic neuropathy after pencil-beam scanning proton therapy",
-      "summary": "This research identifies potential correlations between dose-normalized average dose-rate and the occurrence of radiation-induced optic neuropathy in patients treated with pencil-beam scanning proton therapy. The findings suggest a need for further validation in larger, multi-institutional cohorts to confirm these delivery-derived risk metrics.",
+      "summary": "This research identifies dose-normalized average dose-rate as a potential delivery-derived metric associated with radiation-induced optic neuropathy following pencil-beam scanning proton therapy. The authors emphasize the need for independent validation in larger, multi-institutional cohorts.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234052/",
       "id": "pubmed.ncbi.nlm.nih.gov/43234052",
-      "content_type": "paper"
-    },
-    {
-      "title": "The road not taken: willingness to accept proton therapy and the toxicity reduction demanded by head and neck cancer patients",
-      "summary": "This prospective study analyzes patient preferences regarding proton therapy for head and neck cancer, focusing on the trade-offs between toxicity reduction and logistical burdens like travel. Results indicate that patient acceptance is often influenced by travel distance and daily treatment burden rather than purely by expected toxicity outcomes.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234051/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43234051",
-      "content_type": "paper"
-    },
-    {
-      "title": "Verification of patient treatment delivery in whole-brain proton irradiation using film-based exit-port in-vivo measurements",
-      "summary": "This study demonstrates that film-based proton exit-port dosimetry allows for direct in-vivo verification of treatment delivery. This method enables the assessment of setup and range deviations without the need for additional imaging dose.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225585/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43225585",
       "content_type": "paper"
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "title": "26 Advances That Shaped Cancer Research in 2026",
-      "summary": "This NCI review highlights significant progress made throughout the year in cancer prevention, early detection, and treatment strategies. It provides a valuable overview of evolving scientific questions and new clinical possibilities for oncology professionals.",
+      "summary": "The NCI provides a review of key developments in cancer research throughout 2026, highlighting significant progress in prevention, early detection, and treatment modalities. The report identifies major shifts in scientific understanding that may influence future clinical practice.",
       "category": "Research",
       "source": "NCI Cancer Currents",
       "published_date": "2026-12-22",
