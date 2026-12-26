@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T18:49:24.072660+00:00",
+  "updated_at": "2026-12-26T06:11:22.128138+00:00",
   "articles": [
+    {
+      "title": "From limited lesion counts to longitudinal intracranial control: The technical evolution of stereotactic radiosurgery for multiple brain metastases",
+      "summary": "This review explores the technical evolution of stereotactic radiosurgery for treating multiple brain metastases. It highlights advancements in imaging, frameless immobilization, and treatment planning that enable safer and more efficient multi-target delivery for patients with high lesion counts.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241997/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43241997",
+      "content_type": "paper"
+    },
+    {
+      "title": "MR-guided adaptive replanning in prostate SBRT: A paired dosimetric and radiobiological evaluation",
+      "summary": "This study evaluates the dosimetric benefits of daily adaptive replanning for prostate stereotactic body radiotherapy. Results suggest that daily adaptation can significantly improve target coverage compared to static planning, though further clinical validation is needed regarding potential high-dose trade-offs in rectal tissues.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241994/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43241994",
+      "content_type": "paper"
+    },
     {
       "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer: a retrospective cohort study",
       "summary": "This retrospective study examines the use of hydrogel spacers in patients receiving image-guided proton therapy for localized prostate cancer. The researchers evaluated the impact of these spacers on radiation exposure to the penile bulb and neurovascular bundle, as well as their role in mitigating long-term sexual function decline.",
@@ -63,7 +83,7 @@
     },
     {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM Workgroup on Treatment Planning has announced an opening for a new member. Interested medical physicists are encouraged to learn more about the role and apply.",
+      "summary": "The AAPM Workgroup on Treatment Planning has announced an opening for a new member. This is a relevant opportunity for medical physics professionals looking to contribute to national standards and guidance.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-24",
@@ -112,26 +132,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Automated Lung Tumor and Organ-at-Risk Segmentation Using Attention-Enhanced UNET",
-      "summary": "The proposed DAM UNET framework utilizes dual attention modules to perform automated segmentation of lung tumors and organs-at-risk. The study demonstrates the model's potential for improving the speed and consistency of radiotherapy contouring workflows.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231936/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43231936",
-      "content_type": "paper"
-    },
-    {
-      "title": "Region-specific dose-rate differences associated with radiation-induced optic neuropathy after pencil-beam scanning proton therapy",
-      "summary": "This research identifies dose-normalized average dose-rate as a potential delivery-derived metric associated with radiation-induced optic neuropathy following pencil-beam scanning proton therapy. The authors emphasize the need for independent validation in larger, multi-institutional cohorts.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234052/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43234052",
-      "content_type": "paper"
-    },
-    {
       "title": "NAPT Advocacy Report: 2026",
       "summary": "The National Association for Proton Therapy has released its 2026 advocacy report, outlining key legislative and regulatory priorities for the proton therapy community. The document addresses current challenges in patient access and provides recommendations for strengthening reimbursement frameworks.",
       "category": "Proton Therapy",
@@ -143,7 +143,7 @@
     },
     {
       "title": "26 Advances That Shaped Cancer Research in 2026",
-      "summary": "The NCI provides a review of key developments in cancer research throughout 2026, highlighting significant progress in prevention, early detection, and treatment modalities. The report identifies major shifts in scientific understanding that may influence future clinical practice.",
+      "summary": "This NCI review highlights key developments in 2026 across cancer prevention, early detection, and treatment. It provides a useful perspective on how emerging research is shaping the future of clinical practice in oncology.",
       "category": "Research",
       "source": "NCI Cancer Currents",
       "published_date": "2026-12-22",
