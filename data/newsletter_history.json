@@ -90,6 +90,26 @@
       "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9718",
       "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9718",
       "content_type": "news"
+    },
+    {
+      "title": "From limited lesion counts to longitudinal intracranial control: The technical evolution of stereotactic radiosurgery for multiple brain metastases",
+      "summary": "This review explores the technical evolution of stereotactic radiosurgery for treating multiple brain metastases. It highlights advancements in imaging, frameless immobilization, and treatment planning that enable safer and more efficient multi-target delivery for patients with high lesion counts.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241997/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43241997",
+      "content_type": "paper"
+    },
+    {
+      "title": "MR-guided adaptive replanning in prostate SBRT: A paired dosimetric and radiobiological evaluation",
+      "summary": "This study evaluates the dosimetric benefits of daily adaptive replanning for prostate stereotactic body radiotherapy. Results suggest that daily adaptation can significantly improve target coverage compared to static planning, though further clinical validation is needed regarding potential high-dose trade-offs in rectal tissues.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241994/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43241994",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
