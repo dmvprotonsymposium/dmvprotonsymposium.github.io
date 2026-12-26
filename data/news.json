@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:11:22.128138+00:00",
+  "updated_at": "2026-12-26T13:25:33.054618+00:00",
   "articles": [
     {
       "title": "From limited lesion counts to longitudinal intracranial control: The technical evolution of stereotactic radiosurgery for multiple brain metastases",
@@ -22,8 +22,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer: a retrospective cohort study",
-      "summary": "This retrospective study examines the use of hydrogel spacers in patients receiving image-guided proton therapy for localized prostate cancer. The researchers evaluated the impact of these spacers on radiation exposure to the penile bulb and neurovascular bundle, as well as their role in mitigating long-term sexual function decline.",
+      "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer",
+      "summary": "This retrospective study examines the use of hydrogel spacers during image-guided proton therapy for localized prostate cancer. It specifically evaluates the reduction in radiation exposure to the penile bulb and neurovascular bundle and the potential for preserving sexual function.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-24",
@@ -33,8 +33,8 @@
     },
     {
       "title": "Integrating Cervical Esophageal Radiation Dosimetry and Surgical Risk Factors to Predict Anastomotic Leakage After Trimodal Therapy for Esophageal Squamous Cell Carcinoma",
-      "summary": "This study develops a multidisciplinary nomogram that incorporates radiation dosimetry of the cervical esophagus and surgical risk factors to predict the likelihood of anastomotic leakage following neoadjuvant chemoradiotherapy and esophagectomy. The tool aims to improve clinical decision-making for patients with esophageal squamous cell carcinoma.",
-      "category": "Medical Physics",
+      "summary": "This study presents a multidisciplinary nomogram that combines cervical esophageal radiation dose metrics with surgical factors to predict the risk of anastomotic leakage after neoadjuvant chemoradiotherapy and esophagectomy. The findings aim to assist clinical teams in managing post-operative complications for esophageal squamous cell carcinoma patients.",
+      "category": "Radiation Oncology",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43238016/",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Deep learning model development and workflow integration for automated contouring in cervical high-dose-rate brachytherapy",
-      "summary": "This study evaluates the clinical feasibility of a deep-learning-based automated contouring system for cervical high-dose-rate brachytherapy. The findings demonstrate structure-specific performance in organs-at-risk and target volumes, showing promise for integration into efficient, clinically deployable radiotherapy workflows.",
+      "summary": "Researchers developed a deep learning model to automate the contouring of organs-at-risk and clinical target volumes in cervical brachytherapy. The study demonstrates the clinical feasibility of integrating this AI-driven tool into standard radiotherapy workflows to improve efficiency.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-24",
@@ -143,7 +143,7 @@
     },
     {
       "title": "26 Advances That Shaped Cancer Research in 2026",
-      "summary": "This NCI review highlights key developments in 2026 across cancer prevention, early detection, and treatment. It provides a useful perspective on how emerging research is shaping the future of clinical practice in oncology.",
+      "summary": "This summary reviews key milestones in cancer research throughout 2026, highlighting significant progress in early detection, treatment strategies, and cancer biology that hold promise for patient outcomes.",
       "category": "Research",
       "source": "NCI Cancer Currents",
       "published_date": "2026-12-22",
@@ -153,8 +153,8 @@
     },
     {
       "title": "Implementing CT-Guided Online Adaptive Radiation Therapy (CT-ART)",
-      "summary": "This summary details the clinical implementation of CT-guided online adaptive radiation therapy. It provides insights into the integration of adaptive workflows within modern radiation oncology environments.",
-      "category": "AI & Imaging",
+      "summary": "This report discusses the practical implementation of online adaptive radiation therapy using CT guidance, detailing workflow integration and potential clinical benefits for precision delivery.",
+      "category": "Radiation Oncology",
       "source": "ASTRO News",
       "published_date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONDlQcHNVaE5aWng3aU5JZWtUbzlkdTdkTUF0Ty1IdnpYSlBrTHphRlRFRUhTVUVKb2RrU2YyZE1MYlNQWlJ3OFVJYmtmS001LTlENlNTN244bWhiclpzSEllMEV1NXZSd2pRQmtuODZ1U3ZieG9nTFNDclhXSmVQUXRHQ0JSY0k3d0dOME0tODVBY1Z2Ylhjc2pwMTYtSEpTSGg2NGtKZ2ZBX21jblpCWk5jaDAxV2d5R3ZrWkNZN2x6eTR3MDRUdzIyOTNxV1QtOXc?oc=5",
