@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:36:04.426058+00:00",
+  "updated_at": "2026-12-27T22:27:49.976095+00:00",
   "articles": [
     {
       "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
@@ -33,7 +33,7 @@
     },
     {
       "title": "From limited lesion counts to longitudinal intracranial control: The technical evolution of stereotactic radiosurgery for multiple brain metastases",
-      "summary": "This review explores the technical evolution of stereotactic radiosurgery for treating multiple brain metastases. It highlights advancements in imaging, frameless immobilization, and treatment planning that enable safer and more efficient multi-target delivery for patients with high lesion counts.",
+      "summary": "This review explores the technical advancements in stereotactic radiosurgery (SRS) for treating increasing numbers of brain metastases. It highlights progress in imaging, immobilization, and delivery systems that enable effective longitudinal intracranial disease management.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-25",
@@ -43,7 +43,7 @@
     },
     {
       "title": "MR-guided adaptive replanning in prostate SBRT: A paired dosimetric and radiobiological evaluation",
-      "summary": "This study evaluates the dosimetric impact of daily adaptive radiotherapy for prostate cancer. Results suggest that daily replanning can improve target coverage metrics, though clinical implications for tumor control require further investigation.",
+      "summary": "This study evaluates the dosimetric benefits of daily adaptive replanning compared to static planning for prostate stereotactic body radiotherapy (SBRT). The findings suggest significant improvements in target coverage using adaptive workflows in a hypothetical repeated-fraction scenario.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-25",
@@ -52,8 +52,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer: a retrospective cohort study",
-      "summary": "This retrospective study evaluates the impact of hydrogel spacer placement during image-guided proton therapy for localized prostate cancer. The researchers focused on radiation exposure levels to the neurovascular bundle and subsequent effects on patient sexual function.",
+      "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer",
+      "summary": "This retrospective cohort study examines the role of hydrogel spacers in sparing the neurovascular bundle and penile bulb during image-guided proton therapy for prostate cancer. The researchers analyzed dosimetric outcomes and associated impacts on patient-reported sexual function.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-24",
@@ -63,8 +63,8 @@
     },
     {
       "title": "Integrating Cervical Esophageal Radiation Dosimetry and Surgical Risk Factors to Predict Anastomotic Leakage After Trimodal Therapy for Esophageal Squamous Cell Carcinoma: A Multidisciplinary Nomogram",
-      "summary": "Researchers developed a multidisciplinary nomogram to predict anastomotic leakage after trimodal therapy for esophageal squamous cell carcinoma. The study highlights the clinical relevance of preoperative radiation dosimetry of the cervical esophagus in surgical outcomes.",
-      "category": "Radiation Oncology",
+      "summary": "This research develops a nomogram to predict anastomotic leakage by integrating cervical esophageal radiation dosimetry with surgical risk factors. The model aims to improve clinical decision-making for patients undergoing trimodal therapy for esophageal cancer.",
+      "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43238016/",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Internal Validation of a Hybrid Large Language Model-Rule-Based Clinical Decision Support System for Non-Metastatic Prostate Cancer",
-      "summary": "This research details the development and internal validation of a clinical decision support system combining rule-based engines with large language models to assist tumor boards. The system is designed to standardize treatment recommendations for non-metastatic prostate cancer, potentially reducing the resource intensity of multidisciplinary tumor reviews.",
+      "summary": "This study details the development and internal validation of a clinical decision support system combining rule-based engines with large language models to assist in prostate cancer treatment planning. The system aims to streamline multidisciplinary tumor board recommendations.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-24",
@@ -83,7 +83,7 @@
     },
     {
       "title": "Deep learning model development and workflow integration for automated contouring in cervical high-dose-rate brachytherapy",
-      "summary": "This study demonstrates the feasibility of integrating deep learning-based automated contouring into clinical workflows for cervical high-dose-rate brachytherapy. Results show structure-specific performance variations, with promising agreement for bladder and target volume delineation.",
+      "summary": "Researchers developed a deep learning-based automated contouring system for cervical HDR brachytherapy, demonstrating improved efficiency in target and OAR delineation. The study highlights the feasibility of integrating these models into clinical workflows to support physician-led contouring.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-24",
@@ -133,7 +133,7 @@
     },
     {
       "title": "26 Advances That Shaped Cancer Research in 2026",
-      "summary": "This review covers significant developments in cancer research throughout 2026, highlighting key progress in prevention, early detection, treatment modalities, and cancer biology. The report outlines how these findings have influenced clinical scientific priorities and expanded future treatment possibilities.",
+      "summary": "This review highlights significant 2026 developments across cancer prevention, early detection, and treatment, offering new clinical perspectives relevant to oncology professionals.",
       "category": "Research",
       "source": "NCI Cancer Currents",
       "published_date": "2026-12-22",
