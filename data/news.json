@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:58:31.144969+00:00",
+  "updated_at": "2026-12-27T13:36:04.426058+00:00",
   "articles": [
     {
       "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
@@ -19,6 +19,16 @@
       "published_date": "2026-12-26",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43242745/",
       "id": "pubmed.ncbi.nlm.nih.gov/43242745",
+      "content_type": "paper"
+    },
+    {
+      "title": "Human oversight must end in a decision: Returning decisions to practitioners in AI-enabled medical radiation sciences",
+      "summary": "This commentary discusses the necessity of maintaining human clinical judgment within AI-assisted radiation oncology workflows. It emphasizes that while AI tools can support decision-making, the ultimate responsibility for therapeutic choices must remain with the practitioner.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242856/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43242856",
       "content_type": "paper"
     },
     {
@@ -102,6 +112,16 @@
       "content_type": "paper"
     },
     {
+      "title": "Successful irradiation campaign on PRobe far-infrared mission for astrophysics (PRIMA)/PRIMAger kinetic inductance detectors with the detector irRAdiation cryogenic faciLity for astrophysics (DRACuLA)",
+      "summary": "This study reports on the use of a mobile cryogenically-cooled platform at the Particle Therapy Research Center in Groningen to test detectors under particle beams. The results demonstrate the utility of proton therapy beamlines for specialized scientific instrumentation validation at sub-Kelvin temperatures.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237609/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43237609",
+      "content_type": "paper"
+    },
+    {
       "title": "AAPM Group Looking for Volunteers",
       "summary": "The AAPM Workgroup on Treatment Planning has announced an opening for a new member. This is a relevant opportunity for medical physics professionals looking to contribute to national standards and guidance.",
       "category": "Medical Physics",
@@ -112,28 +132,8 @@
       "content_type": "news"
     },
     {
-      "title": "Causes and long-term course of ototoxicity in pediatric medulloblastoma and ependymoma patients",
-      "summary": "This study examines the incidence and long-term trajectory of ototoxicity in pediatric patients treated for medulloblastoma and ependymoma. The authors suggest that radiation oncologists should scrutinize and minimize cochlear irradiation doses when possible to preserve quality of life.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231346/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43231346",
-      "content_type": "paper"
-    },
-    {
-      "title": "Beyond Machines: A Scoping Review of Barriers, Facilitators, and Implementation Strategies for Sustainable Radiotherapy Services in Low- and Middle-Income Countries",
-      "summary": "This scoping review emphasizes that sustainable radiotherapy expansion requires a comprehensive ecosystem approach beyond equipment procurement. Key factors include workforce development, quality assurance, governance, and technology adoption tailored to local contexts.",
-      "category": "Research",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233408/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43233408",
-      "content_type": "paper"
-    },
-    {
       "title": "26 Advances That Shaped Cancer Research in 2026",
-      "summary": "This review highlights key milestones in cancer research from 2026, covering developments in prevention, early detection, and innovative treatment modalities. It offers a broad perspective on scientific progress relevant to the oncology community.",
+      "summary": "This review covers significant developments in cancer research throughout 2026, highlighting key progress in prevention, early detection, treatment modalities, and cancer biology. The report outlines how these findings have influenced clinical scientific priorities and expanded future treatment possibilities.",
       "category": "Research",
       "source": "NCI Cancer Currents",
       "published_date": "2026-12-22",
