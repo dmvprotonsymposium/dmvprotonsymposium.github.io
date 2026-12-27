@@ -130,6 +130,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43242745/",
       "id": "pubmed.ncbi.nlm.nih.gov/43242745",
       "content_type": "paper"
+    },
+    {
+      "title": "Human oversight must end in a decision: Returning decisions to practitioners in AI-enabled medical radiation sciences",
+      "summary": "This commentary discusses the necessity of maintaining human clinical judgment within AI-assisted radiation oncology workflows. It emphasizes that while AI tools can support decision-making, the ultimate responsibility for therapeutic choices must remain with the practitioner.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242856/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43242856",
+      "content_type": "paper"
+    },
+    {
+      "title": "Successful irradiation campaign on PRobe far-infrared mission for astrophysics (PRIMA)/PRIMAger kinetic inductance detectors with the detector irRAdiation cryogenic faciLity for astrophysics (DRACuLA)",
+      "summary": "This study reports on the use of a mobile cryogenically-cooled platform at the Particle Therapy Research Center in Groningen to test detectors under particle beams. The results demonstrate the utility of proton therapy beamlines for specialized scientific instrumentation validation at sub-Kelvin temperatures.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237609/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43237609",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
