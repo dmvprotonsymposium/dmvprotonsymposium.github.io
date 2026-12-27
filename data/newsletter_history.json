@@ -110,6 +110,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241994/",
       "id": "pubmed.ncbi.nlm.nih.gov/43241994",
       "content_type": "paper"
+    },
+    {
+      "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
+      "summary": "Researchers developed and externally validated a multimodal model that improves recurrence risk stratification for HPV-positive oropharynx cancer compared to clinical variables alone. The findings suggest the model may support risk-adapted de-escalation in future clinical trials.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243125/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43243125",
+      "content_type": "paper"
+    },
+    {
+      "title": "Machine Learning With Radiomics and Dosiomics for Personalized Prediction of Thoracic Radiotherapy Toxicity",
+      "summary": "This narrative review examines the use of radiomics and dosiomics to predict toxicity in thoracic radiotherapy, covering outcomes such as esophagitis, pneumonitis, and cardiac injury. It provides a qualitative comparison of existing predictive models and their validation methods in current literature.",
+      "category": "Medical Physics",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242745/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43242745",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
