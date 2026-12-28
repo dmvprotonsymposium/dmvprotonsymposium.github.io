@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:27:49.976095+00:00",
+  "updated_at": "2026-12-28T06:55:09.242462+00:00",
   "articles": [
     {
       "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
@@ -32,6 +32,16 @@
       "content_type": "paper"
     },
     {
+      "title": "Outcomes Associated with Proton Spine Stereotactic Body Radiation Therapy",
+      "summary": "This study evaluates the clinical outcomes and safety profiles for patients undergoing proton spine stereotactic body radiation therapy as presented in the ASTRO Poster Library.",
+      "category": "Proton Therapy",
+      "source": "ASTRO News",
+      "published_date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZzOWw3bkdtc211Uk16Q2dYMmJHeUtLQi0yWjNDaXRCeGM4N2VSeW1Kd0tYOXllekZwNWd3MjFZcG1iOFpXb3ZOSzdqVGllV3RlMGV5VkZiZndubWFwZEFDR0VSOFlzd0ZCT0lOTHhocEhtbkFQeGF2ZVdXV0xvak1XSzhvSjIwVkh2NVg2eW96R0ZZR3Z6MFh1MzRUMzdzdmpVS3Y1QVhIOWlqemlvZnA1UllIaW5kQTZPbklCb0I2bFZZQ2dUYg?oc=5",
+      "id": "news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZzOWw3bkdtc211Uk16Q2dYMmJHeUtLQi0yWjNDaXRCeGM4N2VSeW1Kd0tYOXllekZwNWd3MjFZcG1iOFpXb3ZOSzdqVGllV3RlMGV5VkZiZndubWFwZEFDR0VSOFlzd0ZCT0l",
+      "content_type": "news"
+    },
+    {
       "title": "From limited lesion counts to longitudinal intracranial control: The technical evolution of stereotactic radiosurgery for multiple brain metastases",
       "summary": "This review explores the technical advancements in stereotactic radiosurgery (SRS) for treating increasing numbers of brain metastases. It highlights progress in imaging, immobilization, and delivery systems that enable effective longitudinal intracranial disease management.",
       "category": "Medical Physics",
@@ -49,6 +59,16 @@
       "published_date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241994/",
       "id": "pubmed.ncbi.nlm.nih.gov/43241994",
+      "content_type": "paper"
+    },
+    {
+      "title": "Beyond the Midline: imaging clues to differentiate skull base chordoma (subtypes) from chondrosarcoma",
+      "summary": "This review analyzes diagnostic challenges in differentiating skull base chordoma subtypes from chondrosarcoma due to overlapping imaging features. The study emphasizes radiologic-pathologic correlation and key imaging patterns to improve interdisciplinary diagnostic accuracy in clinical settings.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241658/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43241658",
       "content_type": "paper"
     },
     {
@@ -112,16 +132,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Successful irradiation campaign on PRobe far-infrared mission for astrophysics (PRIMA)/PRIMAger kinetic inductance detectors with the detector irRAdiation cryogenic faciLity for astrophysics (DRACuLA)",
-      "summary": "This study reports on the use of a mobile cryogenically-cooled platform at the Particle Therapy Research Center in Groningen to test detectors under particle beams. The results demonstrate the utility of proton therapy beamlines for specialized scientific instrumentation validation at sub-Kelvin temperatures.",
-      "category": "Research",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237609/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43237609",
-      "content_type": "paper"
-    },
-    {
       "title": "AAPM Group Looking for Volunteers",
       "summary": "The AAPM Workgroup on Treatment Planning has announced an opening for a new member. This is a relevant opportunity for medical physics professionals looking to contribute to national standards and guidance.",
       "category": "Medical Physics",
@@ -169,16 +179,6 @@
       "published_date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9FNXJQUkwyUkUwWFJLaE5LMVYzT1RwQXFMaGJXejBOcGF5OVlKQ1NhZlJGUW5NTXR0dFA2Mm5weDltVENDdGhtMUdSdFdmSDBrT3dGdm5lZ3FBc2tYeU9CZmplU0hOTGNwYXFzZ1NHdnB0TmdVWnloYXA5WUMzN0pIZ0tJeU1v?oc=5",
       "id": "news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2c1TGw0dDlYZUxFUVRCYUZKLWp1UVBfczhnVWxtaFNQSEktMmtlV2tLWDY0eGI4bS1ZUXRXNDdBUkt6cGJsd2JWcWVlOWRlejk1dHJYM29nelE2QzhycEpHeHZsaUZ1YWo5RV9",
-      "content_type": "news"
-    },
-    {
-      "title": "NAPT Advocacy Report: 2026",
-      "summary": "This report outlines 2026 advocacy efforts regarding Medicare payment rule changes for proton therapy. It details the CMS final rules taking effect in 2027, highlighting both payment increases for hospital-based settings and the impact of the first national Medicare payment rates established for freestanding centers.",
-      "category": "Proton Therapy",
-      "source": "NAPT News",
-      "published_date": "2026-12-15",
-      "url": "https://proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
-      "id": "proton-therapy.org/napt-advocacy-report-2026/?utm_source=rss&utm_medium=rss&utm_campaign=napt-advocacy-report-2026",
       "content_type": "news"
     }
   ]
