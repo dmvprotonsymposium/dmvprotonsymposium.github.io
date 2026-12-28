@@ -170,6 +170,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241658/",
       "id": "pubmed.ncbi.nlm.nih.gov/43241658",
       "content_type": "paper"
+    },
+    {
+      "title": "A 3D-printed murine phantom for high-resolution dosimetric validation of small-field proton irradiation",
+      "summary": "This study introduces a 3D-printed murine phantom designed for preclinical proton therapy research. The device allows for high-resolution dosimetry and dosimetric verification within small-animal models, which is essential for translational validity in radiation oncology.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249364/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249364",
+      "content_type": "paper"
+    },
+    {
+      "title": "Incidence and Timing of Postradiation Imaging Changes in Meningiomas Treated With Intensity Modulated Proton Therapy or Volumetric Modulated Arc Therapy",
+      "summary": "Researchers compared post-radiation imaging changes between Intensity Modulated Proton Therapy (IMPT) and Volumetric Modulated Arc Therapy (VMAT) for meningiomas. The results indicate a higher incidence of imaging changes with IMPT, highlighting the need for continued monitoring and LET-guided strategies.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248934/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248934",
+      "content_type": "paper"
+    },
+    {
+      "title": "Helium Ion Radiotherapy: Are We Ready for Scalable Multicenter Adoption?",
+      "summary": "This article evaluates the current state of Helium Ion Radiotherapy and concludes that while not ready for broad adoption, it is suitable for clinical trials in specific areas such as pediatrics, skull-base tumors, and re-irradiation. It emphasizes controlled multicenter trials as the next logical step.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248895/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248895",
+      "content_type": "paper"
+    },
+    {
+      "title": "Patient-reported quality of life after proton beam therapy with or without short-term androgen deprivation in intermediate-risk prostate cancer: results from the PCG GU003 randomized trial",
+      "summary": "The PCG GU003 randomized trial assessed quality of life outcomes in prostate cancer patients treated with proton therapy. Results indicated that short-term androgen deprivation therapy caused temporary declines in sexual and hormonal QOL, while bowel QOL remained consistent across groups.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248815/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248815",
+      "content_type": "paper"
+    },
+    {
+      "title": "A testable hypothesis for combining proton therapy with mRNA cancer vaccines through immune preservation",
+      "summary": "This study proposes a method for optimizing proton therapy treatment plans to spare immune tissues during radiotherapy. The hypothesis suggests that minimizing dose to immune compartments may enhance the efficacy of mRNA cancer vaccines.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248216/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248216",
+      "content_type": "paper"
+    },
+    {
+      "title": "Early implementation of online adaptation for long-course fractionated radiotherapy: a scoping review",
+      "summary": "This scoping review examines the implementation of online adaptive radiotherapy (oART) in conventional fractionation settings. It outlines current technical strategies and common challenges that radiation oncology departments face when integrating adaptive workflows.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249107/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249107",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
