@@ -150,6 +150,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43237609/",
       "id": "pubmed.ncbi.nlm.nih.gov/43237609",
       "content_type": "paper"
+    },
+    {
+      "title": "Outcomes Associated with Proton Spine Stereotactic Body Radiation Therapy",
+      "summary": "This study evaluates the clinical outcomes and safety profiles for patients undergoing proton spine stereotactic body radiation therapy as presented in the ASTRO Poster Library.",
+      "category": "Proton Therapy",
+      "source": "ASTRO News",
+      "published_date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZzOWw3bkdtc211Uk16Q2dYMmJHeUtLQi0yWjNDaXRCeGM4N2VSeW1Kd0tYOXllekZwNWd3MjFZcG1iOFpXb3ZOSzdqVGllV3RlMGV5VkZiZndubWFwZEFDR0VSOFlzd0ZCT0lOTHhocEhtbkFQeGF2ZVdXV0xvak1XSzhvSjIwVkh2NVg2eW96R0ZZR3Z6MFh1MzRUMzdzdmpVS3Y1QVhIOWlqemlvZnA1UllIaW5kQTZPbklCb0I2bFZZQ2dUYg?oc=5",
+      "id": "news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZzOWw3bkdtc211Uk16Q2dYMmJHeUtLQi0yWjNDaXRCeGM4N2VSeW1Kd0tYOXllekZwNWd3MjFZcG1iOFpXb3ZOSzdqVGllV3RlMGV5VkZiZndubWFwZEFDR0VSOFlzd0ZCT0l",
+      "content_type": "news"
+    },
+    {
+      "title": "Beyond the Midline: imaging clues to differentiate skull base chordoma (subtypes) from chondrosarcoma",
+      "summary": "This review analyzes diagnostic challenges in differentiating skull base chordoma subtypes from chondrosarcoma due to overlapping imaging features. The study emphasizes radiologic-pathologic correlation and key imaging patterns to improve interdisciplinary diagnostic accuracy in clinical settings.",
+      "category": "Research",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241658/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43241658",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
