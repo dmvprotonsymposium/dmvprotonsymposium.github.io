@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-28T06:55:09.242462+00:00",
+  "updated_at": "2026-12-28T22:40:36.619541+00:00",
   "articles": [
+    {
+      "title": "A 3D-printed murine phantom for high-resolution dosimetric validation of small-field proton irradiation",
+      "summary": "This study introduces a 3D-printed murine phantom designed for preclinical proton therapy research. The device allows for high-resolution dosimetry and dosimetric verification within small-animal models, which is essential for translational validity in radiation oncology.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249364/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249364",
+      "content_type": "paper"
+    },
+    {
+      "title": "Incidence and Timing of Postradiation Imaging Changes in Meningiomas Treated With Intensity Modulated Proton Therapy or Volumetric Modulated Arc Therapy",
+      "summary": "Researchers compared post-radiation imaging changes between Intensity Modulated Proton Therapy (IMPT) and Volumetric Modulated Arc Therapy (VMAT) for meningiomas. The results indicate a higher incidence of imaging changes with IMPT, highlighting the need for continued monitoring and LET-guided strategies.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248934/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248934",
+      "content_type": "paper"
+    },
+    {
+      "title": "Helium Ion Radiotherapy: Are We Ready for Scalable Multicenter Adoption?",
+      "summary": "This article evaluates the current state of Helium Ion Radiotherapy and concludes that while not ready for broad adoption, it is suitable for clinical trials in specific areas such as pediatrics, skull-base tumors, and re-irradiation. It emphasizes controlled multicenter trials as the next logical step.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248895/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248895",
+      "content_type": "paper"
+    },
+    {
+      "title": "Patient-reported quality of life after proton beam therapy with or without short-term androgen deprivation in intermediate-risk prostate cancer: results from the PCG GU003 randomized trial",
+      "summary": "The PCG GU003 randomized trial assessed quality of life outcomes in prostate cancer patients treated with proton therapy. Results indicated that short-term androgen deprivation therapy caused temporary declines in sexual and hormonal QOL, while bowel QOL remained consistent across groups.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248815/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248815",
+      "content_type": "paper"
+    },
+    {
+      "title": "A testable hypothesis for combining proton therapy with mRNA cancer vaccines through immune preservation",
+      "summary": "This study proposes a method for optimizing proton therapy treatment plans to spare immune tissues during radiotherapy. The hypothesis suggests that minimizing dose to immune compartments may enhance the efficacy of mRNA cancer vaccines.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248216/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43248216",
+      "content_type": "paper"
+    },
+    {
+      "title": "Early implementation of online adaptation for long-course fractionated radiotherapy: a scoping review",
+      "summary": "This scoping review examines the implementation of online adaptive radiotherapy (oART) in conventional fractionation settings. It outlines current technical strategies and common challenges that radiation oncology departments face when integrating adaptive workflows.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249107/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249107",
+      "content_type": "paper"
+    },
     {
       "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
       "summary": "Researchers developed and externally validated a multimodal model that improves recurrence risk stratification for HPV-positive oropharynx cancer compared to clinical variables alone. The findings suggest the model may support risk-adapted de-escalation in future clinical trials.",
@@ -33,7 +93,7 @@
     },
     {
       "title": "Outcomes Associated with Proton Spine Stereotactic Body Radiation Therapy",
-      "summary": "This study evaluates the clinical outcomes and safety profiles for patients undergoing proton spine stereotactic body radiation therapy as presented in the ASTRO Poster Library.",
+      "summary": "This study evaluates the clinical outcomes and safety profiles for patients undergoing proton-based stereotactic body radiation therapy for spinal lesions. It provides essential data for clinicians managing complex spinal tumor cases with proton therapy.",
       "category": "Proton Therapy",
       "source": "ASTRO News",
       "published_date": "2026-12-26",
@@ -72,68 +132,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Impact of hydrogel spacers on the radiation dose to the neurovascular bundle and sexual function in image-guided proton therapy for localized prostate cancer",
-      "summary": "This retrospective cohort study examines the role of hydrogel spacers in sparing the neurovascular bundle and penile bulb during image-guided proton therapy for prostate cancer. The researchers analyzed dosimetric outcomes and associated impacts on patient-reported sexual function.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43235889/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43235889",
-      "content_type": "paper"
-    },
-    {
-      "title": "Integrating Cervical Esophageal Radiation Dosimetry and Surgical Risk Factors to Predict Anastomotic Leakage After Trimodal Therapy for Esophageal Squamous Cell Carcinoma: A Multidisciplinary Nomogram",
-      "summary": "This research develops a nomogram to predict anastomotic leakage by integrating cervical esophageal radiation dosimetry with surgical risk factors. The model aims to improve clinical decision-making for patients undergoing trimodal therapy for esophageal cancer.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43238016/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43238016",
-      "content_type": "paper"
-    },
-    {
-      "title": "Internal Validation of a Hybrid Large Language Model-Rule-Based Clinical Decision Support System for Non-Metastatic Prostate Cancer",
-      "summary": "This study details the development and internal validation of a clinical decision support system combining rule-based engines with large language models to assist in prostate cancer treatment planning. The system aims to streamline multidisciplinary tumor board recommendations.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43238059/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43238059",
-      "content_type": "paper"
-    },
-    {
-      "title": "Deep learning model development and workflow integration for automated contouring in cervical high-dose-rate brachytherapy",
-      "summary": "Researchers developed a deep learning-based automated contouring system for cervical HDR brachytherapy, demonstrating improved efficiency in target and OAR delineation. The study highlights the feasibility of integrating these models into clinical workflows to support physician-led contouring.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43236006/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43236006",
-      "content_type": "paper"
-    },
-    {
-      "title": "Radiomics in meningioma: a narrative review with a focus on radiation oncology",
-      "summary": "This review explores the application of radiomics in the management of meningiomas, particularly for patients requiring radiotherapy for unresectable or residual disease. It emphasizes the potential of radiomic features to predict treatment response and prognosis for personalized care.",
-      "category": "Research",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43235888/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43235888",
-      "content_type": "paper"
-    },
-    {
-      "title": "Challenges in Stroke Risk Assessment and Comparison of Risk Prediction Tools in a Real-World Cohort of Childhood, Adolescent and Young Adult Cancer Survivors",
-      "summary": "This clinical audit compares cardiovascular risk prediction tools for childhood, adolescent, and young adult cancer survivors, many of whom have histories of cranial radiotherapy. The study highlights the limitations of general cardiovascular calculators in accounting for cancer-specific risk factors.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43238063/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43238063",
-      "content_type": "paper"
-    },
-    {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM Workgroup on Treatment Planning has announced an opening for a new member. This is a relevant opportunity for medical physics professionals looking to contribute to national standards and guidance.",
+      "summary": "The AAPM is currently seeking a volunteer for an open position within the Workgroup on Treatment Planning. This is a professional opportunity for medical physicists to contribute to the development of planning standards.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-24",
