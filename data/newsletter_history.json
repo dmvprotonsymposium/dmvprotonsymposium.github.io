@@ -230,6 +230,66 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43249107/",
       "id": "pubmed.ncbi.nlm.nih.gov/43249107",
       "content_type": "paper"
+    },
+    {
+      "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
+      "summary": "This article discusses the shift toward adaptive radiation therapy where plans are revised during treatment to account for anatomical changes. It highlights how modern platforms integrate imaging and AI to manage workflows ranging from segmentation to quality assurance.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252076/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43252076",
+      "content_type": "paper"
+    },
+    {
+      "title": "Are we ready for artificial intelligence in laryngeal cancer? A review of validation, generalisability, and clinical implementation",
+      "summary": "This review evaluates the state of artificial intelligence in managing laryngeal cancer, focusing on diagnostic and therapeutic challenges. It analyzes the progress of AI models and the critical requirements for their validation and integration into clinical practice.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252068/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43252068",
+      "content_type": "paper"
+    },
+    {
+      "title": "A Survey of Machine Quality Assurance Practices in Japanese Particle Therapy Facilities",
+      "summary": "This research provides a characterization of current clinical practices regarding machine quality assurance in Japanese particle therapy centers. The findings offer empirical data useful for understanding real-world QA implementation in proton and particle therapy.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251278/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43251278",
+      "content_type": "paper"
+    },
+    {
+      "title": "Assessment across multiple institutions of clinical acceptability and inter-observer agreement of automated knowledge-based planning using a benchmark consortium model for left whole-breast radiotherapy",
+      "summary": "This multi-institutional study evaluates the clinical feasibility of a consortium-based benchmark model for automated radiation planning. Results suggest that such models can generate acceptable plans and support consistent workflows for breast cancer radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249092/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249092",
+      "content_type": "paper"
+    },
+    {
+      "title": "Electronic portal imaging in vivo dosimetry to assess image-guided radiotherapy protocol selection in breast cancer",
+      "summary": "This study explores the use of electronic portal imaging for in vivo dosimetry to evaluate image-guided radiotherapy strategies. The findings help inform the balance between ensuring treatment delivery robustness and managing imaging-related radiation exposure.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249040/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249040",
+      "content_type": "paper"
+    },
+    {
+      "title": "AAPM Group Looking for Volunteers",
+      "summary": "The AAPM is seeking volunteers for the Working Group on AI Practice Watch, which focuses on tracking clinical AI guidelines. Positions are currently open for interested members.",
+      "category": "Medical Physics",
+      "source": "AAPM News",
+      "published_date": "2026-12-28",
+      "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
+      "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
+      "content_type": "news"
     }
   ],
   "sent_article_urls": [
