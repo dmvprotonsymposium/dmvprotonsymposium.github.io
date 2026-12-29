@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T22:40:36.619541+00:00",
+  "updated_at": "2026-12-29T20:08:18.651824+00:00",
   "articles": [
+    {
+      "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
+      "summary": "This article discusses the shift toward adaptive radiation therapy where plans are revised during treatment to account for anatomical changes. It highlights how modern platforms integrate imaging and AI to manage workflows ranging from segmentation to quality assurance.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252076/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43252076",
+      "content_type": "paper"
+    },
+    {
+      "title": "Are we ready for artificial intelligence in laryngeal cancer? A review of validation, generalisability, and clinical implementation",
+      "summary": "This review evaluates the state of artificial intelligence in managing laryngeal cancer, focusing on diagnostic and therapeutic challenges. It analyzes the progress of AI models and the critical requirements for their validation and integration into clinical practice.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252068/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43252068",
+      "content_type": "paper"
+    },
     {
       "title": "A 3D-printed murine phantom for high-resolution dosimetric validation of small-field proton irradiation",
       "summary": "This study introduces a 3D-printed murine phantom designed for preclinical proton therapy research. The device allows for high-resolution dosimetry and dosimetric verification within small-animal models, which is essential for translational validity in radiation oncology.",
@@ -62,6 +82,46 @@
       "content_type": "paper"
     },
     {
+      "title": "A Survey of Machine Quality Assurance Practices in Japanese Particle Therapy Facilities",
+      "summary": "This research provides a characterization of current clinical practices regarding machine quality assurance in Japanese particle therapy centers. The findings offer empirical data useful for understanding real-world QA implementation in proton and particle therapy.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251278/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43251278",
+      "content_type": "paper"
+    },
+    {
+      "title": "Assessment across multiple institutions of clinical acceptability and inter-observer agreement of automated knowledge-based planning using a benchmark consortium model for left whole-breast radiotherapy",
+      "summary": "This multi-institutional study evaluates the clinical feasibility of a consortium-based benchmark model for automated radiation planning. Results suggest that such models can generate acceptable plans and support consistent workflows for breast cancer radiotherapy.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249092/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249092",
+      "content_type": "paper"
+    },
+    {
+      "title": "Electronic portal imaging in vivo dosimetry to assess image-guided radiotherapy protocol selection in breast cancer",
+      "summary": "This study explores the use of electronic portal imaging for in vivo dosimetry to evaluate image-guided radiotherapy strategies. The findings help inform the balance between ensuring treatment delivery robustness and managing imaging-related radiation exposure.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249040/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43249040",
+      "content_type": "paper"
+    },
+    {
+      "title": "AAPM Group Looking for Volunteers",
+      "summary": "The AAPM is seeking volunteers for the Working Group on AI Practice Watch, which focuses on tracking clinical AI guidelines. Positions are currently open for interested members.",
+      "category": "Medical Physics",
+      "source": "AAPM News",
+      "published_date": "2026-12-28",
+      "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
+      "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
+      "content_type": "news"
+    },
+    {
       "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
       "summary": "Researchers developed and externally validated a multimodal model that improves recurrence risk stratification for HPV-positive oropharynx cancer compared to clinical variables alone. The findings suggest the model may support risk-adapted de-escalation in future clinical trials.",
       "category": "AI & Imaging",
@@ -72,26 +132,6 @@
       "content_type": "paper"
     },
     {
-      "title": "Machine Learning With Radiomics and Dosiomics for Personalized Prediction of Thoracic Radiotherapy Toxicity",
-      "summary": "This narrative review examines the use of radiomics and dosiomics to predict toxicity in thoracic radiotherapy, covering outcomes such as esophagitis, pneumonitis, and cardiac injury. It provides a qualitative comparison of existing predictive models and their validation methods in current literature.",
-      "category": "Medical Physics",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242745/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43242745",
-      "content_type": "paper"
-    },
-    {
-      "title": "Human oversight must end in a decision: Returning decisions to practitioners in AI-enabled medical radiation sciences",
-      "summary": "This commentary discusses the necessity of maintaining human clinical judgment within AI-assisted radiation oncology workflows. It emphasizes that while AI tools can support decision-making, the ultimate responsibility for therapeutic choices must remain with the practitioner.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242856/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43242856",
-      "content_type": "paper"
-    },
-    {
       "title": "Outcomes Associated with Proton Spine Stereotactic Body Radiation Therapy",
       "summary": "This study evaluates the clinical outcomes and safety profiles for patients undergoing proton-based stereotactic body radiation therapy for spinal lesions. It provides essential data for clinicians managing complex spinal tumor cases with proton therapy.",
       "category": "Proton Therapy",
@@ -99,46 +139,6 @@
       "published_date": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZzOWw3bkdtc211Uk16Q2dYMmJHeUtLQi0yWjNDaXRCeGM4N2VSeW1Kd0tYOXllekZwNWd3MjFZcG1iOFpXb3ZOSzdqVGllV3RlMGV5VkZiZndubWFwZEFDR0VSOFlzd0ZCT0lOTHhocEhtbkFQeGF2ZVdXV0xvak1XSzhvSjIwVkh2NVg2eW96R0ZZR3Z6MFh1MzRUMzdzdmpVS3Y1QVhIOWlqemlvZnA1UllIaW5kQTZPbklCb0I2bFZZQ2dUYg?oc=5",
       "id": "news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZzOWw3bkdtc211Uk16Q2dYMmJHeUtLQi0yWjNDaXRCeGM4N2VSeW1Kd0tYOXllekZwNWd3MjFZcG1iOFpXb3ZOSzdqVGllV3RlMGV5VkZiZndubWFwZEFDR0VSOFlzd0ZCT0l",
-      "content_type": "news"
-    },
-    {
-      "title": "From limited lesion counts to longitudinal intracranial control: The technical evolution of stereotactic radiosurgery for multiple brain metastases",
-      "summary": "This review explores the technical advancements in stereotactic radiosurgery (SRS) for treating increasing numbers of brain metastases. It highlights progress in imaging, immobilization, and delivery systems that enable effective longitudinal intracranial disease management.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241997/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43241997",
-      "content_type": "paper"
-    },
-    {
-      "title": "MR-guided adaptive replanning in prostate SBRT: A paired dosimetric and radiobiological evaluation",
-      "summary": "This study evaluates the dosimetric benefits of daily adaptive replanning compared to static planning for prostate stereotactic body radiotherapy (SBRT). The findings suggest significant improvements in target coverage using adaptive workflows in a hypothetical repeated-fraction scenario.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241994/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43241994",
-      "content_type": "paper"
-    },
-    {
-      "title": "Beyond the Midline: imaging clues to differentiate skull base chordoma (subtypes) from chondrosarcoma",
-      "summary": "This review analyzes diagnostic challenges in differentiating skull base chordoma subtypes from chondrosarcoma due to overlapping imaging features. The study emphasizes radiologic-pathologic correlation and key imaging patterns to improve interdisciplinary diagnostic accuracy in clinical settings.",
-      "category": "Research",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241658/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43241658",
-      "content_type": "paper"
-    },
-    {
-      "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM is currently seeking a volunteer for an open position within the Workgroup on Treatment Planning. This is a professional opportunity for medical physicists to contribute to the development of planning standards.",
-      "category": "Medical Physics",
-      "source": "AAPM News",
-      "published_date": "2026-12-24",
-      "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9718",
-      "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9718",
       "content_type": "news"
     },
     {
