@@ -290,6 +290,16 @@
       "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
       "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
       "content_type": "news"
+    },
+    {
+      "title": "MRI changes following proton and photon therapy in pediatric central nervous system tumors: a systematic review and meta-analysis",
+      "summary": "This systematic review and meta-analysis found no statistically significant difference in the incidence of MRI changes or symptomatic outcomes between proton therapy and photon radiotherapy in pediatric CNS tumors. The authors noted that substantial heterogeneity in study designs limits the ability to draw definitive conclusions.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254174/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43254174",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
