@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:08:18.651824+00:00",
+  "updated_at": "2026-12-30T06:48:29.662353+00:00",
   "articles": [
     {
       "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
@@ -22,8 +22,18 @@
       "content_type": "paper"
     },
     {
+      "title": "MRI changes following proton and photon therapy in pediatric central nervous system tumors: a systematic review and meta-analysis",
+      "summary": "This systematic review and meta-analysis found no statistically significant difference in the incidence of MRI changes or symptomatic outcomes between proton therapy and photon radiotherapy in pediatric CNS tumors. The authors noted that substantial heterogeneity in study designs limits the ability to draw definitive conclusions.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254174/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43254174",
+      "content_type": "paper"
+    },
+    {
       "title": "A 3D-printed murine phantom for high-resolution dosimetric validation of small-field proton irradiation",
-      "summary": "This study introduces a 3D-printed murine phantom designed for preclinical proton therapy research. The device allows for high-resolution dosimetry and dosimetric verification within small-animal models, which is essential for translational validity in radiation oncology.",
+      "summary": "Researchers developed a 3D-printed murine phantom to address the lack of platforms for verifying clinically relevant dose distributions at small animal scales. The phantom was validated for small-field proton irradiation to improve translational research accuracy.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-28",
@@ -63,7 +73,7 @@
     },
     {
       "title": "A testable hypothesis for combining proton therapy with mRNA cancer vaccines through immune preservation",
-      "summary": "This study proposes a method for optimizing proton therapy treatment plans to spare immune tissues during radiotherapy. The hypothesis suggests that minimizing dose to immune compartments may enhance the efficacy of mRNA cancer vaccines.",
+      "summary": "The authors hypothesize that proton therapy plans can be optimized to lower radiation doses to immune tissues compared to photon therapy. This approach aims to preserve the expansion and persistence of vaccine-induced T cells in patients receiving combination radiotherapy and mRNA cancer vaccines.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-28",
@@ -73,7 +83,7 @@
     },
     {
       "title": "Early implementation of online adaptation for long-course fractionated radiotherapy: a scoping review",
-      "summary": "This scoping review examines the implementation of online adaptive radiotherapy (oART) in conventional fractionation settings. It outlines current technical strategies and common challenges that radiation oncology departments face when integrating adaptive workflows.",
+      "summary": "This scoping review examines workflows and technical implementation strategies for online adaptive radiotherapy (oART) in the conventionally fractionated setting. The study identifies common challenges and potential solutions across various disease sites.",
       "category": "Medical Physics",
       "source": "PubMed Medical Physics",
       "published_date": "2026-12-28",
@@ -83,7 +93,7 @@
     },
     {
       "title": "A Survey of Machine Quality Assurance Practices in Japanese Particle Therapy Facilities",
-      "summary": "This research provides a characterization of current clinical practices regarding machine quality assurance in Japanese particle therapy centers. The findings offer empirical data useful for understanding real-world QA implementation in proton and particle therapy.",
+      "summary": "This study details current clinical practices in machine quality assurance within Japanese particle therapy facilities. The research provides empirical data on real-world QA implementation strategies for particle therapy systems.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-28",
@@ -120,16 +130,6 @@
       "url": "https://w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
       "id": "w3.aapm.org/ads/committee_classifieds/classifieds.php?positionId=9719",
       "content_type": "news"
-    },
-    {
-      "title": "Development and validation of an AI-driven multimodal model integrating clinical and radiomic features for pretreatment risk stratification in HPV-associated oropharynx cancer",
-      "summary": "Researchers developed and externally validated a multimodal model that improves recurrence risk stratification for HPV-positive oropharynx cancer compared to clinical variables alone. The findings suggest the model may support risk-adapted de-escalation in future clinical trials.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243125/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43243125",
-      "content_type": "paper"
     },
     {
       "title": "Outcomes Associated with Proton Spine Stereotactic Body Radiation Therapy",
