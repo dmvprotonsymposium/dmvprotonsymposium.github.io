@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-30T06:48:29.662353+00:00",
+  "updated_at": "2026-12-30T19:42:31.945360+00:00",
   "articles": [
+    {
+      "title": "Performance evaluation of the motion management system on a 1.5 T MR-Linac",
+      "summary": "This study evaluated a motion management system on a 1.5 T MR-Linac, finding sub-millimeter tracking accuracy and effective latency compensation. The results suggest the system provides reliable gated beam delivery under various clinical motion conditions.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255546/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43255546",
+      "content_type": "paper"
+    },
+    {
+      "title": "A Vessel-Guided Decision Support Framework for Interpretable Pelvic Lymph Node CTV Evaluation in Radiotherapy Planning",
+      "summary": "This article proposes a vessel-guided framework to assist clinicians in evaluating AI-generated pelvic lymph node contours. It aims to improve interpretability and address inter-observer variability in prostate cancer radiotherapy planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256451/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43256451",
+      "content_type": "paper"
+    },
     {
       "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
       "summary": "This article discusses the shift toward adaptive radiation therapy where plans are revised during treatment to account for anatomical changes. It highlights how modern platforms integrate imaging and AI to manage workflows ranging from segmentation to quality assurance.",
@@ -93,7 +113,7 @@
     },
     {
       "title": "A Survey of Machine Quality Assurance Practices in Japanese Particle Therapy Facilities",
-      "summary": "This study details current clinical practices in machine quality assurance within Japanese particle therapy facilities. The research provides empirical data on real-world QA implementation strategies for particle therapy systems.",
+      "summary": "This survey provides an overview of clinical machine quality assurance practices across Japanese particle therapy centers. The findings offer empirical data on real-world implementation and safety protocols in high-energy proton and ion therapy.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-28",
@@ -102,28 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Assessment across multiple institutions of clinical acceptability and inter-observer agreement of automated knowledge-based planning using a benchmark consortium model for left whole-breast radiotherapy",
-      "summary": "This multi-institutional study evaluates the clinical feasibility of a consortium-based benchmark model for automated radiation planning. Results suggest that such models can generate acceptable plans and support consistent workflows for breast cancer radiotherapy.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43249092/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43249092",
-      "content_type": "paper"
-    },
-    {
-      "title": "Electronic portal imaging in vivo dosimetry to assess image-guided radiotherapy protocol selection in breast cancer",
-      "summary": "This study explores the use of electronic portal imaging for in vivo dosimetry to evaluate image-guided radiotherapy strategies. The findings help inform the balance between ensuring treatment delivery robustness and managing imaging-related radiation exposure.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43249040/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43249040",
-      "content_type": "paper"
-    },
-    {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM is seeking volunteers for the Working Group on AI Practice Watch, which focuses on tracking clinical AI guidelines. Positions are currently open for interested members.",
+      "summary": "The AAPM Working Group on AI Practice Watch is seeking new members to contribute to expert-reviewed tracking of clinical AI guidelines in medical physics. This initiative focuses on the practical application and safety monitoring of AI tools in oncology workflows.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-28",
