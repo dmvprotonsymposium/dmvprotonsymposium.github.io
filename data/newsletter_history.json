@@ -300,6 +300,26 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43254174/",
       "id": "pubmed.ncbi.nlm.nih.gov/43254174",
       "content_type": "paper"
+    },
+    {
+      "title": "Performance evaluation of the motion management system on a 1.5 T MR-Linac",
+      "summary": "This study evaluated a motion management system on a 1.5 T MR-Linac, finding sub-millimeter tracking accuracy and effective latency compensation. The results suggest the system provides reliable gated beam delivery under various clinical motion conditions.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255546/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43255546",
+      "content_type": "paper"
+    },
+    {
+      "title": "A Vessel-Guided Decision Support Framework for Interpretable Pelvic Lymph Node CTV Evaluation in Radiotherapy Planning",
+      "summary": "This article proposes a vessel-guided framework to assist clinicians in evaluating AI-generated pelvic lymph node contours. It aims to improve interpretability and address inter-observer variability in prostate cancer radiotherapy planning.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256451/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43256451",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
