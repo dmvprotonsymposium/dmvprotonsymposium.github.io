@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:42:31.945360+00:00",
+  "updated_at": "2026-12-31T06:47:17.997401+00:00",
   "articles": [
     {
       "title": "Performance evaluation of the motion management system on a 1.5 T MR-Linac",
@@ -13,12 +13,42 @@
     },
     {
       "title": "A Vessel-Guided Decision Support Framework for Interpretable Pelvic Lymph Node CTV Evaluation in Radiotherapy Planning",
-      "summary": "This article proposes a vessel-guided framework to assist clinicians in evaluating AI-generated pelvic lymph node contours. It aims to improve interpretability and address inter-observer variability in prostate cancer radiotherapy planning.",
+      "summary": "This research introduces an interpretable, vessel-guided framework designed to assist clinicians in evaluating AI-generated pelvic lymph node clinical target volumes. The tool aims to address inter-observer variability by providing a clear anatomical reference for contour validation.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-30",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43256451/",
       "id": "pubmed.ncbi.nlm.nih.gov/43256451",
+      "content_type": "paper"
+    },
+    {
+      "title": "Validation, application and evaluation of a fast MC-based treatment planning system for VHEE-RT",
+      "summary": "This study evaluates a fast Monte Carlo-based treatment planning system for Very High Energy Electron (VHEE) radiotherapy. While findings suggest proton therapy maintains superior dose distributions, the VHEE platform demonstrates high dosimetric accuracy and speed suitable for future clinical support.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258202/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43258202",
+      "content_type": "paper"
+    },
+    {
+      "title": "Requirements and Design of the First-in-Human Clinical trial for High-Energy X-rays FLASH Radiotherapy: An International Multidisciplinary Delphi Consensus",
+      "summary": "An international panel reached a Delphi consensus regarding the requirements and design for first-in-human clinical trials of high-energy X-ray FLASH radiotherapy. The consensus highlights areas of agreement and ongoing challenges in standardizing clinical protocols for this emerging modality.",
+      "category": "Research",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258751/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43258751",
+      "content_type": "paper"
+    },
+    {
+      "title": "Bidirectional immunity after spatially heterogeneous irradiation: implications for spatially fractionated radiotherapy and checkpoint blockade in bulky non-small-cell lung cancer",
+      "summary": "This review analyzes the implications of spatially fractionated radiotherapy (SFRT) on immune response in NSCLC patients. It explores how creating high- and low-dose regions within tumors affects antigen presentation and the potential for synergy with immune checkpoint blockade.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255889/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43255889",
       "content_type": "paper"
     },
     {
@@ -53,7 +83,7 @@
     },
     {
       "title": "A 3D-printed murine phantom for high-resolution dosimetric validation of small-field proton irradiation",
-      "summary": "Researchers developed a 3D-printed murine phantom to address the lack of platforms for verifying clinically relevant dose distributions at small animal scales. The phantom was validated for small-field proton irradiation to improve translational research accuracy.",
+      "summary": "Researchers developed and validated a 3D-printed murine phantom to improve dosimetric accuracy in small-field proton irradiation. This platform addresses the critical need for translational validity in preclinical proton therapy research by enabling high-resolution dose verification.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-28",
@@ -89,36 +119,6 @@
       "published_date": "2026-12-28",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43248815/",
       "id": "pubmed.ncbi.nlm.nih.gov/43248815",
-      "content_type": "paper"
-    },
-    {
-      "title": "A testable hypothesis for combining proton therapy with mRNA cancer vaccines through immune preservation",
-      "summary": "The authors hypothesize that proton therapy plans can be optimized to lower radiation doses to immune tissues compared to photon therapy. This approach aims to preserve the expansion and persistence of vaccine-induced T cells in patients receiving combination radiotherapy and mRNA cancer vaccines.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43248216/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43248216",
-      "content_type": "paper"
-    },
-    {
-      "title": "Early implementation of online adaptation for long-course fractionated radiotherapy: a scoping review",
-      "summary": "This scoping review examines workflows and technical implementation strategies for online adaptive radiotherapy (oART) in the conventionally fractionated setting. The study identifies common challenges and potential solutions across various disease sites.",
-      "category": "Medical Physics",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43249107/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43249107",
-      "content_type": "paper"
-    },
-    {
-      "title": "A Survey of Machine Quality Assurance Practices in Japanese Particle Therapy Facilities",
-      "summary": "This survey provides an overview of clinical machine quality assurance practices across Japanese particle therapy centers. The findings offer empirical data on real-world implementation and safety protocols in high-energy proton and ion therapy.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43251278/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43251278",
       "content_type": "paper"
     },
     {
