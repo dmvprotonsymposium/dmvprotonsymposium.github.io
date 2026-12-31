@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-31T06:47:17.997401+00:00",
+  "updated_at": "2026-12-31T19:58:38.476058+00:00",
   "articles": [
+    {
+      "title": "Initial beam energy and target volume dependency of spread-out Bragg peak FLASH proton therapy on treatment plan quality and achievable dose rates for brain targets",
+      "summary": "This study analyzes how initial beam energy affects FLASH proton therapy plan quality for brain tumors compared to intensity-modulated proton therapy. Researchers found that while lower beam energies improved plan quality, maximum dose rates remain significantly influenced by target volume and delivery technology.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260808/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43260808",
+      "content_type": "paper"
+    },
+    {
+      "title": "Monte Carlo simulation and measurement validation of radiation shielding for a 226 MeV superconducting cyclotron proton therapy facility",
+      "summary": "This report details a comprehensive radiation shielding design for a high-energy proton facility, incorporating ordinary and barite concrete with borated polyethylene. The authors validate their strategy through simulation and on-site measurements, establishing a robust defense-in-depth safety system.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260136/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43260136",
+      "content_type": "paper"
+    },
+    {
+      "title": "Definitive hypofractionated proton beam therapy in older patients with locally advanced pancreatic cancer ineligible for systemic chemotherapy",
+      "summary": "This study evaluates the clinical utility of definitive hypofractionated proton beam therapy for older pancreatic cancer patients who cannot tolerate systemic chemotherapy. Results suggest that dose escalation to 50 Gy(RBE) provides improved local control and progression-free survival in this cohort.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260016/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43260016",
+      "content_type": "paper"
+    },
     {
       "title": "Performance evaluation of the motion management system on a 1.5 T MR-Linac",
       "summary": "This study evaluated a motion management system on a 1.5 T MR-Linac, finding sub-millimeter tracking accuracy and effective latency compensation. The results suggest the system provides reliable gated beam delivery under various clinical motion conditions.",
@@ -52,6 +82,26 @@
       "content_type": "paper"
     },
     {
+      "title": "Evaluating the radiochemistry of cyclotron-produced 225Ac using the 226Ra(p,2n)225Ac reaction for theranostic applications",
+      "summary": "Researchers investigated the feasibility of using cyclotron-produced Actinium-225 to label common radiopharmaceuticals like PSMA-617 and DOTATATE. The findings demonstrate efficient labeling at physiological temperatures, offering a potential solution to current radionuclide supply constraints.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255331/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43255331",
+      "content_type": "paper"
+    },
+    {
+      "title": "The Gut-Liver Axis in Radiation-Induced Liver Disease: A Mechanistic Review of Gut Microbiota as a Modifiable Amplifier of Hepatic Radiotoxicity",
+      "summary": "This review explores the hypothesis that the gut microbiota plays a significant role in modulating radiation-induced liver disease (RILD). The authors discuss potential signaling pathways, such as bile acids and lipopolysaccharides, that may exacerbate hepatic radiation injury.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257173/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43257173",
+      "content_type": "paper"
+    },
+    {
       "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
       "summary": "This article discusses the shift toward adaptive radiation therapy where plans are revised during treatment to account for anatomical changes. It highlights how modern platforms integrate imaging and AI to manage workflows ranging from segmentation to quality assurance.",
       "category": "AI & Imaging",
@@ -72,58 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "MRI changes following proton and photon therapy in pediatric central nervous system tumors: a systematic review and meta-analysis",
-      "summary": "This systematic review and meta-analysis found no statistically significant difference in the incidence of MRI changes or symptomatic outcomes between proton therapy and photon radiotherapy in pediatric CNS tumors. The authors noted that substantial heterogeneity in study designs limits the ability to draw definitive conclusions.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43254174/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43254174",
-      "content_type": "paper"
-    },
-    {
-      "title": "A 3D-printed murine phantom for high-resolution dosimetric validation of small-field proton irradiation",
-      "summary": "Researchers developed and validated a 3D-printed murine phantom to improve dosimetric accuracy in small-field proton irradiation. This platform addresses the critical need for translational validity in preclinical proton therapy research by enabling high-resolution dose verification.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43249364/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43249364",
-      "content_type": "paper"
-    },
-    {
-      "title": "Incidence and Timing of Postradiation Imaging Changes in Meningiomas Treated With Intensity Modulated Proton Therapy or Volumetric Modulated Arc Therapy",
-      "summary": "Researchers compared post-radiation imaging changes between Intensity Modulated Proton Therapy (IMPT) and Volumetric Modulated Arc Therapy (VMAT) for meningiomas. The results indicate a higher incidence of imaging changes with IMPT, highlighting the need for continued monitoring and LET-guided strategies.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43248934/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43248934",
-      "content_type": "paper"
-    },
-    {
-      "title": "Helium Ion Radiotherapy: Are We Ready for Scalable Multicenter Adoption?",
-      "summary": "This article evaluates the current state of Helium Ion Radiotherapy and concludes that while not ready for broad adoption, it is suitable for clinical trials in specific areas such as pediatrics, skull-base tumors, and re-irradiation. It emphasizes controlled multicenter trials as the next logical step.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43248895/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43248895",
-      "content_type": "paper"
-    },
-    {
-      "title": "Patient-reported quality of life after proton beam therapy with or without short-term androgen deprivation in intermediate-risk prostate cancer: results from the PCG GU003 randomized trial",
-      "summary": "The PCG GU003 randomized trial assessed quality of life outcomes in prostate cancer patients treated with proton therapy. Results indicated that short-term androgen deprivation therapy caused temporary declines in sexual and hormonal QOL, while bowel QOL remained consistent across groups.",
-      "category": "Proton Therapy",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43248815/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43248815",
-      "content_type": "paper"
-    },
-    {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM Working Group on AI Practice Watch is seeking new members to contribute to expert-reviewed tracking of clinical AI guidelines in medical physics. This initiative focuses on the practical application and safety monitoring of AI tools in oncology workflows.",
+      "summary": "The AAPM Working Group on AI Practice Watch is seeking new members to contribute to the expert-reviewed tracking of clinical AI guidelines in medical physics. Qualified professionals are encouraged to review the role requirements and submit applications.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-28",
