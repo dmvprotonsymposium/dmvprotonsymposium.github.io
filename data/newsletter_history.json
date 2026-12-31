@@ -320,6 +320,36 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43256451/",
       "id": "pubmed.ncbi.nlm.nih.gov/43256451",
       "content_type": "paper"
+    },
+    {
+      "title": "Validation, application and evaluation of a fast MC-based treatment planning system for VHEE-RT",
+      "summary": "This study evaluates a fast Monte Carlo-based treatment planning system for Very High Energy Electron (VHEE) radiotherapy. While findings suggest proton therapy maintains superior dose distributions, the VHEE platform demonstrates high dosimetric accuracy and speed suitable for future clinical support.",
+      "category": "Medical Physics",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258202/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43258202",
+      "content_type": "paper"
+    },
+    {
+      "title": "Requirements and Design of the First-in-Human Clinical trial for High-Energy X-rays FLASH Radiotherapy: An International Multidisciplinary Delphi Consensus",
+      "summary": "An international panel reached a Delphi consensus regarding the requirements and design for first-in-human clinical trials of high-energy X-ray FLASH radiotherapy. The consensus highlights areas of agreement and ongoing challenges in standardizing clinical protocols for this emerging modality.",
+      "category": "Research",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258751/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43258751",
+      "content_type": "paper"
+    },
+    {
+      "title": "Bidirectional immunity after spatially heterogeneous irradiation: implications for spatially fractionated radiotherapy and checkpoint blockade in bulky non-small-cell lung cancer",
+      "summary": "This review analyzes the implications of spatially fractionated radiotherapy (SFRT) on immune response in NSCLC patients. It explores how creating high- and low-dose regions within tumors affects antigen presentation and the potential for synergy with immune checkpoint blockade.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255889/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43255889",
+      "content_type": "paper"
     }
   ],
   "sent_article_urls": [
