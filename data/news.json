@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:58:38.476058+00:00",
+  "updated_at": "2027-01-01T07:12:44.952263+00:00",
   "articles": [
     {
       "title": "Initial beam energy and target volume dependency of spread-out Bragg peak FLASH proton therapy on treatment plan quality and achievable dose rates for brain targets",
@@ -29,6 +29,36 @@
       "published_date": "2026-12-31",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43260016/",
       "id": "pubmed.ncbi.nlm.nih.gov/43260016",
+      "content_type": "paper"
+    },
+    {
+      "title": "AI-augmented adaptive digital twin modeling for brain tumor evolution prediction and treatment scheduling",
+      "summary": "This study introduces an adaptive digital twin framework that integrates mechanistic modeling with AI for patient-specific brain tumor evolution prediction and treatment planning. The research provides synthetic validation to support future preclinical and clinical implementation in radiation oncology workflows.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263013/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43263013",
+      "content_type": "paper"
+    },
+    {
+      "title": "Assessing Late Effects of Advanced External Beam Radiotherapy in Paediatric Oncology",
+      "summary": "The HARMONIC-RT registry is presented as the first multi-country initiative to track late effects in pediatric patients treated with advanced external beam radiotherapy. The authors encourage international collaboration to improve data standardization and clinical outcomes evidence.",
+      "category": "Radiation Oncology",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261646/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43261646",
+      "content_type": "paper"
+    },
+    {
+      "title": "Performance evaluation of an open-source software toolkit for medical linear accelerator imaging quality assurance tasks for resource-limited clinics",
+      "summary": "This study validates an open-source software platform for routine imaging quality assurance on medical linear accelerators. The results show comparable performance to commercial systems, suggesting a cost-effective solution for maintaining standard safety and accuracy protocols.",
+      "category": "Medical Physics",
+      "source": "PubMed Medical Physics",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262283/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43262283",
       "content_type": "paper"
     },
     {
@@ -92,38 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "The Gut-Liver Axis in Radiation-Induced Liver Disease: A Mechanistic Review of Gut Microbiota as a Modifiable Amplifier of Hepatic Radiotoxicity",
-      "summary": "This review explores the hypothesis that the gut microbiota plays a significant role in modulating radiation-induced liver disease (RILD). The authors discuss potential signaling pathways, such as bile acids and lipopolysaccharides, that may exacerbate hepatic radiation injury.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43257173/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43257173",
-      "content_type": "paper"
-    },
-    {
-      "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
-      "summary": "This article discusses the shift toward adaptive radiation therapy where plans are revised during treatment to account for anatomical changes. It highlights how modern platforms integrate imaging and AI to manage workflows ranging from segmentation to quality assurance.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252076/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43252076",
-      "content_type": "paper"
-    },
-    {
-      "title": "Are we ready for artificial intelligence in laryngeal cancer? A review of validation, generalisability, and clinical implementation",
-      "summary": "This review evaluates the state of artificial intelligence in managing laryngeal cancer, focusing on diagnostic and therapeutic challenges. It analyzes the progress of AI models and the critical requirements for their validation and integration into clinical practice.",
-      "category": "AI & Imaging",
-      "source": "PubMed Quantum Computing Oncology",
-      "published_date": "2026-12-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252068/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43252068",
-      "content_type": "paper"
-    },
-    {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM Working Group on AI Practice Watch is seeking new members to contribute to the expert-reviewed tracking of clinical AI guidelines in medical physics. Qualified professionals are encouraged to review the role requirements and submit applications.",
+      "summary": "The Working Group on AI Practice Watch is currently seeking volunteers for membership. The group focuses on the expert-reviewed tracking of clinical AI guidelines.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-28",
