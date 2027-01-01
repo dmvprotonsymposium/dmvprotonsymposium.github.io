@@ -1,6 +1,26 @@
 {
-  "updated_at": "2027-01-01T07:12:44.952263+00:00",
+  "updated_at": "2027-01-01T20:00:29.033772+00:00",
   "articles": [
+    {
+      "title": "Vision-Preserving Proton Chemoradiotherapy for Unresectable Sinonasal Renal Cell-Like Adenocarcinoma",
+      "summary": "This case report details the successful use of proton-based chemoradiotherapy for a patient with complex sinonasal cancer. The treatment achieved local disease control and preserved vision, illustrating the potential for proton therapy as an organ-preserving modality in challenging anatomical regions.",
+      "category": "Proton Therapy",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265356/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43265356",
+      "content_type": "paper"
+    },
+    {
+      "title": "Multicenter validation of an AI MRI habitat model for identifying unfavorable regression before brachytherapy in bulky cervical cancer",
+      "summary": "Researchers developed a pretreatment MRI radiomics model across five institutions to predict tumor regression patterns in cervical cancer. The AI-based habitat analysis provides a framework to assess tumor response before initiating brachytherapy, potentially optimizing personalized care.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265062/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43265062",
+      "content_type": "paper"
+    },
     {
       "title": "Initial beam energy and target volume dependency of spread-out Bragg peak FLASH proton therapy on treatment plan quality and achievable dose rates for brain targets",
       "summary": "This study analyzes how initial beam energy affects FLASH proton therapy plan quality for brain tumors compared to intensity-modulated proton therapy. Researchers found that while lower beam energies improved plan quality, maximum dose rates remain significantly influenced by target volume and delivery technology.",
@@ -62,6 +82,26 @@
       "content_type": "paper"
     },
     {
+      "title": "AI-derived thymic health and locoregional recurrence among patients with locally advanced non-small cell lung cancer",
+      "summary": "This study examines the prognostic value of AI-based thymic health metrics in non-small cell lung cancer patients. Findings suggest these metrics may assist in predicting outcomes and warrants further research across varied radiation dose ranges.",
+      "category": "AI & Imaging",
+      "source": "PubMed Proton Therapy",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263008/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43263008",
+      "content_type": "paper"
+    },
+    {
+      "title": "Holistic evaluation of cancer patients beyond tumour assessment: Clinical relevance of body composition and metabolism on routine CT and PET/CT",
+      "summary": "This report highlights the shift toward using automated, AI-driven analysis of body composition biomarkers in longitudinal monitoring. Integrating these host-related metrics with traditional tumor assessment aims to support more personalized geriatric oncology care.",
+      "category": "AI & Imaging",
+      "source": "PubMed Quantum Computing Oncology",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262815/",
+      "id": "pubmed.ncbi.nlm.nih.gov/43262815",
+      "content_type": "paper"
+    },
+    {
       "title": "Performance evaluation of the motion management system on a 1.5 T MR-Linac",
       "summary": "This study evaluated a motion management system on a 1.5 T MR-Linac, finding sub-millimeter tracking accuracy and effective latency compensation. The results suggest the system provides reliable gated beam delivery under various clinical motion conditions.",
       "category": "Medical Physics",
@@ -82,48 +122,8 @@
       "content_type": "paper"
     },
     {
-      "title": "Validation, application and evaluation of a fast MC-based treatment planning system for VHEE-RT",
-      "summary": "This study evaluates a fast Monte Carlo-based treatment planning system for Very High Energy Electron (VHEE) radiotherapy. While findings suggest proton therapy maintains superior dose distributions, the VHEE platform demonstrates high dosimetric accuracy and speed suitable for future clinical support.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43258202/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43258202",
-      "content_type": "paper"
-    },
-    {
-      "title": "Requirements and Design of the First-in-Human Clinical trial for High-Energy X-rays FLASH Radiotherapy: An International Multidisciplinary Delphi Consensus",
-      "summary": "An international panel reached a Delphi consensus regarding the requirements and design for first-in-human clinical trials of high-energy X-ray FLASH radiotherapy. The consensus highlights areas of agreement and ongoing challenges in standardizing clinical protocols for this emerging modality.",
-      "category": "Research",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43258751/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43258751",
-      "content_type": "paper"
-    },
-    {
-      "title": "Bidirectional immunity after spatially heterogeneous irradiation: implications for spatially fractionated radiotherapy and checkpoint blockade in bulky non-small-cell lung cancer",
-      "summary": "This review analyzes the implications of spatially fractionated radiotherapy (SFRT) on immune response in NSCLC patients. It explores how creating high- and low-dose regions within tumors affects antigen presentation and the potential for synergy with immune checkpoint blockade.",
-      "category": "Radiation Oncology",
-      "source": "PubMed Medical Physics",
-      "published_date": "2026-12-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43255889/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43255889",
-      "content_type": "paper"
-    },
-    {
-      "title": "Evaluating the radiochemistry of cyclotron-produced 225Ac using the 226Ra(p,2n)225Ac reaction for theranostic applications",
-      "summary": "Researchers investigated the feasibility of using cyclotron-produced Actinium-225 to label common radiopharmaceuticals like PSMA-617 and DOTATATE. The findings demonstrate efficient labeling at physiological temperatures, offering a potential solution to current radionuclide supply constraints.",
-      "category": "Medical Physics",
-      "source": "PubMed Proton Therapy",
-      "published_date": "2026-12-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43255331/",
-      "id": "pubmed.ncbi.nlm.nih.gov/43255331",
-      "content_type": "paper"
-    },
-    {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The Working Group on AI Practice Watch is currently seeking volunteers for membership. The group focuses on the expert-reviewed tracking of clinical AI guidelines.",
+      "summary": "The AAPM Working Group on AI Practice Watch is seeking members to participate in the expert-reviewed tracking of clinical AI guidance. Interested professionals are encouraged to review the role requirements and apply via the official committee portal.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-28",
