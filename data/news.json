@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:00:29.033772+00:00",
+  "updated_at": "2027-01-02T06:44:11.844534+00:00",
   "articles": [
     {
       "title": "Vision-Preserving Proton Chemoradiotherapy for Unresectable Sinonasal Renal Cell-Like Adenocarcinoma",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Initial beam energy and target volume dependency of spread-out Bragg peak FLASH proton therapy on treatment plan quality and achievable dose rates for brain targets",
-      "summary": "This study analyzes how initial beam energy affects FLASH proton therapy plan quality for brain tumors compared to intensity-modulated proton therapy. Researchers found that while lower beam energies improved plan quality, maximum dose rates remain significantly influenced by target volume and delivery technology.",
+      "summary": "This study evaluates how varying initial beam energies and target volumes affect the quality and dose rate feasibility of FLASH-enabled proton therapy for brain targets. Findings indicate that while lower beam energies improve plan quality, maximum dose rates remain highly dependent on specific treatment parameters and delivery technology.",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-31",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Monte Carlo simulation and measurement validation of radiation shielding for a 226 MeV superconducting cyclotron proton therapy facility",
-      "summary": "This report details a comprehensive radiation shielding design for a high-energy proton facility, incorporating ordinary and barite concrete with borated polyethylene. The authors validate their strategy through simulation and on-site measurements, establishing a robust defense-in-depth safety system.",
+      "summary": "Researchers performed a comprehensive evaluation of radiation shielding for a 226 MeV cyclotron, validating a design that combines ordinary and barite concrete with borated polyethylene. The study demonstrates that these passive shielding strategies and safety systems meet current regulatory requirements for safe facility operation.",
       "category": "Medical Physics",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-31",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Definitive hypofractionated proton beam therapy in older patients with locally advanced pancreatic cancer ineligible for systemic chemotherapy",
-      "summary": "This study evaluates the clinical utility of definitive hypofractionated proton beam therapy for older pancreatic cancer patients who cannot tolerate systemic chemotherapy. Results suggest that dose escalation to 50 Gy(RBE) provides improved local control and progression-free survival in this cohort.",
+      "summary": "This study suggests that hypofractionated proton therapy provides a viable locoregional treatment option for elderly patients with locally advanced pancreatic cancer who cannot receive systemic chemotherapy. Results showed improved local control and progression-free survival with dose escalation to 50 Gy(RBE).",
       "category": "Proton Therapy",
       "source": "PubMed Proton Therapy",
       "published_date": "2026-12-31",
@@ -53,7 +53,7 @@
     },
     {
       "title": "AI-augmented adaptive digital twin modeling for brain tumor evolution prediction and treatment scheduling",
-      "summary": "This study introduces an adaptive digital twin framework that integrates mechanistic modeling with AI for patient-specific brain tumor evolution prediction and treatment planning. The research provides synthetic validation to support future preclinical and clinical implementation in radiation oncology workflows.",
+      "summary": "This study introduces a digital twin framework that integrates mechanistic tumor modeling with AI-based correction to improve treatment planning and adaptive scheduling. The model provides a unified approach for patient-specific adaptation in radiation oncology and radiotherapy workflow management.",
       "category": "AI & Imaging",
       "source": "PubMed Quantum Computing Oncology",
       "published_date": "2026-12-31",
@@ -123,7 +123,7 @@
     },
     {
       "title": "AAPM Group Looking for Volunteers",
-      "summary": "The AAPM Working Group on AI Practice Watch is seeking members to participate in the expert-reviewed tracking of clinical AI guidance. Interested professionals are encouraged to review the role requirements and apply via the official committee portal.",
+      "summary": "The AAPM Working Group on AI Practice Watch is seeking members to participate in the expert-reviewed tracking of clinical AI guidelines. Applications are currently being accepted for 6-16 open positions.",
       "category": "Medical Physics",
       "source": "AAPM News",
       "published_date": "2026-12-28",
